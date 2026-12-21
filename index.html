@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Craft — Customer Project Directory</title>
+<meta name="description" content="Profile Craft Customer Project Directory — browse, search, and access all customer websites hosted in the Customer-Profile-Repo.">
+<meta name="author" content="Profile Craft">
+<meta name="theme-color" content="#0f172a">
+
+<style>
+/* ============================================================
+   7. CSS VARIABLES & GLOBAL STYLES
+   ============================================================ */
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #94a3b8;
+  --accent: #2563eb;
+  --accent-2: #1d4ed8;
+  --accent-soft: #eff6ff;
+
+  /* Status colors — clearly visible */
+  --st-pub-bg: #dcfce7;
+  --st-pub-fg: #15803d;
+  --st-pub-br: #86efac;
+  --st-dev-bg: #fef3c7;
+  --st-dev-fg: #b45309;
+  --st-dev-br: #fcd34d;
+  --st-mnt-bg: #e0e7ff;
+  --st-mnt-fg: #4338ca;
+  --st-mnt-br: #a5b4fc;
+
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 40px -12px rgba(15, 23, 42, 0.18);
+  --container: 1240px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+::selection { background: var(--accent); color: #fff; }
+
+/* ============================================================
+   8. HEADER STYLES
+   ============================================================ */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: saturate(180%) blur(8px);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0f172a, #2563eb);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.brand-text { min-width: 0; }
+.brand-name {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.brand-sub {
+  font-size: 12px;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-stats {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.stat-pill strong { color: var(--text); font-weight: 800; }
+.stat-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.stat-pill .dot.green { background: #16a34a; }
+.stat-pill .dot.amber { background: #d97706; }
+.stat-pill .dot.indigo { background: #4f46e5; }
+
+.hero { padding: 40px 0 24px; }
+.hero-title {
+  font-size: clamp(24px, 3.5vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+  color: var(--text);
+}
+.hero-sub {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 15px;
+  max-width: 720px;
+}
+
+/* ============================================================
+   9. SEARCH & FILTER STYLES
+   ============================================================ */
+.toolbar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 16px;
+  margin-top: 24px;
+  display: grid;
+  gap: 12px;
+}
+
+.toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-wrap {
+  position: relative;
+  flex: 1 1 280px;
+  min-width: 220px;
+}
+.search-wrap svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--text-3);
+  pointer-events: none;
+}
+.search-input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px 0 40px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 14px;
+  color: var(--text);
+  transition: border-color .15s, box-shadow .15s;
+}
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.search-input::placeholder { color: var(--text-3); }
+
+.select {
+  height: 44px;
+  padding: 0 36px 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 14px;
+  color: var(--text);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  transition: border-color .15s, box-shadow .15s;
+}
+.select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.chip {
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all .15s;
+  white-space: nowrap;
+}
+.chip:hover { background: #e2e8f0; color: var(--text); }
+.chip.active {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 4px 12px -4px rgba(37, 99, 235, 0.45);
+}
+
+.view-switch {
+  display: inline-flex;
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 2px;
+}
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  transition: all .15s;
+}
+.view-btn svg { width: 15px; height: 15px; }
+.view-btn.active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+}
+.view-btn:hover:not(.active) { color: var(--text); }
+
+.toolbar-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.result-count {
+  font-size: 13px;
+  color: var(--text-2);
+}
+.result-count strong { color: var(--text); font-weight: 700; }
+
+.btn-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-soft);
+  transition: all .15s;
+}
+.btn-reset:hover { background: #dbeafe; }
+.btn-reset svg { width: 14px; height: 14px; }
+
+/* ============================================================
+   10. PROJECT CARD STYLES  (NO IMAGE — status badge prominent)
+   ============================================================ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: #dbeafe;
+}
+
+/* Top accent strip colored by status */
+.card-top {
+  height: 6px;
+  width: 100%;
+}
+.card-top.status-published { background: #16a34a; }
+.card-top.status-dev       { background: #d97706; }
+.card-top.status-maint     { background: #4f46e5; }
+
+.card-body {
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+/* Status badge — BIG, CLEAR, COLORED */
+.card-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  border: 1.5px solid transparent;
+  align-self: flex-start;
+}
+.card-status-badge.status-published {
+  background: var(--st-pub-bg);
+  color: var(--st-pub-fg);
+  border-color: var(--st-pub-br);
+}
+.card-status-badge.status-dev {
+  background: var(--st-dev-bg);
+  color: var(--st-dev-fg);
+  border-color: var(--st-dev-br);
+}
+.card-status-badge.status-maint {
+  background: var(--st-mnt-bg);
+  color: var(--st-mnt-fg);
+  border-color: var(--st-mnt-br);
+}
+.card-status-badge svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+/* Category badge */
+.card-cat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+  align-self: flex-start;
+}
+
+.card-title {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0;
+  line-height: 1.3;
+}
+.card-client {
+  font-size: 13px;
+  color: var(--text-2);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.card-client::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--text-3);
+  flex-shrink: 0;
+}
+.card-desc {
+  font-size: 13px;
+  color: var(--text-2);
+  margin: 2px 0 0;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-3);
+}
+.card-meta .updated { display: inline-flex; align-items: center; gap: 5px; }
+
+.card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .15s, transform .15s;
+}
+.card-cta:hover { background: var(--accent-2); }
+.card-cta svg { width: 14px; height: 14px; }
+
+/* ============================================================
+   11. LIST VIEW STYLES
+   ============================================================ */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.project-row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 14px;
+  align-items: center;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+  position: relative;
+  overflow: hidden;
+}
+.project-row::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4px;
+}
+.project-row.status-published::before { background: #16a34a; }
+.project-row.status-dev::before       { background: #d97706; }
+.project-row.status-maint::before     { background: #4f46e5; }
+
+.project-row:hover {
+  border-color: #dbeafe;
+  box-shadow: var(--shadow);
+  transform: translateX(2px);
+}
+
+.row-main { min-width: 0; }
+.row-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.row-client {
+  font-size: 12px;
+  color: var(--text-2);
+  margin: 2px 0 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.row-cat {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* List status badge — CLEAR + COLORED */
+.row-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+}
+.row-status.status-published {
+  background: var(--st-pub-bg);
+  color: var(--st-pub-fg);
+  border-color: var(--st-pub-br);
+}
+.row-status.status-dev {
+  background: var(--st-dev-bg);
+  color: var(--st-dev-fg);
+  border-color: var(--st-dev-br);
+}
+.row-status.status-maint {
+  background: var(--st-mnt-bg);
+  color: var(--st-mnt-fg);
+  border-color: var(--st-mnt-br);
+}
+.row-status svg { width: 11px; height: 11px; }
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.row-updated {
+  font-size: 12px;
+  color: var(--text-3);
+  white-space: nowrap;
+}
+.row-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background .15s;
+}
+.row-cta:hover { background: var(--accent-2); }
+.row-cta svg { width: 13px; height: 13px; }
+
+/* ============================================================
+   EMPTY STATE
+   ============================================================ */
+.empty-state {
+  background: var(--surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 48px 24px;
+  text-align: center;
+  margin-top: 24px;
+}
+.empty-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  display: grid;
+  place-items: center;
+  color: var(--text-3);
+}
+.empty-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text);
+  margin: 0 0 6px;
+}
+.empty-text {
+  font-size: 14px;
+  color: var(--text-2);
+  margin: 0 0 18px;
+}
+
+/* ============================================================
+   12. RESPONSIVE STYLES
+   ============================================================ */
+@media (max-width: 1024px) {
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-row { grid-template-columns: 1fr auto auto; }
+  .row-updated { display: none; }
+}
+
+@media (max-width: 720px) {
+  .container { padding: 0 16px; }
+  .hero { padding: 28px 0 16px; }
+  .header-inner { padding: 12px 0; }
+  .header-stats .stat-pill:nth-child(n+3) { display: none; }
+  .brand-sub { display: none; }
+
+  .toolbar { padding: 12px; }
+  .toolbar-row { gap: 8px; }
+  .search-wrap { flex-basis: 100%; }
+  .select { flex: 1 1 auto; min-width: 0; }
+
+  .projects-grid { grid-template-columns: 1fr; gap: 16px; }
+
+  .project-row {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 12px;
+  }
+  .row-cat { display: none; }
+  .row-actions { grid-column: 1 / -1; justify-content: flex-end; }
+
+  .view-switch { width: 100%; }
+  .view-btn { flex: 1; justify-content: center; }
+}
+
+@media (max-width: 420px) {
+  .brand-name { font-size: 14px; }
+  .stat-pill { font-size: 11px; padding: 5px 9px; }
+  .chip { font-size: 12px; padding: 6px 10px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     2. HEADER
+     ============================================================ -->
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark">PC</div>
+        <div class="brand-text">
+          <div class="brand-name">Profile Craft</div>
+          <div class="brand-sub">Customer Project Directory</div>
+        </div>
+      </div>
+      <div class="header-stats" id="headerStats"></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     3. HERO / INTRODUCTION
+     ============================================================ -->
+<section class="hero">
+  <div class="container">
+    <h1 class="hero-title">Customer Project Directory</h1>
+    <p class="hero-sub">
+      A central directory for all customer websites hosted by Profile Craft.
+      Browse, search, filter, and open any project instantly.
+    </p>
+
+    <!-- ============================================================
+         4. SEARCH & FILTER TOOLBAR
+         ============================================================ -->
+    <div class="toolbar" role="search">
+
+      <div class="toolbar-row">
+        <div class="search-wrap">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35" stroke-linecap="round"></path>
+          </svg>
+          <input id="searchInput" class="search-input" type="search"
+                 placeholder="Search projects, clients, categories, tags…"
+                 aria-label="Search projects" autocomplete="off">
+        </div>
+
+        <select id="sortSelect" class="select" aria-label="Sort projects">
+          <option value="newest">Newest First</option>
+          <option value="oldest">Oldest First</option>
+          <option value="name-asc">Project Name A–Z</option>
+          <option value="name-desc">Project Name Z–A</option>
+        </select>
+
+        <select id="statusSelect" class="select" aria-label="Filter by status">
+          <option value="all">All Status</option>
+          <option value="Published">Published</option>
+          <option value="In Development">In Development</option>
+          <option value="Maintenance">Maintenance</option>
+        </select>
+
+        <div class="view-switch" role="tablist" aria-label="View switcher">
+          <button class="view-btn active" data-view="card" role="tab" aria-selected="true">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+            Card
+          </button>
+          <button class="view-btn" data-view="list" role="tab" aria-selected="false">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+            List
+          </button>
+        </div>
+      </div>
+
+      <div class="chip-row" id="categoryChips" role="tablist" aria-label="Filter by category"></div>
+
+      <div class="toolbar-footer">
+        <div class="result-count" id="resultCount">Loading…</div>
+        <button class="btn-reset" id="resetBtn" type="button">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M3 3v5h5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          Reset filters
+        </button>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         5. PROJECT DISPLAY CONTAINER
+         ============================================================ -->
+    <main id="projectContainer" aria-live="polite"></main>
+
+    <!-- ============================================================
+         6. EMPTY STATE
+         ============================================================ -->
+    <div id="emptyState" class="empty-state" style="display:none;">
+      <div class="empty-icon" aria-hidden="true">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M21 21l-4.35-4.35" stroke-linecap="round"></path>
+        </svg>
+      </div>
+      <h3 class="empty-title">No projects found</h3>
+      <p class="empty-text">We couldn't find any projects matching your search or filters.</p>
+      <button class="btn-reset" id="emptyResetBtn" type="button">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path d="M3 12a9 9 0 1 0 3-6.7L3 8" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M3 3v5h5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        Clear Filters
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<script>
+/* ============================================================
+   13. PROJECT DATA — ADD NEW PROJECTS HERE
+   ============================================================
+   (Images are no longer used on cards. The `image` field is
+   kept optional for future use but is not rendered.)
+
+   HOW TO ADD A NEW PROJECT:
+   1. Copy an object below.
+   2. Paste it inside the `projects` array.
+   3. Update the fields. Only `id`, `name`, `client`, `category`,
+      `description`, `url`, `status`, `updatedAt`, `tags` are used.
+
+   ============================================================ */
+const projects = [
+  {
+    id: "PRJ-001",
+    name: "Inspire Future Education",
+    client: "Inspire Future Educational Corps",
+    category: "Education",
+    description: "Educational website and information platform for an online English academy.",
+    url: "Inspire%20Future%20Education/",
+    status: "Published",
+    updatedAt: "2026-12-21",
+    tags: ["Education", "Learning", "Website"]
+  },
+  {
+    id: "PRJ-002",
+    name: "Color Of Us",
+    client: "Color Of Us",
+    category: "Business",
+    description: "Creative organization website with a bold brand identity.",
+    url: "Color%20Of%20Us/",
+    status: "In Development",
+    updatedAt: "2026-12-21",
+    tags: ["Creative", "Business"]
+  },
+  {
+    id: "PRJ-003",
+    name: "Sunrise Cafe",
+    client: "Sunrise Cafe & Bakery",
+    category: "Restaurant",
+    description: "Modern restaurant website with menu, location, and reservation information.",
+    url: "Sunrise%20Cafe/",
+    status: "Published",
+    updatedAt: "2026-11-08",
+    tags: ["Restaurant", "Food", "Menu"]
+  },
+  {
+    id: "PRJ-004",
+    name: "Alex Rivera Portfolio",
+    client: "Alex Rivera",
+    category: "Portfolio",
+    description: "Personal portfolio website for a photographer and visual artist.",
+    url: "Alex%20Rivera%20Portfolio/",
+    status: "Published",
+    updatedAt: "2026-10-15",
+    tags: ["Portfolio", "Photography", "Creative"]
+  },
+  {
+    id: "PRJ-005",
+    name: "Urban Threads Store",
+    client: "Urban Threads",
+    category: "E-commerce",
+    description: "Online store for a modern clothing brand with product catalog.",
+    url: "Urban%20Threads%20Store/",
+    status: "In Development",
+    updatedAt: "2026-12-05",
+    tags: ["E-commerce", "Fashion", "Store"]
+  },
+  {
+    id: "PRJ-006",
+    name: "GreenLeaf Consulting",
+    client: "GreenLeaf Consulting",
+    category: "Business",
+    description: "Corporate consulting firm website with services and team pages.",
+    url: "GreenLeaf%20Consulting/",
+    status: "Maintenance",
+    updatedAt: "2026-09-20",
+    tags: ["Business", "Consulting", "Corporate"]
+  }
+];
+
+/* ============================================================
+   14. SEARCH & FILTER LOGIC
+   ============================================================ */
+const state = {
+  search: "",
+  category: "All",
+  status: "all",
+  sort: "newest",
+  view: "card"
+};
+
+function filterProjects() {
+  const q = state.search.trim().toLowerCase();
+
+  let result = projects.filter(p => {
+    if (state.category !== "All" && p.category !== state.category) return false;
+    if (state.status !== "all" && p.status !== state.status) return false;
+    if (q) {
+      const haystack = [
+        p.name, p.client, p.category, p.description, ...(p.tags || [])
+      ].join(" ").toLowerCase();
+      if (!haystack.includes(q)) return false;
+    }
+    return true;
+  });
+
+  switch (state.sort) {
+    case "newest":
+      result.sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
+      break;
+    case "oldest":
+      result.sort((a, b) => (a.updatedAt || "").localeCompare(b.updatedAt || ""));
+      break;
+    case "name-asc":
+      result.sort((a, b) => a.name.localeCompare(b.name));
+      break;
+    case "name-desc":
+      result.sort((a, b) => b.name.localeCompare(a.name));
+      break;
+  }
+  return result;
+}
+
+/* ============================================================
+   15. RENDERING FUNCTIONS
+   ============================================================ */
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function statusClass(status) {
+  if (status === "Published") return "status-published";
+  if (status === "In Development") return "status-dev";
+  return "status-maint";
+}
+
+/** Icon for each status — shown inside the badge */
+function statusIcon(status) {
+  if (status === "Published") {
+    // checkmark circle
+    return `<svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  }
+  if (status === "In Development") {
+    // code brackets / tools
+    return `<svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  }
+  // Maintenance — wrench
+  return `<svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a1 1 0 0 0 1.4 1.4l6-6a4 4 0 0 0 5.4-5.4l-2.3 2.3-2-2 2.3-2.3z" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+
+function formatDate(iso) {
+  if (!iso) return "—";
+  const d = new Date(iso + "T00:00:00");
+  if (isNaN(d)) return iso;
+  return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+}
+
+/* ---------- CARD (no image, big clear status badge) ---------- */
+function renderProjectCard(p) {
+  const sc = statusClass(p.status);
+  return `
+    <article class="project-card">
+      <div class="card-top ${sc}"></div>
+      <div class="card-body">
+
+        <span class="card-status-badge ${sc}">
+          ${statusIcon(p.status)}
+          ${esc(p.status)}
+        </span>
+
+        <span class="card-cat">${esc(p.category)}</span>
+
+        <h3 class="card-title">${esc(p.name)}</h3>
+        <p class="card-client">${esc(p.client)}</p>
+        <p class="card-desc">${esc(p.description)}</p>
+
+        <div class="card-meta">
+          <span class="updated">
+            <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            ${formatDate(p.updatedAt)}
+          </span>
+          <span>${esc(p.id)}</span>
+        </div>
+
+        <a class="card-cta" href="${esc(p.url)}" target="_blank" rel="noopener">
+          View Website
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M7 17L17 7M17 7H8M17 7v9" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+      </div>
+    </article>
+  `;
+}
+
+/* ---------- LIST ROW (no image, clear status badge) ---------- */
+function renderProjectRow(p) {
+  const sc = statusClass(p.status);
+  return `
+    <div class="project-row ${sc}">
+      <div class="row-main">
+        <p class="row-title">${esc(p.name)}</p>
+        <p class="row-client">${esc(p.client)}</p>
+      </div>
+      <span class="row-cat">${esc(p.category)}</span>
+      <span class="row-status ${sc}">
+        ${statusIcon(p.status)}
+        ${esc(p.status)}
+      </span>
+      <div class="row-actions">
+        <span class="row-updated">${formatDate(p.updatedAt)}</span>
+        <a class="row-cta" href="${esc(p.url)}" target="_blank" rel="noopener">
+          View
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M7 17L17 7M17 7H8M17 7v9" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  `;
+}
+
+function renderProjectCards(items) {
+  return `<div class="projects-grid">${items.map(renderProjectCard).join("")}</div>`;
+}
+function renderProjectList(items) {
+  return `<div class="projects-list">${items.map(renderProjectRow).join("")}</div>`;
+}
+
+function renderProjects() {
+  const filtered = filterProjects();
+  const container = document.getElementById("projectContainer");
+  const empty = document.getElementById("emptyState");
+
+  if (filtered.length === 0) {
+    container.innerHTML = "";
+    empty.style.display = "block";
+  } else {
+    empty.style.display = "none";
+    container.innerHTML = state.view === "card"
+      ? renderProjectCards(filtered)
+      : renderProjectList(filtered);
+  }
+  updateProjectCount(filtered.length);
+}
+
+function updateProjectCount(filteredCount) {
+  const total = projects.length;
+  const rc = document.getElementById("resultCount");
+  if (filteredCount === total) {
+    rc.innerHTML = `Showing <strong>${total}</strong> project${total === 1 ? "" : "s"}`;
+  } else {
+    rc.innerHTML = `Showing <strong>${filteredCount}</strong> of <strong>${total}</strong> projects`;
+  }
+
+  const published = projects.filter(p => p.status === "Published").length;
+  const dev = projects.filter(p => p.status === "In Development").length;
+  const maint = projects.filter(p => p.status === "Maintenance").length;
+
+  document.getElementById("headerStats").innerHTML = `
+    <span class="stat-pill"><span class="dot"></span>Total <strong>${total}</strong></span>
+    <span class="stat-pill"><span class="dot green"></span><strong>${published}</strong> Published</span>
+    <span class="stat-pill"><span class="dot amber"></span><strong>${dev}</strong> In Dev</span>
+    <span class="stat-pill"><span class="dot indigo"></span><strong>${maint}</strong> Maint.</span>
+  `;
+}
+
+function renderCategoryChips() {
+  const fixed = ["All", "Education", "Business", "Restaurant", "Portfolio", "E-commerce", "Other"];
+  const fromData = [...new Set(projects.map(p => p.category))];
+  const all = [...new Set([...fixed, ...fromData])];
+
+  document.getElementById("categoryChips").innerHTML = all.map(cat => `
+    <button class="chip ${cat === state.category ? "active" : ""}"
+            data-cat="${esc(cat)}" type="button">${esc(cat)}</button>
+  `).join("");
+}
+
+/* ============================================================
+   16. EVENT LISTENERS
+   ============================================================ */
+function init() {
+  renderCategoryChips();
+  renderProjects();
+
+  let searchTimer;
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    const val = e.target.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { state.search = val; renderProjects(); }, 120);
+  });
+
+  document.getElementById("sortSelect").addEventListener("change", (e) => {
+    state.sort = e.target.value; renderProjects();
+  });
+
+  document.getElementById("statusSelect").addEventListener("change", (e) => {
+    state.status = e.target.value; renderProjects();
+  });
+
+  document.getElementById("categoryChips").addEventListener("click", (e) => {
+    const btn = e.target.closest(".chip");
+    if (!btn) return;
+    state.category = btn.dataset.cat;
+    document.querySelectorAll("#categoryChips .chip").forEach(c => c.classList.remove("active"));
+    btn.classList.add("active");
+    renderProjects();
+  });
+
+  document.querySelectorAll(".view-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const view = btn.dataset.view;
+      if (view === state.view) return;
+      state.view = view;
+      document.querySelectorAll(".view-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.view === view);
+        b.setAttribute("aria-selected", b.dataset.view === view ? "true" : "false");
+      });
+      renderProjects();
+    });
+  });
+
+  const resetAll = () => {
+    state.search = "";
+    state.category = "All";
+    state.status = "all";
+    state.sort = "newest";
+    document.getElementById("searchInput").value = "";
+    document.getElementById("statusSelect").value = "all";
+    document.getElementById("sortSelect").value = "newest";
+    document.querySelectorAll("#categoryChips .chip").forEach(c => {
+      c.classList.toggle("active", c.dataset.cat === "All");
+    });
+    renderProjects();
+  };
+  document.getElementById("resetBtn").addEventListener("click", resetAll);
+  document.getElementById("emptyResetBtn").addEventListener("click", resetAll);
+}
+
+document.addEventListener("DOMContentLoaded", init);
+</script>
+</body>
+</html>
