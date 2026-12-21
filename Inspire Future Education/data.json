@@ -1,310 +1,310 @@
-{
-"courses": [
-{
-"id": "COURSE001",
-"category": "General",
-"level": "Beginner",
-"image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=800&q=80",
-"duration": {
-"my": "၃ လ",
-"en": "3 Months"
-},
-"schedule": {
-"my": "တနင်္လာ / ဗုဒ္ဓဟူး / သောကြာ (ညနေ ၆:၃၀ - ၈:၀၀)",
-"en": "Mon / Wed / Fri (6:30 PM - 8:00 PM)"
-},
-"price": 50000,
-"teacher": {
-"my": "ဆရာ A (အမည်ထည့်သွင်းရန်)",
-"en": "Instructor A (Placeholder)"
-},
-"capacity": 30,
-"enrolled": 28,
-"registrationEnabled": true,
-"status": "available",
-"title": {
-"my": "အခြေခံအင်္ဂလိပ်စာ (General English)",
-"en": "General English Foundation"
-},
-"description": {
-"my": "နေ့စဉ်လူမှုဆက်ဆံရေးအတွက် အခြေခံသဒ္ဒါ၊ ဝေါဟာရနှင့် စကားပြောစွမ်းရည်ကို စနစ်တကျ တည်ဆောက်ပါ။",
-"en": "Build core grammar, everyday vocabulary, and practical speaking confidence for daily communication."
-},
-"objectives": {
-"my": [
-"အခြေခံအင်္ဂလိပ်ဝါကျတည်ဆောက်ပုံနှင့် ကာလများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ခြင်း",
-"အသံထွက်မှန်ကန်မှုနှင့် နားထောင်မှုစွမ်းရည်ကို တိုးတက်စေခြင်း",
-"နေ့စဉ်စကားပြောဆိုမှုများတွင် ယုံကြည်မှုရှိစွာ ပါဝင်နိုင်ခြင်း"
-],
-"en": [
-"Master essential English sentence structures and tenses",
-"Develop clear pronunciation and listening comprehension",
-"Participate comfortably in everyday conversations"
-]
-},
-"curriculum": {
-"my": [
-"အပိုင်း ၁: အခြေခံသဒ္ဒါနှင့် ဝါကျတည်ဆောက်ပုံ",
-"အပိုင်း ၂: နေ့စဉ်သုံး ဝေါဟာရများ",
-"အပိုင်း ၃: နားထောင်မှုနှင့် အသံထွက်လေ့ကျင့်ခန်း",
-"အပိုင်း ၄: လက်တွေ့စကားပြော လေ့ကျင့်ခြင်း"
-],
-"en": [
-"Module 1: Core Grammar & Syntax",
-"Module 2: Everyday Vocabulary",
-"Module 3: Listening & Pronunciation",
-"Module 4: Practical Speaking"
-]
-}
-},
-{
-"id": "COURSE002",
-"category": "Business",
-"level": "Intermediate",
-"image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
-"duration": {
-"my": "၂ လ",
-"en": "2 Months"
-},
-"schedule": {
-"my": "စနေ / တနင်္ဂနွေ (နံနက် ၉:၀၀ - ၁၂:၀၀)",
-"en": "Sat / Sun (9:00 AM - 12:00 PM)"
-},
-"price": 75000,
-"teacher": {
-"my": "ဆရာ B (အမည်ထည့်သွင်းရန်)",
-"en": "Instructor B (Placeholder)"
-},
-"capacity": 25,
-"enrolled": 25,
-"registrationEnabled": true,
-"status": "full",
-"title": {
-"my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ (Business English)",
-"en": "Business English Communication"
-},
-"description": {
-"my": "လုပ်ငန်းခွင် အီးမေးလ်ရေးသားခြင်း၊ တင်ပြဆွေးနွေးခြင်း၊ အစည်းအဝေးနှင့် ညှိနှိုင်းဆွေးနွေးမှု စွမ်းရည်များကို လေ့လာပါ။",
-"en": "Master professional email writing, presentations, meetings, and workplace negotiation skills."
-},
-"objectives": {
-"my": [
-"တိကျပြတ်သားသော လုပ်ငန်းသုံးအီးမေးလ်နှင့် အစီရင်ခံစာများ ရေးသားနိုင်ခြင်း",
-"တင်ပြဆွေးနွေးမှုများကို ယုံကြည်မှုရှိစွာ ပြုလုပ်နိုင်ခြင်း",
-"နိုင်ငံတကာ အစည်းအဝေးများကို ထိရောက်စွာ ပါဝင်နိုင်ခြင်း"
-],
-"en": [
-"Write concise, persuasive business emails and reports",
-"Deliver structured presentations with confidence",
-"Navigate international meetings effectively"
-]
-},
-"curriculum": {
-"my": [
-"အပိုင်း ၁: လုပ်ငန်းသုံး စာပေးစာယူ",
-"အပိုင်း ၂: အစည်းအဝေး ဦးဆောင်ဆွေးနွေးခြင်း",
-"အပိုင်း ၃: တင်ပြဆွေးနွေးမှု စွမ်းရည်",
-"အပိုင်း ၄: ညှိနှိုင်းဆွေးနွေးမှု လေ့ကျင့်ခန်းများ"
-],
-"en": [
-"Module 1: Corporate Correspondence",
-"Module 2: Meeting Facilitation",
-"Module 3: Presentation Skills",
-"Module 4: Case Study Negotiations"
-]
-}
-},
-{
-"id": "COURSE003",
-"category": "Exam Prep",
-"level": "Upper-Intermediate",
-"image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
-"duration": {
-"my": "၃ လ",
-"en": "3 Months"
-},
-"schedule": {
-"my": "အင်္ဂါ / ကြာသပတေး / စနေ (ည ၇:၀၀ - ၈:၃၀)",
-"en": "Tue / Thu / Sat (7:00 PM - 8:30 PM)"
-},
-"price": 120000,
-"teacher": {
-"my": "ဆရာ C (အမည်ထည့်သွင်းရန်)",
-"en": "Instructor C (Placeholder)"
-},
-"capacity": 20,
-"enrolled": 14,
-"registrationEnabled": true,
-"status": "available",
-"title": {
-"my": "IELTS အထူးပြင်ဆင်မှု သင်တန်း",
-"en": "IELTS Preparation Intensive"
-},
-"description": {
-"my": "Listening, Reading, Writing နှင့် Speaking ဘာသာရပ် ၄ ခုစလုံးအတွက် နည်းဗျူဟာနှင့် စမ်းသပ်စစ်ဆေးမှုများ ပါဝင်ပါသည်။",
-"en": "Comprehensive strategy and mock testing across Listening, Reading, Writing, and Speaking."
-},
-"objectives": {
-"my": [
-"IELTS အမှတ်ပေးစည်းမျဉ်းများကို ကောင်းစွာ နားလည်ခြင်း",
-"စာဖတ်ခြင်းနှင့် နားထောင်ခြင်းအတွက် အချိန်စီမံခန့်ခွဲမှု နည်းဗျူဟာများ",
-"Task 1 နှင့် Task 2 စာစီစာကုံးများကို အမှတ်ကောင်းရအောင် ရေးသားနိုင်ခြင်း"
-],
-"en": [
-"Understand IELTS scoring rubrics and band descriptors",
-"Apply time-management strategies for Reading & Listening",
-"Structure high-scoring Task 1 and Task 2 essays"
-]
-},
-"curriculum": {
-"my": [
-"အပိုင်း ၁: Academic Reading & Listening",
-"အပိုင်း ၂: Writing Task 1 & 2",
-"အပိုင်း ၃: Speaking အင်တာဗျူး လေ့ကျင့်ခြင်း",
-"အပိုင်း ၄: Mock Exam စစ်ဆေးခြင်း"
-],
-"en": [
-"Module 1: Academic Reading & Listening",
-"Module 2: Writing Task 1 & 2",
-"Module 3: Speaking Interviews",
-"Module 4: Full Mock Assessments"
-]
-}
-},
-{
-"id": "COURSE004",
-"category": "Speaking",
-"level": "Advanced",
-"image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
-"duration": {
-"my": "၆ ပတ်",
-"en": "6 Weeks"
-},
-"schedule": {
-"my": "တနင်္ဂနွေ (နေ့လယ် ၂:၀၀ - ၄:၃၀)",
-"en": "Sun (2:00 PM - 4:30 PM)"
-},
-"price": 65000,
-"teacher": {
-"my": "ဆရာ A (အမည်ထည့်သွင်းရန်)",
-"en": "Instructor A (Placeholder)"
-},
-"capacity": 15,
-"enrolled": 10,
-"registrationEnabled": false,
-"status": "closed",
-"title": {
-"my": "စကားပြောသွက်လက်မှုနှင့် လူထုရှေ့ပြောဆိုခြင်း",
-"en": "Fluency & Public Speaking"
-},
-"description": {
-"my": "အသံထွက်ကြည်လင်မှု၊ လက်တန်းစကားပြောခြင်း၊ စကားရည်လုပွဲ နည်းဗျူဟာနှင့် ဆွဲဆောင်မှုရှိသော တင်ပြမှုများကို လေ့ကျင့်ပါ။",
-"en": "Refine accent clarity, spontaneous thinking, debate techniques, and persuasive storytelling."
-},
-"objectives": {
-"my": [
-"အဖွဲ့အစည်းရှေ့တွင် စကားပြောကြောက်ရွံ့မှုကို ကျော်လွှားနိုင်ခြင်း",
-"လက်တန်းဆွေးနွေးချက်များကို စနစ်တကျ ဖွဲ့စည်းနိုင်ခြင်း",
-"အသံနေအသံထားနှင့် စည်းချက်ကို ထိရောက်စွာ အသုံးပြုနိုင်ခြင်း"
-],
-"en": [
-"Overcome speaking anxiety in group settings",
-"Organize impromptu arguments clearly",
-"Use vocal variety and pacing effectively"
-]
-},
-"curriculum": {
-"my": [
-"အပိုင်း ၁: မိန့်ခွန်းဖွဲ့စည်းပုံ",
-"အပိုင်း ၂: လက်တန်းစကားပြော",
-"အပိုင်း ၃: စကားရည်လုပွဲနှင့် တုံ့ပြန်ဆွေးနွေးခြင်း"
-],
-"en": [
-"Module 1: Speech Architecture",
-"Module 2: Impromptu Speaking",
-"Module 3: Debate & Rebuttal"
-]
-}
-}
-],
-
-
-  "teachers": [
     {
-      "id": "TEACHER001",
-      "name": { "my": "Teacher Aung", "en": "Instructor Name A" },
-      "photo": "img/teacher-1.jpg",
-      "role": { "my": "ဦးဆောင် အင်္ဂလိပ်စာ ဆရာ", "en": "Lead English Instructor" },
-      "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "specialization": {
-        "my": "အခြေခံအင်္ဂလိပ်စာနှင့် စကားပြောသွက်လက်မှု",
-        "en": "General English & Speaking Fluency"
-      },
-      "bio": {
-        "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
-        "en": "Placeholder biography. Update with verified academic credentials and teaching background."
-      }
+    "courses": [
+    {
+    "id": "COURSE001",
+    "category": "General",
+    "level": "Beginner",
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=800&q=80",
+    "duration": {
+    "my": "၃ လ",
+    "en": "3 Months"
     },
-    {
-      "id": "TEACHER002",
-      "name": { "my": "Teacher Aye", "en": "Instructor Name B" },
-      "photo": "img/teacher-2.jpg",
-      "role": { "my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ အထူးပြုဆရာ", "en": "Business Communication Specialist" },
-      "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "specialization": {
-        "my": "လုပ်ငန်းခွင်နှင့် ပရော်ဖက်ရှင်နယ် အင်္ဂလိပ်စာ",
-        "en": "Corporate & Professional English"
-      },
-      "bio": {
-        "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
-        "en": "Placeholder biography. Update with verified academic credentials and teaching background."
-      }
+    "schedule": {
+    "my": "တနင်္လာ / ဗုဒ္ဓဟူး / သောကြာ (ညနေ ၆:၃၀ - ၈:၀၀)",
+    "en": "Mon / Wed / Fri (6:30 PM - 8:00 PM)"
     },
-    {
-      "id": "TEACHER003",
-      "name": { "my": "Teacher Htet", "en": "Instructor Name C" },
-      "photo": "img/teacher-3.jpg",
-      "role": { "my": "စာမေးပွဲပြင်ဆင်မှု နည်းပြဆရာ", "en": "Exam Preparation Coach" },
-      "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
-      "specialization": {
-        "my": "IELTS နှင့် Academic Writing",
-        "en": "IELTS & Academic Writing"
-      },
-      "bio": {
-        "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
-        "en": "Placeholder biography. Update with verified academic credentials and teaching background."
-      }
+    "price": 50000,
+    "teacher": {
+    "my": "ဆရာ A (အမည်ထည့်သွင်းရန်)",
+    "en": "Instructor A (Placeholder)"
+    },
+    "capacity": 30,
+    "enrolled": 28,
+    "registrationEnabled": true,
+    "status": "available",
+    "title": {
+    "my": "အခြေခံအင်္ဂလိပ်စာ (General English)",
+    "en": "General English Foundation"
+    },
+    "description": {
+    "my": "နေ့စဉ်လူမှုဆက်ဆံရေးအတွက် အခြေခံသဒ္ဒါ၊ ဝေါဟာရနှင့် စကားပြောစွမ်းရည်ကို စနစ်တကျ တည်ဆောက်ပါ။",
+    "en": "Build core grammar, everyday vocabulary, and practical speaking confidence for daily communication."
+    },
+    "objectives": {
+    "my": [
+    "အခြေခံအင်္ဂလိပ်ဝါကျတည်ဆောက်ပုံနှင့် ကာလများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ခြင်း",
+    "အသံထွက်မှန်ကန်မှုနှင့် နားထောင်မှုစွမ်းရည်ကို တိုးတက်စေခြင်း",
+    "နေ့စဉ်စကားပြောဆိုမှုများတွင် ယုံကြည်မှုရှိစွာ ပါဝင်နိုင်ခြင်း"
+    ],
+    "en": [
+    "Master essential English sentence structures and tenses",
+    "Develop clear pronunciation and listening comprehension",
+    "Participate comfortably in everyday conversations"
+    ]
+    },
+    "curriculum": {
+    "my": [
+    "အပိုင်း ၁: အခြေခံသဒ္ဒါနှင့် ဝါကျတည်ဆောက်ပုံ",
+    "အပိုင်း ၂: နေ့စဉ်သုံး ဝေါဟာရများ",
+    "အပိုင်း ၃: နားထောင်မှုနှင့် အသံထွက်လေ့ကျင့်ခန်း",
+    "အပိုင်း ၄: လက်တွေ့စကားပြော လေ့ကျင့်ခြင်း"
+    ],
+    "en": [
+    "Module 1: Core Grammar & Syntax",
+    "Module 2: Everyday Vocabulary",
+    "Module 3: Listening & Pronunciation",
+    "Module 4: Practical Speaking"
+    ]
     }
-  ]
-,
+    },
+    {
+    "id": "COURSE002",
+    "category": "Business",
+    "level": "Intermediate",
+    "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+    "duration": {
+    "my": "၂ လ",
+    "en": "2 Months"
+    },
+    "schedule": {
+    "my": "စနေ / တနင်္ဂနွေ (နံနက် ၉:၀၀ - ၁၂:၀၀)",
+    "en": "Sat / Sun (9:00 AM - 12:00 PM)"
+    },
+    "price": 75000,
+    "teacher": {
+    "my": "ဆရာ B (အမည်ထည့်သွင်းရန်)",
+    "en": "Instructor B (Placeholder)"
+    },
+    "capacity": 25,
+    "enrolled": 25,
+    "registrationEnabled": true,
+    "status": "full",
+    "title": {
+    "my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ (Business English)",
+    "en": "Business English Communication"
+    },
+    "description": {
+    "my": "လုပ်ငန်းခွင် အီးမေးလ်ရေးသားခြင်း၊ တင်ပြဆွေးနွေးခြင်း၊ အစည်းအဝေးနှင့် ညှိနှိုင်းဆွေးနွေးမှု စွမ်းရည်များကို လေ့လာပါ။",
+    "en": "Master professional email writing, presentations, meetings, and workplace negotiation skills."
+    },
+    "objectives": {
+    "my": [
+    "တိကျပြတ်သားသော လုပ်ငန်းသုံးအီးမေးလ်နှင့် အစီရင်ခံစာများ ရေးသားနိုင်ခြင်း",
+    "တင်ပြဆွေးနွေးမှုများကို ယုံကြည်မှုရှိစွာ ပြုလုပ်နိုင်ခြင်း",
+    "နိုင်ငံတကာ အစည်းအဝေးများကို ထိရောက်စွာ ပါဝင်နိုင်ခြင်း"
+    ],
+    "en": [
+    "Write concise, persuasive business emails and reports",
+    "Deliver structured presentations with confidence",
+    "Navigate international meetings effectively"
+    ]
+    },
+    "curriculum": {
+    "my": [
+    "အပိုင်း ၁: လုပ်ငန်းသုံး စာပေးစာယူ",
+    "အပိုင်း ၂: အစည်းအဝေး ဦးဆောင်ဆွေးနွေးခြင်း",
+    "အပိုင်း ၃: တင်ပြဆွေးနွေးမှု စွမ်းရည်",
+    "အပိုင်း ၄: ညှိနှိုင်းဆွေးနွေးမှု လေ့ကျင့်ခန်းများ"
+    ],
+    "en": [
+    "Module 1: Corporate Correspondence",
+    "Module 2: Meeting Facilitation",
+    "Module 3: Presentation Skills",
+    "Module 4: Case Study Negotiations"
+    ]
+    }
+    },
+    {
+    "id": "COURSE003",
+    "category": "Exam Prep",
+    "level": "Upper-Intermediate",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
+    "duration": {
+    "my": "၃ လ",
+    "en": "3 Months"
+    },
+    "schedule": {
+    "my": "အင်္ဂါ / ကြာသပတေး / စနေ (ည ၇:၀၀ - ၈:၃၀)",
+    "en": "Tue / Thu / Sat (7:00 PM - 8:30 PM)"
+    },
+    "price": 120000,
+    "teacher": {
+    "my": "ဆရာ C (အမည်ထည့်သွင်းရန်)",
+    "en": "Instructor C (Placeholder)"
+    },
+    "capacity": 20,
+    "enrolled": 14,
+    "registrationEnabled": true,
+    "status": "available",
+    "title": {
+    "my": "IELTS အထူးပြင်ဆင်မှု သင်တန်း",
+    "en": "IELTS Preparation Intensive"
+    },
+    "description": {
+    "my": "Listening, Reading, Writing နှင့် Speaking ဘာသာရပ် ၄ ခုစလုံးအတွက် နည်းဗျူဟာနှင့် စမ်းသပ်စစ်ဆေးမှုများ ပါဝင်ပါသည်။",
+    "en": "Comprehensive strategy and mock testing across Listening, Reading, Writing, and Speaking."
+    },
+    "objectives": {
+    "my": [
+    "IELTS အမှတ်ပေးစည်းမျဉ်းများကို ကောင်းစွာ နားလည်ခြင်း",
+    "စာဖတ်ခြင်းနှင့် နားထောင်ခြင်းအတွက် အချိန်စီမံခန့်ခွဲမှု နည်းဗျူဟာများ",
+    "Task 1 နှင့် Task 2 စာစီစာကုံးများကို အမှတ်ကောင်းရအောင် ရေးသားနိုင်ခြင်း"
+    ],
+    "en": [
+    "Understand IELTS scoring rubrics and band descriptors",
+    "Apply time-management strategies for Reading & Listening",
+    "Structure high-scoring Task 1 and Task 2 essays"
+    ]
+    },
+    "curriculum": {
+    "my": [
+    "အပိုင်း ၁: Academic Reading & Listening",
+    "အပိုင်း ၂: Writing Task 1 & 2",
+    "အပိုင်း ၃: Speaking အင်တာဗျူး လေ့ကျင့်ခြင်း",
+    "အပိုင်း ၄: Mock Exam စစ်ဆေးခြင်း"
+    ],
+    "en": [
+    "Module 1: Academic Reading & Listening",
+    "Module 2: Writing Task 1 & 2",
+    "Module 3: Speaking Interviews",
+    "Module 4: Full Mock Assessments"
+    ]
+    }
+    },
+    {
+    "id": "COURSE004",
+    "category": "Speaking",
+    "level": "Advanced",
+    "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+    "duration": {
+    "my": "၆ ပတ်",
+    "en": "6 Weeks"
+    },
+    "schedule": {
+    "my": "တနင်္ဂနွေ (နေ့လယ် ၂:၀၀ - ၄:၃၀)",
+    "en": "Sun (2:00 PM - 4:30 PM)"
+    },
+    "price": 65000,
+    "teacher": {
+    "my": "ဆရာ A (အမည်ထည့်သွင်းရန်)",
+    "en": "Instructor A (Placeholder)"
+    },
+    "capacity": 15,
+    "enrolled": 10,
+    "registrationEnabled": false,
+    "status": "closed",
+    "title": {
+    "my": "စကားပြောသွက်လက်မှုနှင့် လူထုရှေ့ပြောဆိုခြင်း",
+    "en": "Fluency & Public Speaking"
+    },
+    "description": {
+    "my": "အသံထွက်ကြည်လင်မှု၊ လက်တန်းစကားပြောခြင်း၊ စကားရည်လုပွဲ နည်းဗျူဟာနှင့် ဆွဲဆောင်မှုရှိသော တင်ပြမှုများကို လေ့ကျင့်ပါ။",
+    "en": "Refine accent clarity, spontaneous thinking, debate techniques, and persuasive storytelling."
+    },
+    "objectives": {
+    "my": [
+    "အဖွဲ့အစည်းရှေ့တွင် စကားပြောကြောက်ရွံ့မှုကို ကျော်လွှားနိုင်ခြင်း",
+    "လက်တန်းဆွေးနွေးချက်များကို စနစ်တကျ ဖွဲ့စည်းနိုင်ခြင်း",
+    "အသံနေအသံထားနှင့် စည်းချက်ကို ထိရောက်စွာ အသုံးပြုနိုင်ခြင်း"
+    ],
+    "en": [
+    "Overcome speaking anxiety in group settings",
+    "Organize impromptu arguments clearly",
+    "Use vocal variety and pacing effectively"
+    ]
+    },
+    "curriculum": {
+    "my": [
+    "အပိုင်း ၁: မိန့်ခွန်းဖွဲ့စည်းပုံ",
+    "အပိုင်း ၂: လက်တန်းစကားပြော",
+    "အပိုင်း ၃: စကားရည်လုပွဲနှင့် တုံ့ပြန်ဆွေးနွေးခြင်း"
+    ],
+    "en": [
+    "Module 1: Speech Architecture",
+    "Module 2: Impromptu Speaking",
+    "Module 3: Debate & Rebuttal"
+    ]
+    }
+    }
+    ],
 
-"testimonials": [
-{
-"name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
-"course": { "my": "အခြေခံအင်္ဂလိပ်စာ", "en": "General English Foundation" },
-"quote": {
-"my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
-"en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
-}
-},
-{
-"name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
-"course": { "my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ", "en": "Business English Communication" },
-"quote": {
-"my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
-"en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
-}
-},
-{
-"name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
-"course": { "my": "IELTS အထူးပြင်ဆင်မှု သင်တန်း", "en": "IELTS Preparation Intensive" },
-"quote": {
-"my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
-"en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
-}
-}
-]
-}
+
+      "teachers": [
+        {
+          "id": "TEACHER001",
+          "name": { "my": "Teacher Aung", "en": "Instructor Name A" },
+          "photo": "./img/teacher-1.jpg",
+          "role": { "my": "ဦးဆောင် အင်္ဂလိပ်စာ ဆရာ", "en": "Lead English Instructor" },
+          "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "specialization": {
+            "my": "အခြေခံအင်္ဂလိပ်စာနှင့် စကားပြောသွက်လက်မှု",
+            "en": "General English & Speaking Fluency"
+          },
+          "bio": {
+            "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
+            "en": "Placeholder biography. Update with verified academic credentials and teaching background."
+          }
+        },
+        {
+          "id": "TEACHER002",
+          "name": { "my": "Teacher Aye", "en": "Instructor Name B" },
+          "photo": "./img/teacher-2.jpg",
+          "role": { "my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ အထူးပြုဆရာ", "en": "Business Communication Specialist" },
+          "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "specialization": {
+            "my": "လုပ်ငန်းခွင်နှင့် ပရော်ဖက်ရှင်နယ် အင်္ဂလိပ်စာ",
+            "en": "Corporate & Professional English"
+          },
+          "bio": {
+            "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
+            "en": "Placeholder biography. Update with verified academic credentials and teaching background."
+          }
+        },
+        {
+          "id": "TEACHER003",
+          "name": { "my": "Teacher Htet", "en": "Instructor Name C" },
+          "photo": "./img/teacher-3.jpg",
+          "role": { "my": "စာမေးပွဲပြင်ဆင်မှု နည်းပြဆရာ", "en": "Exam Preparation Coach" },
+          "qualifications": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "experience": { "my": "အတည်ပြုရန် ကျန်ရှိ", "en": "Pending verification" },
+          "specialization": {
+            "my": "IELTS နှင့် Academic Writing",
+            "en": "IELTS & Academic Writing"
+          },
+          "bio": {
+            "my": "ကိုယ်ရေးအကျဉ်း (နမူနာ)။ အတည်ပြုပြီးသော ပညာအရည်အချင်းနှင့် သင်ကြားရေးအတွေ့အကြုံများ ထည့်သွင်းပါ။",
+            "en": "Placeholder biography. Update with verified academic credentials and teaching background."
+          }
+        }
+      ]
+    ,
+
+    "testimonials": [
+    {
+    "name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
+    "course": { "my": "အခြေခံအင်္ဂလိပ်စာ", "en": "General English Foundation" },
+    "quote": {
+    "my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
+    "en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
+    }
+    },
+    {
+    "name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
+    "course": { "my": "လုပ်ငန်းသုံး အင်္ဂလိပ်စာ", "en": "Business English Communication" },
+    "quote": {
+    "my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
+    "en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
+    }
+    },
+    {
+    "name": { "my": "ကျောင်းသားအမည် (နမူနာ)", "en": "Student Name (Placeholder)" },
+    "course": { "my": "IELTS အထူးပြင်ဆင်မှု သင်တန်း", "en": "IELTS Preparation Intensive" },
+    "quote": {
+    "my": "ကျောင်းသားသုံးသပ်ချက် (နမူနာ)။ တက်ရောက်ပြီးသော ကျောင်းသားများထံမှ အတည်ပြုပြီးသော သုံးသပ်ချက်များဖြင့် အစားထိုးပါ။",
+    "en": "Placeholder review. Replace with verified student feedback once collected from enrolled cohorts."
+    }
+    }
+    ]
+    }
