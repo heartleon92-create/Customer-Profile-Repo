@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Color of Us — Official Theatre & Performing Arts Organization. Storytelling, artistic expression, and community through theatre.">
+    <title>Color of Us — Official Theatre Website</title>
+
+    <!-- ============================================================
+         TAILWIND CSS CDN
+         ============================================================ -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        warm: {
+                            bg: '#FAF8F3',
+                            bgAlt: '#F1EDE5',
+                            card: '#FFFFFF',
+                            text: '#302A32',
+                            muted: '#716A70',
+                            accent: '#A56B55',
+                            gold: '#C5A46D',
+                            rose: '#E8D5D0',
+                            plum: '#463443',
+                            border: '#E8E0D6'
+                        },
+                        pc: {
+                            navy: '#0a1628',
+                            navyDeep: '#061020',
+                            gold: '#d4af37',
+                            goldLight: '#e8c87a'
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'Georgia', '"Noto Sans Myanmar"', 'serif'],
+                        body: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"Noto Sans Myanmar"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- ============================================================
+         GOOGLE FONTS
+         ============================================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Myanmar:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ============================================================
+         INTERNAL CUSTOM CSS (only where Tailwind is insufficient)
+         ============================================================ -->
+    <style>
+        /* ---------- Base ---------- */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #FAF8F3;
+            color: #302A32;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans Myanmar', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Myanmar typography readability */
+        html[lang="my"] body,
+        html[lang="my"] .font-display {
+            font-family: 'Noto Sans Myanmar', 'Inter', sans-serif;
+            line-height: 1.85;
+        }
+
+        /* ---------- Sponsor Strip Gradient (dark navy for sponsor identity) ---------- */
+        .sponsor-strip-bg {
+            background: linear-gradient(90deg, #061020 0%, #0a1628 50%, #061020 100%);
+        }
+
+        /* ---------- Header ---------- */
+        .header-glass {
+            background: rgba(250, 248, 243, 0.92);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* ---------- Hero animations ---------- */
+        @keyframes heroFadeUp {
+            from { opacity: 0; transform: translateY(28px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .hero-anim-1 { animation: heroFadeUp 0.9s cubic-bezier(0.25,0.46,0.45,0.94) 0.1s both; }
+        .hero-anim-2 { animation: heroFadeUp 0.9s cubic-bezier(0.25,0.46,0.45,0.94) 0.25s both; }
+        .hero-anim-3 { animation: heroFadeUp 0.9s cubic-bezier(0.25,0.46,0.45,0.94) 0.4s both; }
+        .hero-anim-4 { animation: heroFadeUp 0.9s cubic-bezier(0.25,0.46,0.45,0.94) 0.55s both; }
+
+        @keyframes scrollBounce {
+            0%, 100% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(10px); opacity: 0.4; }
+        }
+        .scroll-dot { animation: scrollBounce 1.8s ease-in-out infinite; }
+
+        /* ---------- Scroll Reveal ---------- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.25,0.46,0.45,0.94),
+                        transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ---------- Sponsor Banner Background ---------- */
+        .sponsor-banner-bg {
+            background-image: url('../img/adsBanner.png');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: 65% center;
+            background-color: #061020;
+        }
+        .sponsor-banner-bg.no-image {
+            background-image: linear-gradient(135deg, #061020 0%, #0a1628 40%, #1e3a5f 100%);
+        }
+
+        /* ---------- Sponsor Scrim ---------- */
+        .sponsor-scrim {
+            background: linear-gradient(
+                90deg,
+                rgba(4, 12, 25, 0.94) 0%,
+                rgba(4, 12, 25, 0.82) 38%,
+                rgba(4, 12, 25, 0.35) 70%,
+                rgba(4, 12, 25, 0.15) 100%
+            );
+        }
+        @media (max-width: 640px) {
+            .sponsor-scrim {
+                background: linear-gradient(
+                    180deg,
+                    rgba(4, 12, 25, 0.72) 0%,
+                    rgba(4, 12, 25, 0.88) 55%,
+                    rgba(4, 12, 25, 0.96) 100%
+                );
+            }
+        }
+
+        /* ---------- Mobile Drawer Transition ---------- */
+        .mobile-drawer {
+            transform: translateX(100%);
+            transition: transform 0.35s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+        .mobile-drawer.is-open {
+            transform: translateX(0);
+        }
+
+        /* ---------- Hamburger ---------- */
+        .hamburger span {
+            transition: transform 0.3s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.2s;
+        }
+        .hamburger.is-active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .hamburger.is-active span:nth-child(2) { opacity: 0; }
+        .hamburger.is-active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        /* ---------- Lightbox ---------- */
+        .lightbox {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .lightbox.is-open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* ---------- Gallery hover ---------- */
+        .gallery-item img {
+            transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+        .gallery-item .gallery-overlay {
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* ---------- Production card hover ---------- */
+        .production-card {
+            transition: transform 0.35s cubic-bezier(0.25,0.46,0.45,0.94),
+                        box-shadow 0.35s ease;
+        }
+        .production-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 50px rgba(70, 52, 67, 0.15);
+        }
+        .production-card:hover .production-img {
+            transform: scale(1.06);
+        }
+        .production-img {
+            transition: transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+
+        /* ---------- Nav link underline ---------- */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #A56B55;
+            transition: width 0.35s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+        .nav-link:hover::after,
+        .nav-link.is-active::after {
+            width: 100%;
+        }
+
+        /* ---------- Back to top ---------- */
+        .back-to-top {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.35s cubic-bezier(0.25,0.46,0.45,0.94);
+        }
+        .back-to-top.is-visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        /* ---------- Reduced motion ---------- */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+            .reveal { opacity: 1; transform: none; }
+            .hero-anim-1, .hero-anim-2, .hero-anim-3, .hero-anim-4 { animation: none; }
+        }
+
+        /* ---------- Scrollbar (subtle) ---------- */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #F1EDE5; }
+        ::-webkit-scrollbar-thumb { background: #E8E0D6; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #C5A46D; }
+    </style>
+</head>
+
+<body class="bg-warm-bg text-warm-text antialiased">
+
+<!-- ============================================================
+     PLACEMENT A — TOP ANNOUNCEMENT STRIP
+     ============================================================ -->
+<div id="sponsorStrip" class="sponsor-strip-bg border-b border-pc-gold/25 relative z-[1001]" role="banner" aria-label="Technology Sponsor Announcement">
+    <div class="w-[94%] max-w-[1400px] mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 py-2.5">
+        <a id="stripLogoLink" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center flex-shrink-0 hover:opacity-85 transition-opacity"
+           aria-label="Profile Craft — Technology Sponsor">
+            <img id="stripLogo" src="" alt="Profile Craft Logo" class="h-5 md:h-[22px] w-auto object-contain">
+        </a>
+        <p id="stripText" class="text-[0.68rem] md:text-[0.78rem] text-white/85 tracking-wide text-center leading-snug order-3 md:order-2 basis-full md:basis-auto"></p>
+        <a id="stripCta" href="#" target="_blank" rel="noopener noreferrer"
+           class="text-[0.7rem] md:text-[0.78rem] font-semibold text-pc-goldLight tracking-wide whitespace-nowrap hover:text-pc-gold transition-colors order-2 md:order-3"></a>
+    </div>
+</div>
+
+<!-- ============================================================
+     HEADER / NAVIGATION
+     ============================================================ -->
+<header class="sticky top-0 z-[1000] header-glass border-b border-warm-border transition-shadow duration-300" id="siteHeader">
+    <div class="w-[90%] max-w-[1280px] mx-auto h-16 md:h-[72px] flex items-center justify-between gap-4">
+
+        <!-- Brand -->
+        <a href="#home" class="flex items-center gap-2 flex-shrink-0" aria-label="Color of Us — Home">
+            <img id="siteLogo" src="" alt="Color of Us Logo" class="h-7 md:h-9 w-auto object-contain">
+            <span id="siteBrandName" class="font-display text-base md:text-lg font-semibold text-warm-plum tracking-wider whitespace-nowrap">Color of Us</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Main Navigation">
+            <a href="#home" class="nav-link nav-link-item is-active text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="home"></a>
+            <a href="#about" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="about"></a>
+            <a href="#productions" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="productions"></a>
+            <a href="#gallery" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="gallery"></a>
+            <a href="#videos" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="videos"></a>
+            <a href="#news" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="news"></a>
+            <a href="#contact" class="nav-link nav-link-item text-[0.85rem] font-medium text-warm-muted hover:text-warm-accent transition-colors" data-nav="contact"></a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-3 flex-shrink-0">
+            <button id="langSwitch"
+                    class="text-[0.78rem] font-semibold text-warm-accent border border-warm-accent/35 rounded-md px-3 py-1.5 tracking-wide hover:bg-warm-accent/10 hover:border-warm-accent transition-all whitespace-nowrap"
+                    aria-label="Switch Language">
+                <span id="langLabel">English</span>
+            </button>
+            <button id="hamburger"
+                    class="hamburger lg:hidden flex flex-col gap-[5px] p-1.5 w-9 h-9 items-center justify-center"
+                    aria-label="Open Menu" aria-expanded="false">
+                <span class="block w-[22px] h-[2px] bg-warm-plum rounded"></span>
+                <span class="block w-[22px] h-[2px] bg-warm-plum rounded"></span>
+                <span class="block w-[22px] h-[2px] bg-warm-plum rounded"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer"
+         class="mobile-drawer lg:hidden fixed top-16 left-0 right-0 bottom-0 bg-warm-bg z-[999] overflow-y-auto px-[6%] pt-6 pb-12"
+         aria-hidden="true">
+        <nav class="flex flex-col gap-1" aria-label="Mobile Navigation">
+            <a href="#home" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="home"></a>
+            <a href="#about" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="about"></a>
+            <a href="#productions" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="productions"></a>
+            <a href="#gallery" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="gallery"></a>
+            <a href="#videos" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="videos"></a>
+            <a href="#news" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="news"></a>
+            <a href="#contact" class="mobile-link font-display text-xl text-warm-text py-3 border-b border-warm-border hover:text-warm-accent hover:pl-2 transition-all" data-nav="contact"></a>
+        </nav>
+
+        <!-- PLACEMENT C — Mobile Menu Sponsor Credit -->
+        <div class="mt-10">
+            <div class="h-px bg-gradient-to-r from-transparent via-pc-gold/40 to-transparent mb-4"></div>
+            <p id="mobileSponsorLabel" class="text-[0.7rem] font-semibold tracking-[0.12em] uppercase text-pc-gold mb-2"></p>
+            <a id="mobileSponsorLink" href="#" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-[0.82rem] text-warm-muted hover:text-pc-navy transition-colors flex-wrap">
+                <img id="mobileSponsorLogo" src="" alt="Profile Craft" class="h-[18px] w-auto object-contain">
+                <span id="mobileSponsorText"></span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section class="relative min-h-[calc(100vh-108px)] flex items-center justify-center overflow-hidden bg-warm-bgAlt" id="home">
+    <div class="absolute inset-0 z-0">
+        <img id="heroImage" src="" alt="" class="w-full h-full object-cover">
+    </div>
+    <!-- Warm, light overlay (not overly dark) -->
+    <div class="absolute inset-0 z-[1] bg-gradient-to-b from-warm-plum/55 via-warm-plum/40 to-warm-plum/65"></div>
+
+    <div class="relative z-[2] text-center max-w-3xl px-[6%] py-12">
+        <p id="heroEyebrow" class="hero-anim-1 text-[0.78rem] font-semibold tracking-[0.22em] uppercase text-warm-gold mb-4"></p>
+        <h1 id="heroTitle" class="hero-anim-2 font-display text-[clamp(3rem,8vw,6rem)] font-bold leading-[1.05] tracking-tight text-white mb-6"></h1>
+        <p id="heroSubtitle" class="hero-anim-3 text-[clamp(0.95rem,1.6vw,1.15rem)] text-white/90 max-w-xl mx-auto leading-relaxed mb-8"></p>
+        <div class="hero-anim-4 flex flex-col sm:flex-row gap-4 justify-center items-stretch sm:items-center">
+            <a href="#productions"
+               class="inline-flex items-center justify-center font-semibold text-[0.85rem] tracking-wide px-7 py-3.5 rounded-lg bg-warm-accent text-white border border-warm-accent hover:bg-[#8f5a46] hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(165,107,85,0.35)] transition-all min-h-[44px]"
+               id="heroCtaPrimary"></a>
+            <a href="#about"
+               class="inline-flex items-center justify-center font-semibold text-[0.85rem] tracking-wide px-7 py-3.5 rounded-lg bg-white/10 text-white border border-white/40 hover:bg-white/20 hover:-translate-y-0.5 transition-all min-h-[44px] backdrop-blur-sm"
+               id="heroCtaSecondary"></a>
+        </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-[2] w-6 h-10 border border-warm-gold/60 rounded-xl flex items-start justify-center pt-1.5" aria-hidden="true">
+        <span class="scroll-dot block w-[3px] h-2 bg-warm-gold rounded"></span>
+    </div>
+</section>
+
+<!-- ============================================================
+     ABOUT SECTION — Editorial split layout
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bg" id="about">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+            <div class="lg:col-span-6 reveal">
+                <p id="aboutEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+                <h2 id="aboutTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold leading-tight text-warm-text mb-4"></h2>
+                <p id="aboutLead" class="text-[1.05rem] text-warm-text leading-relaxed mb-5 font-medium"></p>
+                <div id="aboutParagraphs" class="space-y-4"></div>
+
+                <div class="grid sm:grid-cols-2 gap-4 mt-7">
+                    <div class="bg-warm-rose/40 border border-warm-border rounded-xl p-5">
+                        <h3 id="aboutVisionTitle" class="font-display text-base font-semibold text-warm-plum mb-2"></h3>
+                        <p id="aboutVisionText" class="text-[0.82rem] text-warm-muted leading-relaxed"></p>
+                    </div>
+                    <div class="bg-warm-rose/40 border border-warm-border rounded-xl p-5">
+                        <h3 id="aboutMissionTitle" class="font-display text-base font-semibold text-warm-plum mb-2"></h3>
+                        <p id="aboutMissionText" class="text-[0.82rem] text-warm-muted leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <p id="aboutPlaceholderNote" class="text-[0.72rem] text-warm-muted italic mt-5"></p>
+            </div>
+
+            <div class="lg:col-span-6 reveal relative">
+                <div class="grid grid-cols-12 gap-4">
+                    <div class="col-span-8 rounded-2xl overflow-hidden border border-warm-border shadow-sm">
+                        <img id="aboutImage1" src="" alt="" class="w-full aspect-[3/2] object-cover" loading="lazy">
+                    </div>
+                    <div class="col-span-4 self-end rounded-2xl overflow-hidden border border-warm-border shadow-sm">
+                        <img id="aboutImage2" src="" alt="" class="w-full aspect-[3/4] object-cover" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     PRODUCTIONS SECTION
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bgAlt" id="productions">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="reveal mb-12 max-w-2xl">
+            <p id="productionsEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+            <h2 id="productionsTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-warm-text mb-3"></h2>
+            <p id="productionsDesc" class="text-[0.95rem] text-warm-muted leading-relaxed"></p>
+        </div>
+
+        <div id="productionsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-7"></div>
+
+        <p id="productionsPlaceholderNote" class="text-[0.72rem] text-warm-muted italic mt-8 text-center"></p>
+    </div>
+</section>
+
+<!-- ============================================================
+     PLACEMENT B — DEDICATED SPONSOR ADVERTISEMENT SECTION
+     ============================================================ -->
+<section class="py-12 md:py-16 bg-warm-bg" id="sponsor" aria-label="Profile Craft Technology Sponsor">
+    <div class="w-[94%] sm:w-[90%] lg:w-[80%] max-w-[1600px] mx-auto lg:aspect-[5/2]">
+
+        <div class="relative w-full h-full rounded-[18px] md:rounded-3xl overflow-hidden border border-warm-border shadow-[0_20px_60px_rgba(70,52,67,0.15)] bg-pc-navyDeep">
+
+            <!-- Background Advertisement Image -->
+            <div id="sponsorBannerBg" class="sponsor-banner-bg absolute inset-0 z-0" role="img" aria-label="Profile Craft — Technology Company & Digital Solutions Provider"></div>
+
+            <!-- Directional Gradient Overlay -->
+            <div class="sponsor-scrim absolute inset-0 z-[1]"></div>
+
+            <!-- Sponsor Content -->
+            <div class="relative z-[2] h-full flex flex-col justify-center px-5 py-7 sm:px-8 sm:py-10 lg:px-14 lg:py-12 max-w-full lg:max-w-[65%]">
+
+                <span id="sponsorBadge" class="inline-flex self-start text-[0.6rem] md:text-[0.65rem] font-bold tracking-[0.16em] uppercase text-pc-goldLight border border-pc-gold/45 bg-pc-gold/10 px-2.5 md:px-3.5 py-1.5 rounded backdrop-blur-sm mb-3 md:mb-4"></span>
+
+                <h2 id="sponsorHeadline" class="font-display text-[1.15rem] sm:text-[1.5rem] lg:text-[2.1rem] font-bold leading-tight text-white mb-3 md:mb-4 tracking-tight"></h2>
+
+                <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2 flex-wrap mb-3 md:mb-4">
+                    <span class="font-body text-[0.82rem] sm:text-[0.95rem] font-extrabold tracking-[0.14em] text-pc-gold uppercase">PROFILE CRAFT</span>
+                    <span id="sponsorTagline" class="text-[0.72rem] sm:text-[0.8rem] font-medium text-white/75 tracking-wide"></span>
+                </div>
+
+                <p id="sponsorDescription" class="text-[0.76rem] sm:text-[0.85rem] text-white/78 leading-relaxed mb-4 md:mb-5 max-w-xl"></p>
+
+                <div id="sponsorServices" class="flex flex-col sm:flex-row gap-2 sm:gap-3 mb-4 md:mb-5"></div>
+
+                <div class="flex flex-col sm:flex-row gap-2.5 sm:gap-3">
+                    <a id="sponsorCtaPrimary" href="#" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center text-[0.76rem] sm:text-[0.8rem] font-bold tracking-wide px-5 py-2.5 rounded-md bg-pc-gold text-pc-navyDeep border border-pc-gold hover:bg-pc-goldLight hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,0.3)] transition-all min-h-[44px]"></a>
+                    <a id="sponsorCtaSecondary" href="#" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center text-[0.76rem] sm:text-[0.8rem] font-semibold tracking-wide px-5 py-2.5 rounded-md bg-transparent text-white border border-white/40 hover:border-pc-gold hover:text-pc-goldLight hover:-translate-y-0.5 transition-all min-h-[44px]"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     PHOTO GALLERY SECTION — Asymmetrical grid with category filter
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bg" id="gallery">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="reveal mb-8 max-w-2xl">
+            <p id="photosEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+            <h2 id="photosTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-warm-text mb-3"></h2>
+            <p id="photosDesc" class="text-[0.95rem] text-warm-muted leading-relaxed"></p>
+        </div>
+
+        <div id="photoFilters" class="reveal flex flex-wrap gap-2 mb-8"></div>
+
+        <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4 auto-rows-[160px] md:auto-rows-[200px]"></div>
+
+        <p id="photosPlaceholderNote" class="text-[0.72rem] text-warm-muted italic mt-8 text-center"></p>
+    </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox fixed inset-0 z-[2000] flex items-center justify-center p-4" aria-hidden="true" role="dialog" aria-label="Image Viewer">
+    <div id="lightboxBackdrop" class="absolute inset-0 bg-[rgba(48,42,50,0.94)] backdrop-blur-md"></div>
+    <div class="relative z-[1] max-w-4xl w-full text-center">
+        <button id="lightboxClose" class="absolute -top-10 right-0 text-3xl text-white w-11 h-11 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors" aria-label="Close Lightbox">×</button>
+        <button id="lightboxPrev" class="absolute top-1/2 -translate-y-1/2 -left-12 md:-left-16 text-4xl text-white w-12 h-12 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors" aria-label="Previous Image">‹</button>
+        <button id="lightboxNext" class="absolute top-1/2 -translate-y-1/2 -right-12 md:-right-16 text-4xl text-white w-12 h-12 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors" aria-label="Next Image">›</button>
+        <img id="lightboxImage" src="" alt="" class="max-w-full max-h-[80vh] object-contain rounded-xl mx-auto">
+        <p id="lightboxCaption" class="text-[0.85rem] text-white/80 mt-4"></p>
+    </div>
+</div>
+
+<!-- ============================================================
+     VIDEO GALLERY SECTION
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bgAlt" id="videos">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="reveal mb-12 max-w-2xl">
+            <p id="videosEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+            <h2 id="videosTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-warm-text mb-3"></h2>
+            <p id="videosDesc" class="text-[0.95rem] text-warm-muted leading-relaxed"></p>
+        </div>
+
+        <div id="videosGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-7"></div>
+
+        <p id="videosPlaceholderNote" class="text-[0.72rem] text-warm-muted italic mt-8 text-center"></p>
+    </div>
+</section>
+
+<!-- ============================================================
+     NEWS & UPDATES SECTION
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bg" id="news">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="reveal mb-12 max-w-2xl">
+            <p id="newsEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+            <h2 id="newsTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-warm-text mb-3"></h2>
+            <p id="newsDesc" class="text-[0.95rem] text-warm-muted leading-relaxed"></p>
+        </div>
+
+        <div id="newsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-7"></div>
+
+        <p id="newsPlaceholderNote" class="text-[0.72rem] text-warm-muted italic mt-8 text-center"></p>
+    </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section class="py-20 md:py-28 bg-warm-bgAlt" id="contact">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+
+            <div class="reveal">
+                <p id="contactEyebrow" class="text-[0.72rem] font-semibold tracking-[0.18em] uppercase text-warm-accent mb-2"></p>
+                <h2 id="contactTitle" class="font-display text-[clamp(1.8rem,4vw,2.8rem)] font-semibold text-warm-text mb-4"></h2>
+                <p id="contactDesc" class="text-[0.95rem] text-warm-muted leading-relaxed mb-8"></p>
+
+                <div class="flex flex-col gap-5 mb-8">
+                    <div class="flex flex-col gap-0.5">
+                        <span id="contactEmailLabel" class="text-[0.7rem] font-semibold tracking-[0.1em] uppercase text-warm-accent"></span>
+                        <a id="contactEmailLink" href="#" class="text-[0.95rem] text-warm-text hover:text-warm-accent transition-colors"></a>
+                        <span id="contactEmailNote" class="text-[0.68rem] text-warm-muted italic"></span>
+                    </div>
+                    <div class="flex flex-col gap-0.5">
+                        <span id="contactLocationLabel" class="text-[0.7rem] font-semibold tracking-[0.1em] uppercase text-warm-accent"></span>
+                        <span id="contactLocationValue" class="text-[0.95rem] text-warm-text"></span>
+                        <span id="contactLocationNote" class="text-[0.68rem] text-warm-muted italic"></span>
+                    </div>
+                </div>
+
+                <div>
+                    <span id="contactSocialLabel" class="block text-[0.7rem] font-semibold tracking-[0.1em] uppercase text-warm-accent mb-2"></span>
+                    <div id="contactSocialLinks" class="flex gap-2"></div>
+                    <span id="contactSocialNote" class="text-[0.68rem] text-warm-muted italic mt-1 block"></span>
+                </div>
+            </div>
+
+            <div class="reveal">
+                <form id="contactForm" class="bg-warm-card border border-warm-border rounded-2xl p-6 md:p-8 shadow-sm" novalidate>
+                    <div class="mb-5">
+                        <label id="formNameLabel" for="contactName" class="block text-[0.78rem] font-semibold text-warm-text mb-1.5"></label>
+                        <input type="text" id="contactName" name="name" required
+                               class="w-full text-[0.88rem] text-warm-text bg-warm-bg border border-warm-border rounded-lg px-3.5 py-3 outline-none focus:border-warm-accent focus:ring-[3px] focus:ring-warm-accent/15 transition-all">
+                    </div>
+                    <div class="mb-5">
+                        <label id="formEmailLabel" for="contactEmail" class="block text-[0.78rem] font-semibold text-warm-text mb-1.5"></label>
+                        <input type="email" id="contactEmail" name="email" required
+                               class="w-full text-[0.88rem] text-warm-text bg-warm-bg border border-warm-border rounded-lg px-3.5 py-3 outline-none focus:border-warm-accent focus:ring-[3px] focus:ring-warm-accent/15 transition-all">
+                    </div>
+                    <div class="mb-5">
+                        <label id="formMessageLabel" for="contactMessage" class="block text-[0.78rem] font-semibold text-warm-text mb-1.5"></label>
+                        <textarea id="contactMessage" name="message" rows="5" required
+                                  class="w-full text-[0.88rem] text-warm-text bg-warm-bg border border-warm-border rounded-lg px-3.5 py-3 outline-none focus:border-warm-accent focus:ring-[3px] focus:ring-warm-accent/15 transition-all resize-y min-h-[120px]"></textarea>
+                    </div>
+                    <button id="formSubmit" type="submit"
+                            class="w-full inline-flex items-center justify-center font-semibold text-[0.85rem] tracking-wide px-7 py-3.5 rounded-lg bg-warm-accent text-white border border-warm-accent hover:bg-[#8f5a46] hover:-translate-y-0.5 transition-all min-h-[44px]"></button>
+                    <p id="formNote" class="text-[0.7rem] text-warm-muted italic mt-4 text-center"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FOOTER — Redesigned, warm, balanced
+     ============================================================ -->
+<footer class="bg-warm-bgAlt border-t border-warm-border pt-16 pb-6">
+    <div class="w-[90%] max-w-[1280px] mx-auto">
+
+        <!-- Main Footer Columns -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1.2fr] gap-10 lg:gap-12 pb-10">
+
+            <!-- Column 1 — Color of Us -->
+            <div>
+                <img id="footerLogo" src="" alt="Color of Us Logo" class="h-10 w-auto object-contain mb-4">
+                <p id="footerBrandDesc" class="text-[0.85rem] text-warm-muted leading-relaxed max-w-sm"></p>
+            </div>
+
+            <!-- Column 2 — Quick Navigation -->
+            <div>
+                <h3 id="footerQuickLinksHeading" class="font-display text-base font-semibold text-warm-text mb-4"></h3>
+                <div class="flex flex-col">
+                    <a href="#home" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="home"></a>
+                    <a href="#about" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="about"></a>
+                    <a href="#productions" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="productions"></a>
+                    <a href="#gallery" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="gallery"></a>
+                    <a href="#videos" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="videos"></a>
+                    <a href="#news" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="news"></a>
+                    <a href="#contact" class="footer-nav-link text-[0.82rem] text-warm-muted py-1.5 hover:text-warm-accent hover:pl-1 transition-all" data-nav="contact"></a>
+                </div>
+            </div>
+
+            <!-- Column 3 — Contact Information -->
+            <div>
+                <h3 id="footerContactHeading" class="font-display text-base font-semibold text-warm-text mb-4"></h3>
+                <p id="footerEmail" class="text-[0.82rem] text-warm-muted mb-2"></p>
+                <p id="footerLocation" class="text-[0.82rem] text-warm-muted mb-4"></p>
+                <div id="footerSocialLinks" class="flex gap-2"></div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom — Copyright + Sponsor Attribution -->
+        <div class="border-t border-warm-border pt-6">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+
+                <!-- Left — Copyright -->
+                <p id="footerCopyright" class="text-[0.78rem] text-warm-muted"></p>
+
+                <!-- Right — Sponsor Attribution -->
+                <div class="flex items-center gap-3">
+                    <span id="footerSponsorAttribution" class="text-[0.72rem] text-warm-muted"></span>
+                    <a id="footerSponsorLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:opacity-80 transition-opacity">
+                        <img id="footerSponsorLogo" src="" alt="Profile Craft — Technology Sponsor" class="h-6 w-auto object-contain">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" class="back-to-top fixed bottom-5 right-5 md:bottom-8 md:right-8 z-[900] w-10 h-10 md:w-11 md:h-11 rounded-full bg-warm-accent text-white text-xl font-bold flex items-center justify-center shadow-lg hover:bg-[#8f5a46] hover:-translate-y-0.5 transition-all" aria-label="Back to Top">↑</button>
+
+<!-- ============================================================
+     INTERNAL JAVASCRIPT
+     ============================================================ -->
+<script>
+(function () {
+    'use strict';
+
+    // ========================================
+    // STATE
+    // ========================================
+    const DEFAULT_LANGUAGE = 'my';
+    const STORAGE_KEY = 'colorOfUsLanguage';
+    let currentLang = localStorage.getItem(STORAGE_KEY) || DEFAULT_LANGUAGE;
+    let websiteData = null;
+    let activePhotoCategory = 'all';
+    let lightboxList = [];
+    let lightboxIndex = 0;
+    let lastFocusedElement = null;
+    let revealObserver = null;
+
+    // ========================================
+    // 1. WEBSITE DATA LOADER
+    // ========================================
+    async function loadWebsiteData() {
+        try {
+            const response = await fetch('./data.json');
+            if (!response.ok) throw new Error('Unable to load data.json — HTTP ' + response.status);
+            websiteData = await response.json();
+            renderWebsite(websiteData);
+        } catch (error) {
+            console.error('Website data loading error:', error);
+            showMediaLoadingError();
+        }
+    }
+
+    function showMediaLoadingError() {
+        const msg = websiteData && websiteData.ui ? websiteData.ui : null;
+        // Fallback bilingual message even when JSON fails
+        const title = currentLang === 'my'
+            ? 'အချက်အလက် မရနိုင်ပါ'
+            : 'Unable to Load Website Data';
+        const message = currentLang === 'my'
+            ? 'Website အချက်အလက်များကို ဖတ်ရှု၍ မရပါ။ ဤစာမျက်နှာကို HTTP server မှတစ်ဆင့် ဖွင့်ပါ (ဥပမာ - python -m http.server သို့မဟုတ် Live Server)။'
+            : 'Website data could not be loaded. Please open this page through an HTTP server (e.g., python -m http.server or Live Server).';
+
+        const main = document.querySelector('main') || document.body;
+        const banner = document.createElement('div');
+        banner.id = 'dataErrorBanner';
+        banner.className = 'w-[90%] max-w-3xl mx-auto my-12 p-8 rounded-2xl bg-warm-rose/60 border border-warm-accent/30 text-center';
+        banner.innerHTML = `
+            <h2 class="font-display text-2xl font-semibold text-warm-plum mb-3">${title}</h2>
+            <p class="text-[0.9rem] text-warm-muted leading-relaxed">${message}</p>
+        `;
+        // Insert after header
+        const header = document.querySelector('header');
+        if (header && header.parentNode) {
+            header.parentNode.insertBefore(banner, header.nextSibling);
+        } else {
+            document.body.prepend(banner);
+        }
+    }
+
+    // ========================================
+    // 2. LANGUAGE SYSTEM
+    // ========================================
+    // Helper: read bilingual value from JSON object
+    function t(obj) {
+        if (!obj) return '';
+        if (typeof obj === 'string') return obj;
+        return obj[currentLang] || obj.my || obj.en || '';
+    }
+
+    function setLanguage(lang) {
+        if (lang !== 'my' && lang !== 'en') lang = DEFAULT_LANGUAGE;
+        currentLang = lang;
+        localStorage.setItem(STORAGE_KEY, lang);
+        document.documentElement.lang = lang;
+
+        const langLabel = document.getElementById('langLabel');
+        if (langLabel) langLabel.textContent = lang === 'my' ? 'English' : 'မြန်မာ';
+
+        if (websiteData) renderWebsite(websiteData);
+    }
+
+    // ========================================
+    // 3. HERO RENDERER
+    // ========================================
+    function renderHero(data) {
+        const img = document.getElementById('heroImage');
+        if (img && data.hero) {
+            setImageWithFallback(img, data.hero.image, 'HERO', 1920, 1080);
+            img.alt = t(data.hero.alt);
+        }
+        setText('heroEyebrow', t(data.hero.eyebrow));
+        setText('heroTitle', t(data.hero.title));
+        setText('heroSubtitle', t(data.hero.subtitle));
+        setText('heroCtaPrimary', t(data.hero.ctaPrimary));
+        setText('heroCtaSecondary', t(data.hero.ctaSecondary));
+    }
+
+    // ========================================
+    // 4. ABOUT RENDERER
+    // ========================================
+    function renderAbout(data) {
+        if (!data.about) return;
+        setText('aboutEyebrow', t(data.about.eyebrow));
+        setText('aboutTitle', t(data.about.title));
+        setText('aboutLead', t(data.about.lead));
+
+        const paras = document.getElementById('aboutParagraphs');
+        if (paras) {
+            paras.innerHTML = (data.about.paragraphs || []).map(p =>
+                `<p class="text-[0.92rem] text-warm-muted leading-relaxed">${escapeHtml(t(p))}</p>`
+            ).join('');
+        }
+
+        setText('aboutVisionTitle', t(data.about.vision.title));
+        setText('aboutVisionText', t(data.about.vision.text));
+        setText('aboutMissionTitle', t(data.about.mission.title));
+        setText('aboutMissionText', t(data.about.mission.text));
+        setText('aboutPlaceholderNote', t(data.about.placeholderNote));
+
+        const imgs = data.about.images || [];
+        const img1 = document.getElementById('aboutImage1');
+        const img2 = document.getElementById('aboutImage2');
+        if (img1 && imgs[0]) {
+            setImageWithFallback(img1, imgs[0].image, 'REHEARSAL', 800, 600);
+            img1.alt = t(imgs[0].alt);
+        }
+        if (img2 && imgs[1]) {
+            setImageWithFallback(img2, imgs[1].image, 'TEAM', 800, 600);
+            img2.alt = t(imgs[1].alt);
+        }
+    }
+
+    // ========================================
+    // 5. PRODUCTIONS RENDERER
+    // ========================================
+    function renderProductions(data) {
+        if (!data.productions) return;
+        setText('productionsEyebrow', t(data.productions.eyebrow));
+        setText('productionsTitle', t(data.productions.title));
+        setText('productionsDesc', t(data.productions.description));
+        setText('productionsPlaceholderNote', t(data.productions.placeholderNote));
+
+        const grid = document.getElementById('productionsGrid');
+        if (!grid) return;
+        const viewDetails = t(data.ui.viewDetails);
+
+        grid.innerHTML = (data.productions.items || []).map(p => `
+            <article class="production-card reveal bg-warm-card border border-warm-border rounded-2xl overflow-hidden">
+                <div class="relative overflow-hidden aspect-[3/4]">
+                    <img src="${escapeAttr(p.image)}"
+                         alt="${escapeAttr(t(p.alt))}"
+                         class="production-img w-full h-full object-cover"
+                         loading="lazy"
+                         onerror="this.onerror=null; this.src='${fallbackSvg('PRODUCTION', 600, 800)}';">
+                    <span class="absolute top-4 left-4 text-[0.65rem] font-semibold tracking-[0.1em] uppercase bg-white/95 text-warm-accent px-2.5 py-1 rounded shadow-sm">${escapeHtml(t(p.category))}</span>
+                </div>
+                <div class="p-6">
+                    <p class="text-[0.72rem] text-warm-muted tracking-wider uppercase mb-1">${escapeHtml(p.year || '')}</p>
+                    <h3 class="font-display text-lg font-semibold text-warm-text mb-2 leading-snug">${escapeHtml(t(p.title))}</h3>
+                    <p class="text-[0.82rem] text-warm-muted leading-relaxed mb-4">${escapeHtml(t(p.description))}</p>
+                    <a href="#" class="text-[0.78rem] font-semibold text-warm-accent inline-flex items-center gap-1 hover:text-[#8f5a46] hover:gap-2 transition-all">${escapeHtml(viewDetails)}</a>
+                </div>
+            </article>
+        `).join('');
+
+        observeReveals();
+    }
+
+    // ========================================
+    // 6. PHOTO GALLERY RENDERER
+    // ========================================
+    function renderPhotos(data) {
+        if (!data.photos) return;
+        setText('photosEyebrow', t(data.photos.eyebrow));
+        setText('photosTitle', t(data.photos.title));
+        setText('photosDesc', t(data.photos.description));
+        setText('photosPlaceholderNote', t(data.photos.placeholderNote));
+
+        renderPhotoFilters(data);
+        renderPhotoGrid(data);
+    }
+
+    function renderPhotoFilters(data) {
+        const container = document.getElementById('photoFilters');
+        if (!container) return;
+        const allLabel = t(data.ui.galleryAll);
+        const cats = data.photos.categories || [];
+        const buttons = [
+            { id: 'all', label: allLabel },
+            ...cats.map(c => ({ id: c.id, label: t(c.label) }))
+        ];
+
+        container.innerHTML = buttons.map(b => {
+            const active = activePhotoCategory === b.id;
+            return `<button type="button" class="photo-filter-btn text-[0.78rem] font-semibold tracking-wide px-4 py-2 rounded-full border transition-all ${active ? 'bg-warm-accent text-white border-warm-accent' : 'bg-white text-warm-muted border-warm-border hover:border-warm-accent hover:text-warm-accent'}" data-filter="${escapeAttr(b.id)}">${escapeHtml(b.label)}</button>`;
+        }).join('');
+
+        container.querySelectorAll('.photo-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                activePhotoCategory = btn.dataset.filter;
+                renderPhotos(websiteData);
+                observeReveals();
+            });
+        });
+    }
+
+    function renderPhotoGrid(data) {
+        const grid = document.getElementById('galleryGrid');
+        if (!grid) return;
+
+        let items = (data.photos.items || []).slice();
+        if (activePhotoCategory !== 'all') {
+            items = items.filter(p => p.category === activePhotoCategory);
+        }
+
+        // Asymmetrical layout: featured items span 2 cols / 2 rows
+        grid.innerHTML = items.map((item, i) => {
+            const isFeatured = item.featured === true && i % 5 === 0;
+            const spanClass = isFeatured ? 'col-span-2 row-span-2' : 'col-span-1 row-span-1';
+            return `
+                <div class="gallery-item reveal relative rounded-xl overflow-hidden cursor-pointer border border-warm-border ${spanClass}" data-gallery-index="${i}" role="button" tabindex="0" aria-label="${escapeAttr(t(item.title))}">
+                    <img src="${escapeAttr(item.image)}"
+                         alt="${escapeAttr(t(item.alt))}"
+                         class="w-full h-full object-cover"
+                         loading="lazy"
+                         onerror="this.onerror=null; this.src='${fallbackSvg('GALLERY', 600, 600)}';">
+                    <div class="gallery-overlay absolute inset-0 bg-gradient-to-t from-warm-plum/90 to-transparent flex items-end p-4">
+                        <span class="text-[0.75rem] font-medium text-white">${escapeHtml(t(item.title))}</span>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        // Prepare lightbox list
+        lightboxList = items.map(item => ({
+            image: item.image,
+            caption: t(item.title)
+        }));
+
+        grid.querySelectorAll('.gallery-item').forEach(el => {
+            el.addEventListener('click', () => openLightbox(parseInt(el.dataset.galleryIndex)));
+            el.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openLightbox(parseInt(el.dataset.galleryIndex));
+                }
+            });
+        });
+    }
+
+    // ========================================
+    // 7. VIDEO GALLERY RENDERER
+    // ========================================
+    function renderVideos(data) {
+        if (!data.videos) return;
+        setText('videosEyebrow', t(data.videos.eyebrow));
+        setText('videosTitle', t(data.videos.title));
+        setText('videosDesc', t(data.videos.description));
+        setText('videosPlaceholderNote', t(data.videos.placeholderNote));
+
+        const grid = document.getElementById('videosGrid');
+        if (!grid) return;
+
+        grid.innerHTML = (data.videos.items || []).map(v => `
+            <article class="reveal bg-warm-card border border-warm-border rounded-2xl overflow-hidden transition-all hover:-translate-y-1 hover:shadow-lg">
+                <div class="video-thumb relative aspect-video overflow-hidden cursor-pointer bg-warm-bgAlt" data-video-url="${escapeAttr(v.videoUrl)}">
+                    <img src="${escapeAttr(v.thumbnail)}"
+                         alt="${escapeAttr(t(v.title))}"
+                         class="w-full h-full object-cover transition-transform duration-600 hover:scale-105"
+                         loading="lazy"
+                         onerror="this.onerror=null; this.src='${fallbackSvg('VIDEO', 640, 360)}';">
+                    <div class="absolute inset-0 bg-warm-plum/30 flex items-center justify-center hover:bg-warm-plum/50 transition-colors">
+                        <span class="w-14 h-14 rounded-full bg-warm-accent text-white flex items-center justify-center text-2xl pl-1 transition-transform hover:scale-110">▶</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-display text-base font-semibold text-warm-text mb-1 leading-snug">${escapeHtml(t(v.title))}</h3>
+                    <p class="text-[0.8rem] text-warm-muted leading-relaxed">${escapeHtml(t(v.description))}</p>
+                </div>
+            </article>
+        `).join('');
+
+        grid.querySelectorAll('.video-thumb').forEach(el => {
+            el.addEventListener('click', function () {
+                const url = this.dataset.videoUrl;
+                const id = extractYouTubeId(url);
+                if (!id) return;
+                const iframe = document.createElement('iframe');
+                iframe.className = 'w-full h-full border-0';
+                iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+                iframe.title = 'YouTube Video';
+                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                iframe.allowFullscreen = true;
+                this.innerHTML = '';
+                this.appendChild(iframe);
+            });
+        });
+
+        observeReveals();
+    }
+
+    function extractYouTubeId(url) {
+        if (!url) return null;
+        const m = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{11})/);
+        return m ? m[1] : null;
+    }
+
+    // ========================================
+    // 8. NEWS RENDERER
+    // ========================================
+    function renderNews(data) {
+        if (!data.news) return;
+        setText('newsEyebrow', t(data.news.eyebrow));
+        setText('newsTitle', t(data.news.title));
+        setText('newsDesc', t(data.news.description));
+        setText('newsPlaceholderNote', t(data.news.placeholderNote));
+
+        const grid = document.getElementById('newsGrid');
+        if (!grid) return;
+        const readMore = t(data.ui.readMore);
+
+        grid.innerHTML = (data.news.items || []).map(n => `
+            <article class="reveal bg-warm-card border border-warm-border rounded-2xl overflow-hidden transition-all hover:-translate-y-1 hover:shadow-lg">
+                <div class="aspect-video overflow-hidden">
+                    <img src="${escapeAttr(n.image)}"
+                         alt="${escapeAttr(t(n.alt))}"
+                         class="w-full h-full object-cover transition-transform duration-600 hover:scale-105"
+                         loading="lazy"
+                         onerror="this.onerror=null; this.src='${fallbackSvg('NEWS', 640, 360)}';">
+                </div>
+                <div class="p-6">
+                    <p class="text-[0.68rem] text-warm-muted tracking-wider uppercase mb-2">${escapeHtml(t(n.dateDisplay))}</p>
+                    <h3 class="font-display text-[1.05rem] font-semibold text-warm-text mb-2 leading-snug">${escapeHtml(t(n.title))}</h3>
+                    <p class="text-[0.82rem] text-warm-muted leading-relaxed mb-4">${escapeHtml(t(n.description))}</p>
+                    <a href="#" class="text-[0.78rem] font-semibold text-warm-accent inline-flex items-center gap-1 hover:text-[#8f5a46] hover:gap-2 transition-all">${escapeHtml(readMore)}</a>
+                </div>
+            </article>
+        `).join('');
+
+        observeReveals();
+    }
+
+    // ========================================
+    // 9. CONTACT RENDERER
+    // ========================================
+    function renderContact(data) {
+        if (!data.contact) return;
+        const c = data.contact;
+        setText('contactEyebrow', t(c.eyebrow));
+        setText('contactTitle', t(c.title));
+        setText('contactDesc', t(c.description));
+
+        setText('contactEmailLabel', currentLang === 'my' ? 'အီးမေးလ်' : 'Email');
+        const emailLink = document.getElementById('contactEmailLink');
+        if (emailLink) {
+            emailLink.textContent = c.email;
+            emailLink.href = 'mailto:' + c.email;
+        }
+        setText('contactEmailNote', t(c.emailNote));
+
+        setText('contactLocationLabel', currentLang === 'my' ? 'တည်နေရာ' : 'Location');
+        setText('contactLocationValue', t(c.location));
+        setText('contactLocationNote', t(c.locationNote));
+
+        setText('contactSocialLabel', t(c.socialLabel));
+        const socialWrap = document.getElementById('contactSocialLinks');
+        if (socialWrap) {
+            socialWrap.innerHTML = (c.socialLinks || []).map(s =>
+                `<a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-lg border border-warm-border flex items-center justify-center text-[0.72rem] font-bold text-warm-muted hover:border-warm-accent hover:text-warm-accent hover:bg-warm-rose/40 transition-all" aria-label="${escapeAttr(s.name)}">${escapeHtml(s.label)}</a>`
+            ).join('');
+        }
+        setText('contactSocialNote', t(c.socialNote));
+
+        // Form labels
+        setText('formNameLabel', t(c.form.nameLabel));
+        setText('formEmailLabel', t(c.form.emailLabel));
+        setText('formMessageLabel', t(c.form.messageLabel));
+        const nameInput = document.getElementById('contactName');
+        const emailInput = document.getElementById('contactEmail');
+        const msgInput = document.getElementById('contactMessage');
+        if (nameInput) nameInput.placeholder = t(c.form.namePlaceholder);
+        if (emailInput) emailInput.placeholder = t(c.form.emailPlaceholder);
+        if (msgInput) msgInput.placeholder = t(c.form.messagePlaceholder);
+        setText('formSubmit', t(c.form.submit));
+        setText('formNote', t(c.form.note));
+    }
+
+    // ========================================
+    // 10. FOOTER RENDERER
+    // ========================================
+    function renderFooter(data) {
+        // Brand
+        const footerLogo = document.getElementById('footerLogo');
+        if (footerLogo && data.site) {
+            setImageWithFallback(footerLogo, data.site.logo, 'COLOR OF US', 160, 40);
+            footerLogo.alt = t(data.site.logoAlt);
+        }
+        setText('footerBrandDesc', t(data.site.description));
+
+        // Quick Links heading
+        setText('footerQuickLinksHeading', t(data.ui.footer.quickLinks));
+        // Nav link texts
+        document.querySelectorAll('[data-nav]').forEach(el => {
+            const key = el.dataset.nav;
+            if (data.ui.nav[key]) el.textContent = t(data.ui.nav[key]);
+        });
+
+        // Contact heading
+        setText('footerContactHeading', t(data.ui.footer.contactHeading));
+        setText('footerEmail', data.contact.email);
+        setText('footerLocation', t(data.contact.location));
+
+        // Footer social links
+        const footerSocial = document.getElementById('footerSocialLinks');
+        if (footerSocial) {
+            footerSocial.innerHTML = (data.contact.socialLinks || []).map(s =>
+                `<a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg border border-warm-border flex items-center justify-center text-[0.68rem] font-bold text-warm-muted hover:border-warm-accent hover:text-warm-accent hover:bg-warm-rose/40 transition-all" aria-label="${escapeAttr(s.name)}">${escapeHtml(s.label)}</a>`
+            ).join('');
+        }
+
+        // Copyright
+        setText('footerCopyright', t(data.site.copyright));
+
+        // Sponsor attribution
+        setText('footerSponsorAttribution', t(data.sponsor.footerAttribution));
+        const footerSponsorLink = document.getElementById('footerSponsorLink');
+        if (footerSponsorLink) footerSponsorLink.href = data.sponsor.website;
+        const footerSponsorLogo = document.getElementById('footerSponsorLogo');
+        if (footerSponsorLogo) {
+            setImageWithFallback(footerSponsorLogo, data.sponsor.logo, 'PROFILE CRAFT', 100, 24);
+            footerSponsorLogo.alt = t(data.sponsor.logoAlt);
+        }
+    }
+
+    // ========================================
+    // 11. SPONSOR INTEGRATION
+    // ========================================
+    function renderSponsor(data) {
+        if (!data.sponsor) return;
+        const s = data.sponsor;
+
+        // --- Placement A: Top strip ---
+        const stripLogo = document.getElementById('stripLogo');
+        if (stripLogo) setImageWithFallback(stripLogo, s.logo, 'PROFILE CRAFT', 100, 24);
+        const stripLogoLink = document.getElementById('stripLogoLink');
+        if (stripLogoLink) stripLogoLink.href = s.website;
+        setText('stripText', t(s.strip.text));
+        const stripCta = document.getElementById('stripCta');
+        if (stripCta) {
+            stripCta.textContent = t(s.strip.cta);
+            stripCta.href = s.website;
+        }
+
+        // --- Placement B: Dedicated section ---
+        const bannerBg = document.getElementById('sponsorBannerBg');
+        if (bannerBg) {
+            // Detect image load; fallback gradient if missing
+            const testImg = new Image();
+            testImg.onload = () => bannerBg.classList.remove('no-image');
+            testImg.onerror = () => bannerBg.classList.add('no-image');
+            testImg.src = s.adBanner;
+        }
+        setText('sponsorBadge', t(s.badge));
+        setText('sponsorHeadline', t(s.headline));
+        setText('sponsorTagline', t(s.tagline));
+        setText('sponsorDescription', t(s.description));
+
+        const servicesWrap = document.getElementById('sponsorServices');
+        if (servicesWrap) {
+            servicesWrap.innerHTML = (s.services || []).map(sv => `
+                <div class="flex flex-col gap-0.5 px-3 py-2 border-l-2 border-pc-gold/40 bg-white/5 rounded-r">
+                    <span class="text-[0.6rem] font-bold text-pc-gold tracking-widest">${escapeHtml(sv.num)}</span>
+                    <span class="text-[0.68rem] sm:text-[0.72rem] font-bold text-white tracking-wide uppercase">${escapeHtml(t(sv.title))}</span>
+                    <span class="text-[0.62rem] sm:text-[0.68rem] text-white/55 leading-snug">${escapeHtml(t(sv.desc))}</span>
+                </div>
+            `).join('');
+        }
+
+        const ctaP = document.getElementById('sponsorCtaPrimary');
+        if (ctaP) {
+            ctaP.textContent = t(s.ctaPrimary);
+            ctaP.href = s.website;
+        }
+        const ctaS = document.getElementById('sponsorCtaSecondary');
+        if (ctaS) {
+            ctaS.textContent = t(s.ctaSecondary);
+            ctaS.href = s.contactPage;
+        }
+
+        // --- Placement C: Mobile menu credit ---
+        setText('mobileSponsorLabel', t(s.mobileCreditLabel));
+        setText('mobileSponsorText', t(s.mobileCreditText));
+        const mobileSponsorLink = document.getElementById('mobileSponsorLink');
+        if (mobileSponsorLink) mobileSponsorLink.href = s.website;
+        const mobileSponsorLogo = document.getElementById('mobileSponsorLogo');
+        if (mobileSponsorLogo) setImageWithFallback(mobileSponsorLogo, s.logo, 'PROFILE CRAFT', 80, 20);
+
+        // --- Placement D: Footer attribution handled in renderFooter ---
+    }
+
+    // ========================================
+    // 12. MASTER RENDER
+    // ========================================
+    function renderWebsite(data) {
+        // Site logo + brand
+        const siteLogo = document.getElementById('siteLogo');
+        if (siteLogo && data.site) {
+            setImageWithFallback(siteLogo, data.site.logo, 'COLOR OF US', 160, 40);
+            siteLogo.alt = t(data.site.logoAlt);
+        }
+        setText('siteBrandName', t(data.site.name));
+
+        // Nav labels
+        document.querySelectorAll('[data-nav]').forEach(el => {
+            const key = el.dataset.nav;
+            if (data.ui.nav[key]) el.textContent = t(data.ui.nav[key]);
+        });
+
+        renderHero(data);
+        renderAbout(data);
+        renderProductions(data);
+        renderPhotos(data);
+        renderVideos(data);
+        renderNews(data);
+        renderContact(data);
+        renderFooter(data);
+        renderSponsor(data);
+
+        observeReveals();
+    }
+
+    // ========================================
+    // 13. HELPERS
+    // ========================================
+    function setText(id, text) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = text;
+    }
+
+    function escapeHtml(str) {
+        if (str == null) return '';
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+    function escapeAttr(str) { return escapeHtml(str); }
+
+    function fallbackSvg(label, w, h) {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
+            <rect fill="#F1EDE5" width="${w}" height="${h}"/>
+            <text x="${w/2}" y="${h/2}" font-family="Georgia, serif" font-size="${Math.min(w,h)/12}" fill="#A56B55" text-anchor="middle" opacity="0.5">${label}</text>
+        </svg>`;
+        return 'data:image/svg+xml,' + encodeURIComponent(svg);
+    }
+
+    function setImageWithFallback(imgEl, src, fallbackLabel, w, h) {
+        imgEl.onerror = function () {
+            this.onerror = null;
+            this.src = fallbackSvg(fallbackLabel, w, h);
+        };
+        imgEl.src = src;
+    }
+
+    // ========================================
+    // 14. LIGHTBOX & INTERACTIONS
+    // ========================================
+    function openLightbox(index) {
+        if (!lightboxList.length) return;
+        lightboxIndex = index;
+        lastFocusedElement = document.activeElement;
+        updateLightbox();
+        const lb = document.getElementById('lightbox');
+        lb.classList.add('is-open');
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('lightboxClose').focus();
+    }
+
+    function closeLightbox() {
+        const lb = document.getElementById('lightbox');
+        lb.classList.remove('is-open');
+        lb.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocusedElement) {
+            lastFocusedElement.focus();
+            lastFocusedElement = null;
+        }
+    }
+
+    function updateLightbox() {
+        const item = lightboxList[lightboxIndex];
+        if (!item) return;
+        const img = document.getElementById('lightboxImage');
+        setImageWithFallback(img, item.image, 'IMAGE', 800, 600);
+        img.alt = item.caption;
+        document.getElementById('lightboxCaption').textContent = item.caption;
+    }
+
+    function navigateLightbox(dir) {
+        if (!lightboxList.length) return;
+        lightboxIndex = (lightboxIndex + dir + lightboxList.length) % lightboxList.length;
+        updateLightbox();
+    }
+
+    function initLightbox() {
+        const closeBtn = document.getElementById('lightboxClose');
+        const backdrop = document.getElementById('lightboxBackdrop');
+        const prevBtn = document.getElementById('lightboxPrev');
+        const nextBtn = document.getElementById('lightboxNext');
+        if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+        if (backdrop) backdrop.addEventListener('click', closeLightbox);
+        if (prevBtn) prevBtn.addEventListener('click', () => navigateLightbox(-1));
+        if (nextBtn) nextBtn.addEventListener('click', () => navigateLightbox(1));
+        document.addEventListener('keydown', e => {
+            const lb = document.getElementById('lightbox');
+            if (!lb || !lb.classList.contains('is-open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+        });
+    }
+
+    // ========================================
+    // 15. NAVIGATION
+    // ========================================
+    function initNavigation() {
+        const header = document.getElementById('siteHeader');
+        const hamburger = document.getElementById('hamburger');
+        const drawer = document.getElementById('mobileDrawer');
+        const navLinks = document.querySelectorAll('.nav-link-item');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    if (header) header.classList.toggle('shadow-[0_4px_30px_rgba(70,52,67,0.08)]', window.scrollY > 40);
+                    const btt = document.getElementById('backToTop');
+                    if (btt) btt.classList.toggle('is-visible', window.scrollY > 600);
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        function closeDrawer() {
+            if (!hamburger || !drawer) return;
+            hamburger.classList.remove('is-active');
+            hamburger.setAttribute('aria-expanded', 'false');
+            drawer.classList.remove('is-open');
+            drawer.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        if (hamburger && drawer) {
+            hamburger.addEventListener('click', () => {
+                const isOpen = drawer.classList.contains('is-open');
+                if (isOpen) closeDrawer();
+                else {
+                    hamburger.classList.add('is-active');
+                    hamburger.setAttribute('aria-expanded', 'true');
+                    drawer.classList.add('is-open');
+                    drawer.setAttribute('aria-hidden', 'false');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+            mobileLinks.forEach(link => link.addEventListener('click', closeDrawer));
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && drawer.classList.contains('is-open')) closeDrawer();
+            });
+        }
+
+        // Active nav highlighting
+        const sections = document.querySelectorAll('section[id]');
+        if ('IntersectionObserver' in window && sections.length) {
+            const navObs = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            const isActive = link.getAttribute('href') === '#' + id;
+                            link.classList.toggle('is-active', isActive);
+                            link.classList.toggle('text-warm-accent', isActive);
+                        });
+                    }
+                });
+            }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+            sections.forEach(sec => navObs.observe(sec));
+        }
+
+        const btt = document.getElementById('backToTop');
+        if (btt) btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+
+    // ========================================
+    // 16. SCROLL REVEAL
+    // ========================================
+    function observeReveals() {
+        if (!('IntersectionObserver' in window)) {
+            document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+            return;
+        }
+        if (!revealObserver) {
+            revealObserver = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        }
+        document.querySelectorAll('.reveal:not(.is-visible)').forEach(el => revealObserver.observe(el));
+    }
+
+    // ========================================
+    // 17. CONTACT FORM
+    // ========================================
+    function initContactForm() {
+        const form = document.getElementById('contactForm');
+        if (!form) return;
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            const name = form.querySelector('#contactName').value.trim();
+            const email = form.querySelector('#contactEmail').value.trim();
+            const message = form.querySelector('#contactMessage').value.trim();
+            const ui = websiteData && websiteData.ui ? websiteData.ui : null;
+            if (!name || !email || !message) {
+                alert(ui ? t(ui.formFillAll) : (currentLang === 'my' ? 'ကျေးဇူးပြု၍ အချက်အလက်အားလုံး ဖြည့်စွက်ပါ။' : 'Please fill in all fields.'));
+                return;
+            }
+            alert(ui ? t(ui.formPlaceholderAlert) : (currentLang === 'my' ? 'ကျေးဇူးတင်ပါသည်။ ဤဖောင်သည် နေရာယူထားမှုသာဖြစ်ပြီး မက်ဆေ့ချ်မပို့ရသေးပါ။' : 'Thank you. This form is a UI placeholder and does not send messages yet.'));
+        });
+    }
+
+    // ========================================
+    // 18. LANGUAGE SWITCH BUTTON
+    // ========================================
+    function initLanguageSwitch() {
+        const btn = document.getElementById('langSwitch');
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+            setLanguage(currentLang === 'my' ? 'en' : 'my');
+        });
+    }
+
+    // ========================================
+    // 19. INIT
+    // ========================================
+    function init() {
+        initNavigation();
+        initLanguageSwitch();
+        initContactForm();
+        initLightbox();
+        // Apply saved language, then load data
+        document.documentElement.lang = currentLang;
+        const langLabel = document.getElementById('langLabel');
+        if (langLabel) langLabel.textContent = currentLang === 'my' ? 'English' : 'မြန်မာ';
+        loadWebsiteData();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+</script>
+
+</body>
+</html>

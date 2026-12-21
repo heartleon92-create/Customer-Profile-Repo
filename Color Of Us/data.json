@@ -1,0 +1,485 @@
+{
+  "site": {
+    "name": { "my": "Color of Us", "en": "Color of Us" },
+    "tagline": {
+      "my": "ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာအဖွဲ့",
+      "en": "Theatre & Performing Arts Group"
+    },
+    "logo": "assets/images/color-of-us-logo.png",
+    "logoAlt": { "my": "Color of Us လိုဂို", "en": "Color of Us Logo" },
+    "copyright": {
+      "my": "© ၂၀၂၅ Color of Us။ မူပိုင်ခွင့်အားလုံး ရယူထားသည်။",
+      "en": "© 2025 Color of Us. All Rights Reserved."
+    },
+    "description": {
+      "my": "ပုံပြင်ပြောခြင်း၊ အနုပညာဖော်ပြခြင်းနှင့် အသိုင်းအဝိုင်းပါဝင်မှုအတွက် ရည်ရွယ်ထားသော ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာအဖွဲ့။",
+      "en": "Theatre and performing arts group dedicated to storytelling, artistic expression, and community engagement."
+    }
+  },
+
+  "hero": {
+    "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1920&q=80",
+    "alt": { "my": "ပြဇာတ်သရုပ်ဖော်မှု", "en": "Theatre performance" },
+    "eyebrow": { "my": "ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာ", "en": "Theatre & Performing Arts" },
+    "title": { "my": "Color of Us", "en": "Color of Us" },
+    "subtitle": {
+      "my": "ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာ၏ အသွင်ပြောင်းနိုင်စွမ်းအားဖြင့် အရေးပါသော ပုံပြင်များကို ပြောပြပါသည်။",
+      "en": "Telling stories that matter through the transformative power of theatre and performing arts."
+    },
+    "ctaPrimary": { "my": "ပြဇာတ်များကို ကြည့်ရှုရန်", "en": "Explore Our Productions" },
+    "ctaSecondary": { "my": "Color of Us အကြောင်း လေ့လာရန်", "en": "Discover Color of Us" }
+  },
+
+  "about": {
+    "eyebrow": { "my": "ကျွန်ုပ်တို့အကြောင်း", "en": "About Us" },
+    "title": { "my": "ကျွန်ုပ်တို့သည် မည်သူနည်း", "en": "Who We Are" },
+    "lead": {
+      "my": "Color of Us သည် ပုံပြင်ပြောခြင်း၊ အနုပညာဖော်ပြခြင်းနှင့် အသိုင်းအဝိုင်းပါဝင်မှုအတွက် ရည်ရွယ်ထားသော ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာအဖွဲ့ဖြစ်ပါသည်။",
+      "en": "Color of Us is a theatre and performing arts group dedicated to storytelling, artistic expression, and community engagement."
+    },
+    "paragraphs": [
+      {
+        "my": "မူရင်းပြဇာတ်များ၊ ပူးပေါင်းဖျော်ဖြေမှုများနှင့် ဖန်တီးမှုအလုပ်ရုံများမှတစ်ဆင့် ကျွန်ုပ်တို့၏ မျှဝေလူ့အတွေ့အကြုံကို ဖွဲ့စည်းထားသော အရောင်များစွာကို စူးစမ်းလေ့လာပါသည်။ ပြဇာတ်သည် ဉာဏ်အလင်းပေးနိုင်စွမ်း၊ ချိတ်ဆက်နိုင်စွမ်းနှင့် စေ့ဆော်နိုင်စွမ်းရှိသည်ဟု ကျွန်ုပ်တို့ယုံကြည်ပါသည်။",
+        "en": "Through original productions, collaborative performances, and creative workshops, we explore the many colors that make up our shared human experience. We believe theatre has the power to illuminate, connect, and inspire."
+      },
+      {
+        "my": "ကျွန်ုပ်တို့၏လုပ်ငန်းသည် စင်မြင့်ဖျော်ဖြေမှု၊ အသိုင်းအဝိုင်းပါဝင်မှုနှင့် အနုပညာဖွံ့ဖြိုးတိုးတက်မှုတို့ကို လွှမ်းခြုံထားပါသည်။ ကျွန်ုပ်တို့သည် ဒေသခံအနုပညာရှင်များကို ပြုစုပျိုးထောင်ရန်နှင့် ပုံပြင်များကို စစ်မှန်စွာပြောပြနိုင်သော နေရာများဖန်တီးရန် ကတိပြုထားပါသည်။",
+        "en": "Our work spans stage performance, community engagement, and artistic development. We are committed to nurturing local talent and creating spaces where stories can be told authentically."
+      }
+    ],
+    "vision": {
+      "title": { "my": "ရည်မှန်းချက်", "en": "Vision" },
+      "text": {
+        "my": "အသိုင်းအဝိုင်းများနှင့် မျိုးဆက်များကို ချိတ်ဆက်ပေးနိုင်သော ပြဇာတ်နှင့် ဖျော်ဖြေရေးအနုပညာတွင် ထိပ်တန်းအသံတစ်ခုဖြစ်ရန်။",
+        "en": "To be a leading voice in theatre and performing arts, creating work that resonates across communities and generations."
+      }
+    },
+    "mission": {
+      "title": { "my": "တာဝန်", "en": "Mission" },
+      "text": {
+        "my": "အရေးပါသော ပုံပြင်များကို ပြောပြရန်၊ အနုပညာစွမ်းရည်များကို ဖွံ့ဖြိုးတိုးတက်စေရန်နှင့် ဖျော်ဖြေမှု၏ အသွင်ပြောင်းနိုင်စွမ်းအားဖြင့် အသိုင်းအဝိုင်းကို တည်ဆောက်ရန်။",
+        "en": "To tell stories that matter, develop artistic talent, and build community through the transformative power of performance."
+      }
+    },
+    "images": [
+      {
+        "image": "https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "ပြင်ဆင်မှု", "en": "Theatre rehearsal" }
+      },
+      {
+        "image": "https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "အဖွဲ့ဝင်များ", "en": "Performing arts team" }
+      }
+    ],
+    "placeholderNote": {
+      "my": "* အဖွဲ့အစည်းသမိုင်း၊ အဖွဲ့ဝင်အချက်အလက်များနှင့် အောင်မြင်မှုများကို ပေးအပ်သည့်အခါ ထည့်သွင်းပါမည်။",
+      "en": "* Organization history, team details, and achievements will be updated when supplied."
+    }
+  },
+
+  "productions": {
+    "eyebrow": { "my": "ကျွန်ုပ်တို့၏လက်ရာများ", "en": "Our Works" },
+    "title": { "my": "ပြဇာတ်များ", "en": "Productions" },
+    "description": {
+      "my": "ကျွန်ုပ်တို့၏ ပြဇာတ်များနှင့် ဖန်တီးမှုပရောဂျက်များမှ ရွေးချယ်ထားသော လက်ရာများ။",
+      "en": "A selection of our theatre productions and creative projects."
+    },
+    "placeholderNote": {
+      "my": "* နမူနာနေရာယူထားသော အချက်အလက်များ။ Color of Us ၏ အမှန်တကယ်ပြဇာတ်များဖြင့် အစားထိုးပါ။",
+      "en": "* Sample placeholder entries. Replace with actual Color of Us productions."
+    },
+    "items": [
+      {
+        "id": "prod-01",
+        "title": { "my": "ပထမဆုံး ခရီးစဉ်", "en": "First Journey" },
+        "description": {
+          "my": "ပထမဆုံး ပြဇာတ်အဖွဲ့၏ ထင်ရှားသော သရုပ်ဖော်မှု။ ဇာတ်ကောင်များ၏ စိတ်ခံစားချက်များနှင့် လူမှုရေးအကြောင်းအရာများကို ပေါင်းစပ်တင်ဆက်ထားသည်။",
+          "en": "A sample placeholder entry showcasing the emotional depth and social themes of our theatre work."
+        },
+        "category": { "my": "ပြဇာတ်", "en": "Drama" },
+        "year": "2024",
+        "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "ပြဇာတ် ပိုစတာ", "en": "Production poster" }
+      },
+      {
+        "id": "prod-02",
+        "title": { "my": "အရိပ်နှင့် အလင်း", "en": "Shadow & Light" },
+        "description": {
+          "my": "အလင်းရောင်နှင့် အရိပ်များကို အသုံးပြု၍ ဇာတ်ကောင်များ၏ အတွင်းစိတ်ကို သရုပ်ဖော်ထားသော ပြဇာတ်။",
+          "en": "A visually driven production exploring the duality of human nature through light and shadow."
+        },
+        "category": { "my": "စမ်းသပ်ပြဇာတ်", "en": "Experimental" },
+        "year": "2024",
+        "image": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "စမ်းသပ်ပြဇာတ်", "en": "Experimental theatre" }
+      },
+      {
+        "id": "prod-03",
+        "title": { "my": "တိတ်ဆိတ်သော ည", "en": "Silent Night" },
+        "description": {
+          "my": "နှုတ်မဆိုဘဲ ခန္ဓာကိုယ်ဘာသာစကားဖြင့် သရုပ်ဖော်ထားသည့် ထူးခြားသော ပြဇာတ်။",
+          "en": "A wordless physical theatre piece communicating purely through movement and expression."
+        },
+        "category": { "my": "ရုပ်ပိုင်းပြဇာတ်", "en": "Physical Theatre" },
+        "year": "2023",
+        "image": "https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "ရုပ်ပိုင်းပြဇာတ်", "en": "Physical theatre" }
+      },
+      {
+        "id": "prod-04",
+        "title": { "my": "မြို့ပြ ပုံပြင်များ", "en": "Urban Stories" },
+        "description": {
+          "my": "မြို့ပြလူနေမှုဘဝ၏ ထင်ဟပ်မှုများကို ဇာတ်ကောင်များစွာဖြင့် သရုပ်ဖော်ထားသော ပြဇာတ်။",
+          "en": "Interconnected stories of city life performed by an ensemble cast."
+        },
+        "category": { "my": "ပြဇာတ်", "en": "Drama" },
+        "year": "2023",
+        "image": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "မြို့ပြပြဇာတ်", "en": "Urban theatre" }
+      },
+      {
+        "id": "prod-05",
+        "title": { "my": "အချစ်၏ အရောင်", "en": "The Colors of Love" },
+        "description": {
+          "my": "အချစ်၏ မတူညီသော အရောင်များကို သရုပ်ဖော်ထားသော ကဗျာဆန်သည့် ပြဇာတ်။",
+          "en": "A poetic production exploring the many shades of love through movement and text."
+        },
+        "category": { "my": "ကဗျာပြဇာတ်", "en": "Poetic Theatre" },
+        "year": "2023",
+        "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "ကဗျာပြဇာတ်", "en": "Poetic theatre" }
+      },
+      {
+        "id": "prod-06",
+        "title": { "my": "အနာဂတ်၏ မှတ်တမ်း", "en": "Records of Tomorrow" },
+        "description": {
+          "my": "အနာဂတ်လူ့အဖွဲ့အစည်းအကြောင်း စိတ်ကူးယဉ်သရုပ်ဖော်ထားသော သိပ္ပံပြဇာတ်။",
+          "en": "A speculative sci-fi theatre piece imagining future societies."
+        },
+        "category": { "my": "သိပ္ပံပြဇာတ်", "en": "Sci-Fi" },
+        "year": "2022",
+        "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=80",
+        "alt": { "my": "သိပ္ပံပြဇာတ်", "en": "Sci-fi theatre" }
+      }
+    ]
+  },
+
+  "photos": {
+    "eyebrow": { "my": "အခိုက်အတန့်များ", "en": "Moments" },
+    "title": { "my": "ဓာတ်ပုံပြခန်း", "en": "Photo Gallery" },
+    "description": {
+      "my": "နောက်တန်းမှ အခိုက်အတန့်များ၊ ပြင်ဆင်မှုများ၊ သရုပ်ဖော်မှုများနှင့် အသိုင်းအဝိုင်းပွဲများ။",
+      "en": "Behind-the-scenes moments, rehearsals, performances, and community events."
+    },
+    "placeholderNote": {
+      "my": "* ဤဓာတ်ပုံများသည် နမူနာ stock ဓာတ်ပုံများဖြစ်သည်။ Color of Us ၏ တရားဝင်ဓာတ်ပုံများဖြင့် အစားထိုးပါ။",
+      "en": "* These are illustrative stock photographs. Replace with official Color of Us photographs."
+    },
+    "categories": [
+      { "id": "performances", "label": { "my": "သရုပ်ဖော်မှုများ", "en": "Performances" } },
+      { "id": "rehearsals", "label": { "my": "ပြင်ဆင်မှုများ", "en": "Rehearsals" } },
+      { "id": "backstage", "label": { "my": "နောက်တန်း", "en": "Backstage" } },
+      { "id": "events", "label": { "my": "ပွဲတော်များ", "en": "Events" } },
+      { "id": "team", "label": { "my": "အဖွဲ့ဝင်များ", "en": "Team" } }
+    ],
+    "items": [
+      {
+        "id": "photo-01",
+        "title": { "my": "စင်မြင့်ပေါ်မှ မှတ်တမ်း", "en": "On Stage Moment" },
+        "description": { "my": "သရုပ်ဖော်မှုအတွင်း အခိုက်အတန့်။", "en": "A moment during a performance." },
+        "category": "performances",
+        "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "စင်မြင့်သရုပ်ဖော်မှု", "en": "Stage performance" },
+        "featured": true
+      },
+      {
+        "id": "photo-02",
+        "title": { "my": "ပြင်ဆင်မှု မှတ်တမ်း", "en": "Rehearsal Moment" },
+        "description": { "my": "ပြင်ဆင်မှုအတွင်း အခိုက်အတန့်။", "en": "A moment during rehearsal." },
+        "category": "rehearsals",
+        "image": "https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "ပြင်ဆင်မှု", "en": "Rehearsal" },
+        "featured": true
+      },
+      {
+        "id": "photo-03",
+        "title": { "my": "နောက်တန်းမှ မှတ်တမ်း", "en": "Behind the Scenes" },
+        "description": { "my": "စင်နောက်ကွယ်မှ အခိုက်အတန့်။", "en": "Backstage atmosphere." },
+        "category": "backstage",
+        "image": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "နောက်တန်း", "en": "Backstage" },
+        "featured": false
+      },
+      {
+        "id": "photo-04",
+        "title": { "my": "အဖွဲ့ဝင်များ", "en": "Team Members" },
+        "description": { "my": "အဖွဲ့ဝင်များနှင့် အတူ။", "en": "Together with the team." },
+        "category": "team",
+        "image": "https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "အဖွဲ့ဝင်များ", "en": "Team members" },
+        "featured": true
+      },
+      {
+        "id": "photo-05",
+        "title": { "my": "ပွဲတော် မှတ်တမ်း", "en": "Event Moment" },
+        "description": { "my": "အသိုင်းအဝိုင်းပွဲတော်မှ မှတ်တမ်း။", "en": "From a community event." },
+        "category": "events",
+        "image": "https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "ပွဲတော်", "en": "Event" },
+        "featured": false
+      },
+      {
+        "id": "photo-06",
+        "title": { "my": "ပြင်ဆင်မှု", "en": "Preparation" },
+        "description": { "my": "ပြင်ဆင်မှုအဆင့်။", "en": "Preparation stage." },
+        "category": "rehearsals",
+        "image": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "ပြင်ဆင်မှု", "en": "Preparation" },
+        "featured": false
+      },
+      {
+        "id": "photo-07",
+        "title": { "my": "သရုပ်ဖော်မှု", "en": "Performance" },
+        "description": { "my": "သရုပ်ဖော်မှုအခိုက်အတန့်။", "en": "A performance moment." },
+        "category": "performances",
+        "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "သရုပ်ဖော်မှု", "en": "Performance" },
+        "featured": false
+      },
+      {
+        "id": "photo-08",
+        "title": { "my": "အသိုင်းအဝိုင်း", "en": "Community" },
+        "description": { "my": "အသိုင်းအဝိုင်းနှင့် အတူ။", "en": "With the community." },
+        "category": "events",
+        "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80",
+        "alt": { "my": "အသိုင်းအဝိုင်း", "en": "Community" },
+        "featured": false
+      }
+    ]
+  },
+
+  "videos": {
+    "eyebrow": { "my": "ကြည့်ရှုရန်", "en": "Watch" },
+    "title": { "my": "ဗီဒီယို သရုပ်ဖော်မှုများ", "en": "Video Highlights" },
+    "description": {
+      "my": "သရုပ်ဖော်မှုများ၊ နောက်တန်းမှ မှတ်တမ်းများနှင့် ပြဇာတ်အခိုက်အတန့်များ။",
+      "en": "Performance highlights, behind-the-scenes, and theatre moments."
+    },
+    "placeholderNote": {
+      "my": "* ဗီဒီယိုနေရာယူထားမှုများ ပြသထားသည်။ YouTube ဗီဒီယို ID များဖြင့် အစားထိုးပါ။",
+      "en": "* Video placeholders shown. Replace with actual YouTube video IDs."
+    },
+    "items": [
+      {
+        "id": "video-01",
+        "title": { "my": "ပြဇာတ် အထူးသရုပ်ဖော်မှု", "en": "Production Highlight Reel" },
+        "description": { "my": "ကျွန်ုပ်တို့၏ ပြဇာတ်များမှ အကောင်းဆုံးအခိုက်အတန့်များ။", "en": "The best moments from our productions." },
+        "category": "highlights",
+        "thumbnail": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=640&q=80",
+        "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "platform": "youtube",
+        "featured": true
+      },
+      {
+        "id": "video-02",
+        "title": { "my": "နောက်တန်းမှ မှတ်တမ်း", "en": "Behind the Scenes" },
+        "description": { "my": "ပြင်ဆင်မှုနှင့် သရုပ်ဖော်မှုနောက်ကွယ်မှ မှတ်တမ်း။", "en": "A look behind the curtain during rehearsals." },
+        "category": "behind-the-scenes",
+        "thumbnail": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=640&q=80",
+        "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "platform": "youtube",
+        "featured": false
+      },
+      {
+        "id": "video-03",
+        "title": { "my": "အသိုင်းအဝိုင်း ပွဲတော်", "en": "Community Event" },
+        "description": { "my": "အသိုင်းအဝိုင်းနှင့်အတူ ကျင်းပသော ပွဲတော်မှ မှတ်တမ်း။", "en": "Highlights from our community outreach event." },
+        "category": "events",
+        "thumbnail": "https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=640&q=80",
+        "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "platform": "youtube",
+        "featured": false
+      }
+    ]
+  },
+
+  "news": {
+    "eyebrow": { "my": "အပ်ဒိတ်များ", "en": "Stay Updated" },
+    "title": { "my": "သတင်းနှင့် အပ်ဒိတ်များ", "en": "News & Updates" },
+    "description": {
+      "my": "လာမည့်ဖျော်ဖြေပွဲများ၊ ကြေညာချက်များနှင့် အဖွဲ့အစည်းဆိုင်ရာ အပ်ဒိတ်များ။",
+      "en": "Upcoming performances, announcements, and organizational updates."
+    },
+    "placeholderNote": {
+      "my": "* နမူနာနေရာယူထားသော အချက်အလက်များ။ အမှန်တကယ်ကြေညာချက်များဖြင့် အစားထိုးပါ။",
+      "en": "* Sample placeholder entries. Replace with actual announcements."
+    },
+    "items": [
+      {
+        "id": "news-01",
+        "title": { "my": "လာမည့် ပြဇာတ်အသစ်", "en": "Upcoming New Production" },
+        "dateDisplay": { "my": "၂၀၂၅ မတ်လ ၁၅", "en": "March 15, 2025" },
+        "description": {
+          "my": "ကျွန်ုပ်တို့၏ လာမည့်ပြဇာတ်အသစ်အတွက် ပြင်ဆင်မှုများ စတင်နေပါပြီ။ အသေးစိတ်အချက်အလက်များကို မကြာမီ ထုတ်ပြန်ပေးပါမည်။",
+          "en": "Preparations are underway for our next production. Details will be announced soon."
+        },
+        "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=640&q=80",
+        "alt": { "my": "ပြဇာတ်အသစ်", "en": "New production" }
+      },
+      {
+        "id": "news-02",
+        "title": { "my": "အဖွဲ့ဝင်အသစ်များ ကြိုဆိုခြင်း", "en": "Welcoming New Members" },
+        "dateDisplay": { "my": "၂၀၂၅ ဖေဖော်ဝါရီ ၂၀", "en": "February 20, 2025" },
+        "description": {
+          "my": "Color of Us အဖွဲ့သို့ အဖွဲ့ဝင်အသစ်များ ကြိုဆိုပါသည်။ သူတို့၏ ပါဝင်မှုသည် ကျွန်ုပ်တို့၏ ဖန်တီးမှုများကို ပိုမိုကြွယ်ဝစေမည်ဖြစ်သည်။",
+          "en": "We welcome new members to the Color of Us family. Their contributions will enrich our creative work."
+        },
+        "image": "https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=640&q=80",
+        "alt": { "my": "အဖွဲ့ဝင်အသစ်များ", "en": "New members" }
+      },
+      {
+        "id": "news-03",
+        "title": { "my": "နှစ်ပတ်လည် အခမ်းအနား", "en": "Anniversary Celebration" },
+        "dateDisplay": { "my": "၂၀၂၅ ဇန်နဝါရီ ၁၀", "en": "January 10, 2025" },
+        "description": {
+          "my": "Color of Us ၏ နှစ်ပတ်လည်အခမ်းအနားကို ကျင်းပခဲ့ပါသည်။ ပါဝင်အားပေးကြသော အားလုံးကို ကျေးဇူးတင်ရှိပါသည်။",
+          "en": "We celebrated the Color of Us anniversary. Thank you to everyone who joined us."
+        },
+        "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=80",
+        "alt": { "my": "နှစ်ပတ်လည်", "en": "Anniversary" }
+      }
+    ]
+  },
+
+  "contact": {
+    "eyebrow": { "my": "ဆက်သွယ်ရန်", "en": "Get In Touch" },
+    "title": { "my": "ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ", "en": "Contact Us" },
+    "description": {
+      "my": "ကျွန်ုပ်တို့ထံမှ ကြားလိုပါသည်။ ပူးပေါင်းဆောင်ရွက်မှုများ၊ မေးခွန်းများအတွက် သို့မဟုတ် Color of Us အကြောင်း ပိုမိုလေ့လာရန် ဆက်သွယ်ပါ။",
+      "en": "We would love to hear from you. Reach out for collaborations, inquiries, or to learn more about Color of Us."
+    },
+    "email": "contact@colorofus.example.com",
+    "emailNote": {
+      "my": "* နေရာယူထားမှု — အမှန်တကယ်အချက်အလက်များဖြင့် အစားထိုးပါ",
+      "en": "* Placeholder — replace with actual details"
+    },
+    "location": { "my": "ရန်ကုန်၊ မြန်မာ", "en": "Yangon, Myanmar" },
+    "locationNote": {
+      "my": "* နေရာယူထားမှု — လိုအပ်သလို အပ်ဒိတ်လုပ်ပါ",
+      "en": "* Placeholder — update as needed"
+    },
+    "socialLabel": { "my": "ကျွန်ုပ်တို့ကို လိုက်နာပါ", "en": "Follow Us" },
+    "socialLinks": [
+      { "label": "FB", "name": "Facebook", "url": "#" },
+      { "label": "IG", "name": "Instagram", "url": "#" },
+      { "label": "YT", "name": "YouTube", "url": "#" }
+    ],
+    "socialNote": {
+      "my": "* နေရာယူထားမှု — အမှန်တကယ် social links များဖြင့် အစားထိုးပါ",
+      "en": "* Placeholder — replace with actual social links"
+    },
+    "form": {
+      "nameLabel": { "my": "အမည်", "en": "Name" },
+      "namePlaceholder": { "my": "သင့်အမည်", "en": "Your name" },
+      "emailLabel": { "my": "အီးမေးလ်", "en": "Email" },
+      "emailPlaceholder": { "my": "your@email.com", "en": "your@email.com" },
+      "messageLabel": { "my": "မက်ဆေ့ချ်", "en": "Message" },
+      "messagePlaceholder": { "my": "သင့်မက်ဆေ့ချ်...", "en": "Your message..." },
+      "submit": { "my": "မက်ဆေ့ချ်ပို့ရန်", "en": "Send Message" },
+      "note": {
+        "my": "* ဤဖောင်သည် UI နေရာယူထားမှုသာဖြစ်သည်။ ပို့ဆောင်နိုင်ရန် အမှန်တကယ် submission service တစ်ခုနှင့် ချိတ်ဆက်ပါ။",
+        "en": "* This form is a UI placeholder. Connect to a real submission service to enable sending."
+      }
+    }
+  },
+
+  "sponsor": {
+    "name": "Profile Craft",
+    "tagline": { "my": "နည်းပညာကုမ္ပဏီနှင့် ဒစ်ဂျစ်တယ်ဖြေရှင်းချက်ပေးသူ", "en": "Technology Company & Digital Solutions Provider" },
+    "logo": "../img/logoCrop.png",
+    "logoAlt": { "my": "Profile Craft လိုဂို", "en": "Profile Craft Logo" },
+    "adBanner": "../img/adsBanner.png",
+    "website": "https://profilecraft.example.com",
+    "contactPage": "https://profilecraft.example.com/contact",
+    "phone": "+95 XXX XXX XXXX",
+    "phoneRaw": "+95XXXXXXXXX",
+    "email": "profilecraft@gmail.com",
+    "telegram": "profilecraft",
+    "strip": {
+      "text": {
+        "my": "ဤ Website ကို Profile Craft မှ တရားဝင် နည်းပညာဆိုင်ရာ Sponsor အဖြစ် ဂုဏ်ယူစွာ ပံ့ပိုးပေးထားပါသည်။",
+        "en": "This Website is Proudly Supported by Profile Craft as its Official Technology Sponsor."
+      },
+      "cta": { "my": "Profile Craft အကြောင်း လေ့လာရန် →", "en": "Discover Profile Craft →" }
+    },
+    "badge": { "my": "တရားဝင် နည်းပညာဆိုင်ရာ Sponsor", "en": "OFFICIAL TECHNOLOGY SPONSOR" },
+    "headline": {
+      "my": "နည်းပညာဖြင့် ပညာရေးနှင့် စီးပွားရေးအနာဂတ်ကို အတူတကွ တည်ဆောက်ကြမယ်။",
+      "en": "Building Better Futures Through Technology and Innovation."
+    },
+    "description": {
+      "my": "Profile Craft သည် Color of Us ကဲ့သို့သော အဖွဲ့အစည်းများကို နည်းပညာဆိုင်ရာ ပံ့ပိုးကူညီပေးနေသည့်အပြင် Personal Profile Website၊ Business Website နှင့် POS & Business Management System များကိုလည်း ဖန်တီးဝန်ဆောင်မှုပေးနေသော နည်းပညာကုမ္ပဏီတစ်ခုဖြစ်ပါသည်။",
+      "en": "Profile Craft is an independent technology company supporting organizations through technology sponsorship while providing professional Personal Profile Websites, Business Websites, and POS & Business Management Systems."
+    },
+    "services": [
+      {
+        "num": "01",
+        "title": { "my": "ကိုယ်ရေးအချက်အလက်ဝက်ဘ်ဆိုက်", "en": "PERSONAL PROFILE" },
+        "desc": { "my": "ပရော်ဖက်ရှင်နယ် အွန်လိုင်းကိုယ်ရေးအချက်အလက်", "en": "Professional Online Identity" }
+      },
+      {
+        "num": "02",
+        "title": { "my": "စီးပွားရေးဝက်ဘ်ဆိုက်", "en": "BUSINESS WEBSITE" },
+        "desc": { "my": "စီးပွားရေးလုပ်ငန်းများအတွက် ခေတ်မီဝက်ဘ်ဆိုက်များ", "en": "Modern Websites for Businesses" }
+      },
+      {
+        "num": "03",
+        "title": { "my": "POS နှင့် စီးပွားရေးစီမံခန့်ခွဲမှု", "en": "POS & BUSINESS MANAGEMENT" },
+        "desc": { "my": "အရောင်း၊ အော်ဒါများ၊ စာရင်းနှင့် အစီရင်ခံစာများ", "en": "Sales, Orders, Inventory & Reports" }
+      }
+    ],
+    "ctaPrimary": { "my": "Profile Craft အကြောင်း လေ့လာရန်", "en": "Explore Profile Craft" },
+    "ctaSecondary": { "my": "ဆက်သွယ်မေးမြန်းရန်", "en": "Contact Us" },
+    "mobileCreditLabel": { "my": "နည်းပညာဆိုင်ရာ Sponsor", "en": "Technology Sponsor" },
+    "mobileCreditText": {
+      "my": "Profile Craft မှ နည်းပညာဆိုင်ရာ ပံ့ပိုးကူညီထားပါသည်။",
+      "en": "Technology support proudly provided by Profile Craft."
+    },
+    "footerLabel": { "my": "Website ကို ဂုဏ်ယူစွာ ပံ့ပိုးပေးသူ", "en": "Website Proudly Sponsored by" },
+    "footerAttribution": { "my": "နည်းပညာဆိုင်ရာ Sponsor:", "en": "Technology Sponsor:" },
+    "footerContactHeading": { "my": "Profile Craft ဆက်သွယ်ရန်", "en": "Profile Craft Contact" }
+  },
+
+  "ui": {
+    "nav": {
+      "home": { "my": "ပင်မစာမျက်နှာ", "en": "Home" },
+      "about": { "my": "ကျွန်ုပ်တို့အကြောင်း", "en": "About Us" },
+      "productions": { "my": "ပြဇာတ်များ", "en": "Productions" },
+      "gallery": { "my": "ဓာတ်ပုံပြခန်း", "en": "Gallery" },
+      "videos": { "my": "ဗီဒီယိုများ", "en": "Videos" },
+      "news": { "my": "သတင်းများ", "en": "News" },
+      "contact": { "my": "ဆက်သွယ်ရန်", "en": "Contact" }
+    },
+    "footer": {
+      "quickLinks": { "my": "အမြန်လင့်များ", "en": "Quick Links" },
+      "contactHeading": { "my": "ဆက်သွယ်ရန်", "en": "Contact" },
+      "phone": { "my": "ဖုန်း", "en": "Phone" },
+      "email": { "my": "Gmail", "en": "Gmail" },
+      "telegram": { "my": "Telegram", "en": "Telegram" },
+      "website": { "my": "ဝက်ဘ်ဆိုက်", "en": "Website" }
+    },
+    "viewDetails": { "my": "အသေးစိတ်ကြည့်ရန် →", "en": "View Details →" },
+    "readMore": { "my": "ဆက်ဖတ်ရန် →", "en": "Read More →" },
+    "galleryAll": { "my": "အားလုံး", "en": "All" },
+    "formFillAll": { "my": "ကျေးဇူးပြု၍ အချက်အလက်အားလုံး ဖြည့်စွက်ပါ။", "en": "Please fill in all fields." },
+    "formPlaceholderAlert": {
+      "my": "ကျေးဇူးတင်ပါသည်။ ဤဖောင်သည် နေရာယူထားမှုသာဖြစ်ပြီး မက်ဆေ့ချ်မပို့ရသေးပါ။",
+      "en": "Thank you. This form is a UI placeholder and does not send messages yet."
+    },
+    "dataErrorTitle": { "my": "အချက်အလက် မရနိုင်ပါ", "en": "Unable to Load Website Data" },
+    "dataErrorMessage": {
+      "my": "Website အချက်အလက်များကို ဖတ်ရှု၍ မရပါ။ ဤစာမျက်နှာကို HTTP server မှတစ်ဆင့် ဖွင့်ပါ (ဥပမာ - python -m http.server သို့မဟုတ် Live Server)။",
+      "en": "Website data could not be loaded. Please open this page through an HTTP server (e.g., python -m http.server or Live Server)."
+    }
+  }
+}

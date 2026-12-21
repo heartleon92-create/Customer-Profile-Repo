@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inspire Future Educational Corps — Premium Online English Education</title>
+<meta name="description" content="Inspire Future Educational Corps is a premium online English education platform. Build confidence, strengthen communication skills, and unlock global opportunities through quality English education. Proudly sponsored by Profile Craft.">
+<meta name="keywords" content="online English school, English courses, IELTS preparation, Business English, Inspire Future Educational Corps, အင်္ဂလိပ်စာ">
+<meta name="author" content="Inspire Future Educational Corps">
+<meta property="og:title" content="Inspire Future Educational Corps — Premium Online English Education">
+<meta property="og:description" content="Inspire Your Future. Empower Your English.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1a33">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- Tailwind CSS (CDN for single-file delivery) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { 50:'#f0f4fa',100:'#d9e3f2',200:'#b3c7e6',300:'#8dabd9',400:'#668fcc',500:'#4073bf',600:'#2e5a9e',700:'#1f3f73',800:'#142a4d',900:'#0a1a33' },
+          brand: { 50:'#eef6ff',100:'#d9eaff',200:'#b3d5ff',300:'#8dbfe6',400:'#5a9bd4',500:'#2f7fc1',600:'#1f66a8',700:'#174e82',800:'#103a61',900:'#0b2a47' },
+          gold: { 50:'#fdf9ec',100:'#faf0cf',200:'#f4e0a0',300:'#eccb6e',400:'#e3b547',500:'#d4a017',600:'#b58312',700:'#8f6510',800:'#6b4b0e',900:'#4a330a' }
+        },
+        fontFamily: {
+          display: ['"Playfair Display"','Georgia','serif'],
+          sans: ['Inter','"Noto Sans Myanmar"','system-ui','-apple-system','Segoe UI','Roboto','sans-serif']
+        },
+        boxShadow: {
+          premium: '0 10px 40px -10px rgba(10,26,51,0.15)',
+          'premium-lg': '0 20px 60px -15px rgba(10,26,51,0.25)',
+          card: '0 4px 20px -4px rgba(10,26,51,0.08)'
+        }
+      }
+    }
+  };
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { font-family: 'Inter','Noto Sans Myanmar', system-ui, sans-serif; color: #0f172a; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body[lang="my"] { line-height: 1.75; }
+  h1,h2,h3,.font-display { font-family: 'Playfair Display', Georgia, serif; }
+  body[lang="my"] h1, body[lang="my"] h2, body[lang="my"] h3, body[lang="my"] .font-display { font-family: 'Noto Sans Myanmar', 'Playfair Display', serif; }
+  ::selection { background:#2f7fc1; color:#fff; }
+  ::-webkit-scrollbar { width:10px; }
+  ::-webkit-scrollbar-track { background:#f1f5f9; }
+  ::-webkit-scrollbar-thumb { background:#1f3f73; border-radius:5px; }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; font-weight:600; font-size:.9375rem; padding:.75rem 1.5rem; border-radius:.625rem; transition:all .25s cubic-bezier(.4,0,.2,1); cursor:pointer; text-decoration:none; border:2px solid transparent; white-space:nowrap; }
+  .btn:disabled { opacity:.55; cursor:not-allowed; pointer-events:none; }
+  .btn-primary { background:#1f66a8; color:#fff; box-shadow:0 4px 14px -4px rgba(31,102,168,.45); }
+  .btn-primary:hover { background:#174e82; transform:translateY(-2px); box-shadow:0 8px 24px -6px rgba(31,102,168,.55); }
+  .btn-secondary { background:transparent; color:#142a4d; border-color:#142a4d; }
+  .btn-secondary:hover { background:#142a4d; color:#fff; transform:translateY(-2px); }
+  .btn-gold { background:#d4a017; color:#0a1a33; box-shadow:0 4px 14px -4px rgba(212,160,23,.45); }
+  .btn-gold:hover { background:#b58312; transform:translateY(-2px); }
+  .btn-ghost { background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.3); }
+  .btn-ghost:hover { background:rgba(255,255,255,.2); }
+
+  .card { background:#fff; border-radius:1rem; box-shadow:0 4px 20px -4px rgba(10,26,51,.08); border:1px solid #e2e8f0; transition:all .3s cubic-bezier(.4,0,.2,1); overflow:hidden; }
+  .card:hover { transform:translateY(-6px); box-shadow:0 20px 60px -15px rgba(10,26,51,.2); border-color:#b3d5ff; }
+
+  .course-media { position:relative; aspect-ratio:16/10; overflow:hidden; background:linear-gradient(135deg,#142a4d,#1f66a8); }
+  .course-media img { width:100%; height:100%; object-fit:cover; transition:transform .5s cubic-bezier(.4,0,.2,1); }
+  .course-card:hover .course-media img { transform:scale(1.06); }
+  .course-level { position:absolute; top:.75rem; left:.75rem; font-size:.6875rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:.3rem .65rem; border-radius:9999px; background:rgba(10,26,51,.85); color:#fff; backdrop-filter:blur(4px); }
+
+  .badge { display:inline-flex; align-items:center; gap:.35rem; font-size:.75rem; font-weight:700; padding:.3rem .7rem; border-radius:9999px; }
+  .badge-open { background:#dcfce7; color:#166534; }
+  .badge-full { background:#fee2e2; color:#991b1b; }
+  .badge-closed { background:#f1f5f9; color:#475569; }
+  .badge-dot { width:6px; height:6px; border-radius:50%; background:currentColor; }
+  .badge-open .badge-dot { animation:pulse-dot 1.8s infinite; }
+  @keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:.35} }
+
+  .nav-link { position:relative; font-size:.9375rem; font-weight:500; color:#142a4d; padding:.5rem .25rem; transition:color .2s; }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:0; width:0; height:2px; background:#2f7fc1; transition:width .25s cubic-bezier(.4,0,.2,1); }
+  .nav-link:hover,.nav-link.active { color:#1f66a8; }
+  .nav-link:hover::after,.nav-link.active::after { width:100%; }
+
+  .if-label { display:block; font-size:.8125rem; font-weight:600; color:#142a4d; margin-bottom:.375rem; }
+  .if-input,.if-select,.if-textarea { width:100%; padding:.7rem .9rem; font-size:.9375rem; color:#0f172a; background:#fff; border:1.5px solid #e2e8f0; border-radius:.5rem; transition:border-color .2s,box-shadow .2s; font-family:inherit; }
+  .if-input:focus,.if-select:focus,.if-textarea:focus { outline:none; border-color:#2f7fc1; box-shadow:0 0 0 3px rgba(47,127,193,.15); }
+  .if-input.error,.if-select.error,.if-textarea.error { border-color:#dc2626; box-shadow:0 0 0 3px rgba(220,38,38,.12); }
+  .if-error-msg { color:#dc2626; font-size:.75rem; margin-top:.3rem; display:none; }
+  .if-error-msg.show { display:block; }
+
+  .eyebrow { display:inline-flex; align-items:center; gap:.5rem; font-size:.75rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:#1f66a8; margin-bottom:.75rem; }
+  .eyebrow::before { content:''; width:24px; height:2px; background:#d4a017; }
+  .section-title { font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:#0a1a33; line-height:1.2; }
+  body[lang="my"] .section-title { font-family:'Noto Sans Myanmar',serif; line-height:1.5; }
+  @media (min-width:768px){ .section-title { font-size:2.5rem; } }
+
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity .6s cubic-bezier(.4,0,.2,1), transform .6s cubic-bezier(.4,0,.2,1); }
+  .reveal.is-visible { opacity:1; transform:translateY(0); }
+  .reveal-d1 { transition-delay:.08s; } .reveal-d2 { transition-delay:.16s; } .reveal-d3 { transition-delay:.24s; }
+
+  @keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+  .hero-anim { animation:fadeUp .8s cubic-bezier(.4,0,.2,1) both; }
+  .hero-d1 { animation-delay:.15s; } .hero-d2 { animation-delay:.3s; } .hero-d3 { animation-delay:.45s; } .hero-d4 { animation-delay:.6s; }
+
+  @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+  .float-slow { animation:floatY 6s ease-in-out infinite; }
+
+  .spinner { width:18px; height:18px; border:2.5px solid rgba(255,255,255,.3); border-top-color:#fff; border-radius:50%; animation:spin .7s linear infinite; display:inline-block; }
+  @keyframes spin { to{transform:rotate(360deg)} }
+
+  .mobile-menu { position:fixed; inset:0; z-index:60; background:rgba(10,26,51,.97); backdrop-filter:blur(10px); transform:translateX(100%); transition:transform .35s cubic-bezier(.4,0,.2,1); overflow-y:auto; }
+  .mobile-menu.open { transform:translateX(0); }
+
+  .modal-backdrop { position:fixed; inset:0; z-index:70; background:rgba(10,26,51,.75); backdrop-filter:blur(6px); opacity:0; visibility:hidden; transition:opacity .3s, visibility .3s; display:flex; align-items:flex-start; justify-content:center; padding:1.5rem; overflow-y:auto; }
+  .modal-backdrop.open { opacity:1; visibility:visible; }
+  .modal-panel { background:#fff; border-radius:1.25rem; width:100%; max-width:900px; margin:auto; transform:translateY(20px) scale(.98); transition:transform .3s cubic-bezier(.4,0,.2,1); box-shadow:0 30px 80px -20px rgba(10,26,51,.5); }
+  .modal-backdrop.open .modal-panel { transform:translateY(0) scale(1); }
+
+  .sponsor-strip { background:linear-gradient(90deg,#0a1a33,#142a4d); color:#fff; }
+  .sponsor-strip a { color:#e3b547; font-weight:600; }
+
+  .footer-link { color:#cbd5e1; font-size:.875rem; transition:color .2s; display:block; padding:.25rem 0; }
+  .footer-link:hover { color:#fff; }
+
+  .progress-bar { height:100%; border-radius:9999px; transition:width .5s cubic-bezier(.4,0,.2,1); }
+
+  /* Sponsor banner with replaceable background image */
+  .sponsor-banner {
+    background-color:#0a1a33;
+    background-image: linear-gradient(135deg, rgba(10,26,51,.92), rgba(31,102,168,.88));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  .sponsor-banner.with-bg {
+    background-image: linear-gradient(135deg, rgba(10,26,51,.85), rgba(20,42,77,.78)), var(--banner-img);
+  }
+
+  /* Language switcher */
+  .lang-btn { font-size:.8125rem; font-weight:700; padding:.35rem .65rem; border-radius:.4rem; transition:all .2s; color:#142a4d; }
+  .lang-btn.active { background:#1f66a8; color:#fff; }
+  .lang-btn:hover:not(.active) { background:#eef6ff; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+    .reveal { opacity:1; transform:none; }
+  }
+  @media (hover:none){ .btn,.nav-link { min-height:44px; } }
+  img,video,iframe { max-width:100%; }
+</style>
+</head>
+<body class="bg-white" lang="my">
+
+<!-- ============================================================
+     SPONSOR ANNOUNCEMENT STRIP (4 placements #1)
+     ============================================================ -->
+<div class="sponsor-strip text-xs sm:text-sm py-2 px-4 no-print">
+  <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center">
+    <img src="assets/images/profile-craft-logo.png" alt="Profile Craft" class="h-5 sm:h-6 w-auto object-contain" onerror="this.style.display='none'">
+    <span data-i18n="sponsor.strip_text" class="opacity-85">ဤ Website ကို Profile Craft မှ ဂုဏ်ယူစွာ Sponsor ပေးထားပါသည်။</span>
+    <a href="https://profilecraft.example" target="_blank" rel="noopener" data-i18n="sponsor.strip_cta" class="hover:underline">Discover Profile Craft</a>
+  </div>
+</div>
+
+<!-- ============================================================
+     HEADER / NAVIGATION
+     ============================================================ -->
+<header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-20">
+
+      <!-- School logo (separate from sponsor) -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-xl bg-gradient-to-br from-navy-800 to-brand-600 flex items-center justify-center shadow-premium group-hover:scale-105 transition-transform">
+          <span class="font-display text-white font-bold text-lg lg:text-xl">IF</span>
+        </div>
+        <div class="leading-tight">
+          <p class="font-display font-bold text-navy-900 text-sm lg:text-base">Inspire Future</p>
+          <p class="text-[10px] lg:text-xs text-brand-600 font-semibold tracking-wide uppercase" data-i18n="nav.brand_sub">Educational Corps</p>
+        </div>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Main navigation">
+        <a href="#home" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About Us</a>
+        <a href="#courses" class="nav-link" data-i18n="nav.courses">Courses</a>
+        <a href="#teachers" class="nav-link" data-i18n="nav.teachers">Teachers</a>
+        <a href="#reviews" class="nav-link" data-i18n="nav.reviews">Reviews</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-2">
+        <!-- Language switcher -->
+        <div class="flex items-center bg-slate-100 rounded-lg p-1 mr-2" role="group" aria-label="Language switcher">
+          <button class="lang-btn" data-lang="my" aria-label="မြန်မာ">မြန်မာ</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+        <a href="#register" class="btn btn-secondary !py-2.5 !px-4 !text-sm" data-i18n="nav.registration">Student Registration</a>
+        <a href="#register" class="btn btn-primary !py-2.5 !px-5 !text-sm" data-i18n="nav.enroll">Enroll Now</a>
+      </div>
+
+      <!-- Mobile buttons -->
+      <div class="lg:hidden flex items-center gap-2">
+        <div class="flex items-center bg-slate-100 rounded-lg p-0.5" role="group" aria-label="Language switcher">
+          <button class="lang-btn !text-[11px] !px-2 !py-1" data-lang="my">မြန်မာ</button>
+          <button class="lang-btn !text-[11px] !px-2 !py-1" data-lang="en">EN</button>
+        </div>
+        <button id="menu-open" class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-slate-100 transition" aria-label="Open menu">
+          <svg class="w-6 h-6 text-navy-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div id="mobile-menu" class="mobile-menu lg:hidden" aria-hidden="true">
+  <div class="p-6 flex flex-col min-h-full">
+    <div class="flex items-center justify-between mb-8">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-navy-800 to-brand-600 flex items-center justify-center">
+          <span class="font-display text-white font-bold">IF</span>
+        </div>
+        <span class="font-display font-bold text-white text-lg">Inspire Future</span>
+      </div>
+      <button id="menu-close" class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 hover:bg-white/20 transition" aria-label="Close menu">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="space-y-1">
+      <a href="#home" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.home">Home</a>
+      <a href="#about" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.about">About Us</a>
+      <a href="#courses" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.courses">Courses</a>
+      <a href="#teachers" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.teachers">Teachers</a>
+      <a href="#reviews" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.reviews">Student Reviews</a>
+      <a href="#contact" class="mobile-link block py-3 text-white text-lg border-b border-white/10" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <a href="#register" class="mobile-link btn btn-primary w-full mt-6" data-i18n="nav.enroll">Enroll Now</a>
+
+    <!-- Mobile menu sponsor credit (placement #4) -->
+    <div class="mt-auto pt-6 border-t border-white/10 text-center">
+      <p class="text-xs text-white/60 mb-2" data-i18n="sponsor.mobile_credit">ဤ Website ကို Profile Craft မှ ဂုဏ်ယူစွာ Sponsor ပေးထားပါသည်။</p>
+      <a href="https://profilecraft.example" target="_blank" rel="noopener" class="inline-block">
+        <img src="assets/images/profile-craft-logo.png" alt="Profile Craft" class="h-8 w-auto object-contain mx-auto" onerror="this.style.display='none'">
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="home" class="relative overflow-hidden bg-gradient-to-br from-navy-900 via-navy-800 to-brand-800">
+  <div class="absolute inset-0 opacity-10" style="background-image:radial-gradient(circle at 20% 20%,#fff 1px,transparent 1px);background-size:40px 40px;"></div>
+  <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-brand-500/20 blur-3xl float-slow"></div>
+  <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-gold-500/10 blur-3xl"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-16 lg:py-24">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <div class="hero-anim inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/90 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+          <span data-i18n="hero.badge">Premium Online English Education</span>
+        </div>
+
+        <h1 class="hero-anim hero-d1 font-display text-white text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1]">
+          <span data-i18n="hero.title_1">Inspire Your Future.</span><br>
+          <span class="text-gold-400" data-i18n="hero.title_2">Empower Your English.</span>
+        </h1>
+
+        <p class="hero-anim hero-d2 mt-6 text-white/80 text-base sm:text-lg leading-relaxed max-w-xl" data-i18n="hero.description">
+          Build your confidence, strengthen your communication skills, and unlock new opportunities through quality English education — wherever you are in the world.
+        </p>
+
+        <div class="hero-anim hero-d3 mt-8 flex flex-wrap gap-3">
+          <a href="#courses" class="btn btn-gold !px-6 !py-3.5" data-i18n="hero.cta_primary">Explore Courses</a>
+          <a href="#register" class="btn btn-ghost !px-6 !py-3.5" data-i18n="hero.cta_secondary">Join Our Classes</a>
+        </div>
+
+        <div class="hero-anim hero-d4 mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-white/70 text-sm">
+          <span class="inline-flex items-center gap-2"><svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.3 3.3 6.8-6.8a1 1 0 0 1 1.4 0z"/></svg> <span data-i18n="hero.feat_1">Qualified Instructors</span></span>
+          <span class="inline-flex items-center gap-2"><svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.3 3.3 6.8-6.8a1 1 0 0 1 1.4 0z"/></svg> <span data-i18n="hero.feat_2">Structured Curriculum</span></span>
+          <span class="inline-flex items-center gap-2"><svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.3 3.3 6.8-6.8a1 1 0 0 1 1.4 0z"/></svg> <span data-i18n="hero.feat_3">Flexible Schedules</span></span>
+        </div>
+      </div>
+
+      <div class="hero-anim hero-d3 relative">
+        <div class="relative rounded-2xl overflow-hidden shadow-premium-lg border border-white/10">
+          <video id="hero-video" class="w-full aspect-video object-cover bg-navy-900"
+                 controls preload="metadata" playsinline
+                 poster="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80">
+            <source src="assets/videos/school-intro.mp4" type="video/mp4">
+          </video>
+          <div class="absolute top-4 left-4 px-3 py-1.5 rounded-full bg-navy-900/80 backdrop-blur-sm text-white text-xs font-semibold" data-i18n="hero.video_label">
+            Inspire Future · Introduction
+          </div>
+        </div>
+        <div class="absolute -bottom-5 -right-5 hidden sm:block bg-white rounded-xl shadow-premium p-4 border border-slate-100">
+          <p class="text-xs text-slate-500" data-i18n="hero.reg_label">Registration</p>
+          <p class="font-bold text-navy-900 text-sm mt-0.5" data-i18n="hero.reg_status">Now Open</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section id="about" class="py-16 lg:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="about.eyebrow">About Inspire Future</span>
+        <h2 class="section-title" data-i18n="about.title">A modern English academy built for real-world confidence.</h2>
+        <p class="mt-5 text-slate-600 leading-relaxed" data-i18n="about.paragraph">
+          Inspire Future Educational Corps is a premium online English education platform dedicated to helping learners communicate with confidence. We blend structured curriculum, expert instruction, and supportive community to make English learning meaningful and effective.
+        </p>
+
+        <div class="mt-8 grid sm:grid-cols-2 gap-5">
+          <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+            <h3 class="font-bold text-navy-900 text-base mb-1.5" data-i18n="about.mission_title">Our Mission</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.mission_text">To deliver accessible, high-quality English education that empowers learners to communicate with confidence and unlock global opportunities.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+            <h3 class="font-bold text-navy-900 text-base mb-1.5" data-i18n="about.vision_title">Our Vision</h3>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.vision_text">To become a trusted international online English academy recognized for excellence in teaching, innovation, and student success.</p>
+          </div>
+        </div>
+
+        <div class="mt-6 p-5 rounded-xl bg-gradient-to-r from-brand-50 to-gold-50 border border-brand-100">
+          <h3 class="font-bold text-navy-900 text-base mb-1.5" data-i18n="about.philosophy_title">Our Learning Philosophy</h3>
+          <p class="text-sm text-slate-700 leading-relaxed" data-i18n="about.philosophy_text">We believe language learning is a journey of confidence, not memorization. Our approach blends structured curriculum with real-world communication practice.</p>
+        </div>
+      </div>
+
+      <div class="reveal reveal-d2">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="col-span-2 rounded-2xl overflow-hidden shadow-premium">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80" alt="Students learning together" class="w-full h-56 object-cover" loading="lazy">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80" alt="Classroom environment" class="w-full h-40 object-cover" loading="lazy">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-card">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80" alt="Student studying" class="w-full h-40 object-cover" loading="lazy">
+          </div>
+        </div>
+        <div class="mt-5 grid grid-cols-3 gap-3 text-center">
+          <div class="p-4 rounded-xl bg-navy-900 text-white">
+            <p class="font-display text-2xl font-bold text-gold-400">—</p>
+            <p class="text-[11px] uppercase tracking-wider opacity-70 mt-1" data-i18n="about.stat_students">Students</p>
+          </div>
+          <div class="p-4 rounded-xl bg-navy-900 text-white">
+            <p class="font-display text-2xl font-bold text-gold-400">—</p>
+            <p class="text-[11px] uppercase tracking-wider opacity-70 mt-1" data-i18n="about.stat_courses">Courses</p>
+          </div>
+          <div class="p-4 rounded-xl bg-navy-900 text-white">
+            <p class="font-display text-2xl font-bold text-gold-400">—</p>
+            <p class="text-[11px] uppercase tracking-wider opacity-70 mt-1" data-i18n="about.stat_years">Years</p>
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-2 text-center" data-i18n="about.stat_note">Statistics are placeholders — replace with verified institutional data before launch.</p>
+      </div>
+
+    </div>
+
+    <div class="mt-16 lg:mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-10 reveal">
+        <span class="eyebrow" data-i18n="about.why_eyebrow">Why Inspire Future</span>
+        <h2 class="section-title" data-i18n="about.why_title">Built for learners who want real results.</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="card p-6 reveal">
+          <div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-2" data-i18n="about.why_1_title">Expert Instructors</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.why_1_text">Learn from experienced, qualified English educators dedicated to your progress.</p>
+        </div>
+        <div class="card p-6 reveal reveal-d1">
+          <div class="w-12 h-12 rounded-xl bg-gold-50 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-2" data-i18n="about.why_2_title">Structured Curriculum</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.why_2_text">Progressive learning pathways designed for measurable improvement.</p>
+        </div>
+        <div class="card p-6 reveal reveal-d2">
+          <div class="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-2" data-i18n="about.why_3_title">Flexible Schedules</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.why_3_text">Class options designed to fit your lifestyle and learning pace.</p>
+        </div>
+        <div class="card p-6 reveal reveal-d3">
+          <div class="w-12 h-12 rounded-xl bg-gold-50 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-2" data-i18n="about.why_4_title">Supportive Community</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="about.why_4_text">A welcoming learning environment that encourages growth and confidence.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     COURSES SECTION (dynamic, loads from data.json)
+     ============================================================ -->
+<section id="courses" class="py-16 lg:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 reveal">
+      <div>
+        <span class="eyebrow" data-i18n="courses.eyebrow">Our Programs</span>
+        <h2 class="section-title" data-i18n="courses.title">Find the right English course for you.</h2>
+        <p class="mt-3 text-slate-600 max-w-xl" data-i18n="courses.subtitle">Each program is structured for measurable progress. Choose a course to view full details and register.</p>
+      </div>
+      <p class="text-sm text-slate-500"><span id="course-count">0</span> <span data-i18n="courses.count_suffix">courses available</span></p>
+    </div>
+
+    <div class="card !shadow-none p-4 lg:p-5 mb-8 reveal reveal-d1">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <div class="lg:col-span-2">
+          <label class="if-label" for="filter-search" data-i18n="courses.filter.search">Search</label>
+          <input id="filter-search" class="if-input" type="text" data-i18n-placeholder="courses.filter.search_ph" placeholder="Search courses, keywords…">
+        </div>
+        <div>
+          <label class="if-label" for="filter-category" data-i18n="courses.filter.category">Category</label>
+          <select id="filter-category" class="if-select"><option value="all" data-i18n="courses.filter.all_categories">All Categories</option></select>
+        </div>
+        <div>
+          <label class="if-label" for="filter-level" data-i18n="courses.filter.level">Level</label>
+          <select id="filter-level" class="if-select"><option value="all" data-i18n="courses.filter.all_levels">All Levels</option></select>
+        </div>
+        <div>
+          <label class="if-label" for="filter-availability" data-i18n="courses.filter.availability">Availability</label>
+          <select id="filter-availability" class="if-select">
+            <option value="all" data-i18n="courses.filter.all_avail">All</option>
+            <option value="open" data-i18n="courses.filter.open">Open</option>
+            <option value="full" data-i18n="courses.filter.full">Full</option>
+            <option value="closed" data-i18n="courses.filter.closed">Closed</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-3 flex justify-end">
+        <button id="filter-reset" class="text-sm text-brand-600 hover:underline font-semibold" data-i18n="courses.filter.reset">Reset filters</button>
+      </div>
+    </div>
+
+    <div id="course-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div id="course-empty" class="hidden text-center py-16">
+      <div class="w-16 h-16 mx-auto rounded-full bg-slate-100 flex items-center justify-center mb-4">
+        <svg class="w-8 h-8 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      </div>
+      <h3 class="font-bold text-navy-900 text-lg" data-i18n="courses.empty_title">No courses match your filters</h3>
+      <p class="text-slate-500 text-sm mt-1" data-i18n="courses.empty_text">Try adjusting your search or resetting the filters.</p>
+      <button onclick="$('#filter-reset').click()" class="btn btn-secondary mt-5 !py-2.5 !px-5 !text-sm" data-i18n="courses.filter.reset">Reset Filters</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TEACHERS SECTION
+     ============================================================ -->
+<!-- <section id="teachers" class="py-16 lg:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <span class="eyebrow" data-i18n="teachers.eyebrow">Our Faculty</span>
+      <h2 class="section-title" data-i18n="teachers.title">Meet your instructors.</h2>
+      <p class="mt-3 text-slate-600" data-i18n="teachers.subtitle">Qualified educators dedicated to helping you succeed in English.</p>
+    </div>
+    <div id="teacher-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    <p class="text-[11px] text-slate-400 text-center mt-8" data-i18n="teachers.note">Instructor profiles are placeholders — replace with verified faculty information before launch.</p>
+  </div>
+</section> -->
+
+<!-- ============================================================
+     REVIEWS
+     ============================================================ -->
+<section id="reviews" class="py-16 lg:py-24 bg-gradient-to-br from-navy-900 to-brand-800 relative overflow-hidden">
+  <div class="absolute inset-0 opacity-5" style="background-image:radial-gradient(circle at 30% 30%,#fff 1px,transparent 1px);background-size:32px 32px;"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <span class="eyebrow !text-gold-400" data-i18n="reviews.eyebrow">Student Reviews</span>
+      <h2 class="section-title !text-white" data-i18n="reviews.title">What our students say.</h2>
+      <p class="mt-3 text-white/70" data-i18n="reviews.subtitle">Real feedback from learners who chose Inspire Future.</p>
+    </div>
+    <div id="testimonial-grid" class="grid md:grid-cols-3 gap-6"></div>
+    <p class="text-[11px] text-white/40 text-center mt-8" data-i18n="reviews.note">Testimonials shown are placeholders until verified student feedback is supplied.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     SPONSOR SECTION (placement #2) — with background image support
+     ============================================================ -->
+<section id="sponsor" class="py-16 lg:py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-5 lg:px-8">
+    <div id="sponsor-banner" class="sponsor-banner relative rounded-2xl overflow-hidden shadow-premium-lg reveal">
+      <div class="absolute inset-0 bg-gradient-to-br from-black/40 via-transparent to-black/30"></div>
+
+      <div class="relative p-8 lg:p-12 text-center">
+        <!-- Sponsor logo image -->
+        <a href="https://profilecraft.example" target="_blank" rel="noopener" class="inline-block mb-6">
+          <img src="assets/images/profile-craft-logo.png" alt="Profile Craft Logo" class="h-14 lg:h-16 w-auto object-contain mx-auto drop-shadow-lg" onerror="this.style.display='none'">
+        </a>
+
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-bold uppercase tracking-wider mb-5">
+          <span data-i18n="sponsor.badge">Official Technology Sponsor</span>
+        </div>
+
+        <h2 class="font-display text-3xl lg:text-4xl font-bold text-white leading-tight">
+          <span data-i18n="sponsor.headline_1">Website Platform Proudly Sponsored by</span>
+          <span class="block mt-2 text-gold-400 tracking-wide text-2xl lg:text-3xl font-black">PROFILE CRAFT</span>
+        </h2>
+
+        <p class="mt-5 text-white/85 max-w-2xl mx-auto leading-relaxed" data-i18n="sponsor.description">
+          Profile Craft proudly supports educational organizations through modern digital solutions and professional website technology.
+        </p>
+
+        <p class="mt-4 text-gold-400 font-semibold italic" data-i18n="sponsor.tagline">
+          "Empowering Education Through Technology."
+        </p>
+
+        <div class="mt-8">
+          <a href="https://profilecraft.example" target="_blank" rel="noopener" class="btn btn-gold !px-7 !py-3.5" data-i18n="sponsor.cta">
+            Visit Profile Craft
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REGISTRATION
+     ============================================================ -->
+<section id="register" class="py-16 lg:py-24 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid lg:grid-cols-5 gap-8">
+
+      <div class="lg:col-span-2 reveal">
+        <span class="eyebrow" data-i18n="register.eyebrow">Student Registration</span>
+        <h2 class="section-title" data-i18n="register.title">Start your English journey today.</h2>
+        <p class="mt-4 text-slate-600 leading-relaxed" data-i18n="register.subtitle">
+          Complete the form and our team will contact you with next steps. Seats are limited per course — availability is updated automatically.
+        </p>
+
+        <div class="mt-8 space-y-4">
+          <div class="flex gap-3 items-start">
+            <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-semibold text-navy-900 text-sm" data-i18n="register.feat_1_title">Instant seat verification</p>
+              <p class="text-sm text-slate-500" data-i18n="register.feat_1_text">Registration is validated against live capacity.</p>
+            </div>
+          </div>
+          <div class="flex gap-3 items-start">
+            <div class="w-10 h-10 rounded-lg bg-gold-50 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <div>
+              <p class="font-semibold text-navy-900 text-sm" data-i18n="register.feat_2_title">Duplicate protection</p>
+              <p class="text-sm text-slate-500" data-i18n="register.feat_2_text">One registration per email per course.</p>
+            </div>
+          </div>
+          <div class="flex gap-3 items-start">
+            <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <p class="font-semibold text-navy-900 text-sm" data-i18n="register.feat_3_title">Clear status tracking</p>
+              <p class="text-sm text-slate-500" data-i18n="register.feat_3_text">View your registrations anytime.</p>
+            </div>
+          </div>
+        </div>
+
+        <button id="view-my-registrations" class="btn btn-secondary mt-8 !py-2.5 !px-5 !text-sm" data-i18n="register.view_mine">View My Registrations</button>
+      </div>
+
+      <div class="lg:col-span-3 reveal reveal-d2">
+        <div class="card p-6 lg:p-8">
+          <form id="main-registration-form" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+
+              <div class="sm:col-span-2">
+                <label class="if-label" for="reg-fullname" data-i18n="form.fullname">Student Full Name *</label>
+                <input class="if-input" id="reg-fullname" name="fullName" type="text" data-i18n-placeholder="form.fullname_ph" placeholder="Your full name" required>
+                <p class="if-error-msg" data-for="fullName" data-i18n="form.fullname_err">Please enter your full name.</p>
+              </div>
+
+              <div>
+                <label class="if-label" for="reg-email" data-i18n="form.email">Email Address *</label>
+                <input class="if-input" id="reg-email" name="email" type="email" data-i18n-placeholder="form.email_ph" placeholder="you@example.com" required>
+                <p class="if-error-msg" data-for="email" data-i18n="form.email_err">Please enter a valid email address.</p>
+              </div>
+
+              <div>
+                <label class="if-label" for="reg-phone" data-i18n="form.phone">Phone Number *</label>
+                <input class="if-input" id="reg-phone" name="phone" type="tel" data-i18n-placeholder="form.phone_ph" placeholder="+1 555 000 0000" required>
+                <p class="if-error-msg" data-for="phone" data-i18n="form.phone_err">Please enter your phone number.</p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="if-label" for="reg-course" data-i18n="form.course">Select Course *</label>
+                <select class="if-select" id="reg-course" name="courseId" required>
+                  <option value="" data-i18n="form.course_ph">Choose a course…</option>
+                </select>
+                <p class="if-error-msg" data-for="courseId" data-i18n="form.course_err">Please select a course.</p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <div id="reg-course-status" class="hidden rounded-lg p-3 text-sm"></div>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="if-label" for="reg-notes" data-i18n="form.notes">Additional Information</label>
+                <textarea class="if-textarea" id="reg-notes" name="notes" rows="3" data-i18n-placeholder="form.notes_ph" placeholder="Anything we should know?"></textarea>
+              </div>
+
+              <div class="sm:col-span-2">
+                <button type="submit" id="reg-submit" class="btn btn-primary w-full !py-3.5" data-i18n="form.submit">Submit Registration</button>
+                <p id="reg-feedback" class="text-sm mt-3 hidden"></p>
+              </div>
+
+            </div>
+          </form>
+        </div>
+
+        <p class="text-[11px] text-slate-400 mt-4 leading-relaxed" data-i18n="register.prototype_note">
+          <strong>Prototype note:</strong> This demonstration stores registrations in your browser (LocalStorage) to simulate capacity management. In production, registrations must be validated on the server and stored in a shared database.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section id="contact" class="py-16 lg:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <span class="eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+      <h2 class="section-title" data-i18n="contact.title">We're here to help.</h2>
+      <p class="mt-3 text-slate-600" data-i18n="contact.subtitle">Reach out with questions about courses, schedules, or enrollment.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <a href="tel:+10000000000" class="card p-6 text-center reveal hover:no-underline">
+        <div class="w-12 h-12 mx-auto rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        </div>
+        <p class="font-semibold text-navy-900 text-sm" data-i18n="contact.phone">Phone</p>
+        <p class="text-sm text-slate-500 mt-1">+1 (000) 000-0000</p>
+      </a>
+      <a href="mailto:info@inspirefuture.edu" class="card p-6 text-center reveal reveal-d1 hover:no-underline">
+        <div class="w-12 h-12 mx-auto rounded-xl bg-gold-50 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <p class="font-semibold text-navy-900 text-sm" data-i18n="contact.email">Email</p>
+        <p class="text-sm text-slate-500 mt-1">info@inspirefuture.edu</p>
+      </a>
+      <div class="card p-6 text-center reveal reveal-d2">
+        <div class="w-12 h-12 mx-auto rounded-xl bg-brand-50 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <p class="font-semibold text-navy-900 text-sm" data-i18n="contact.location">Location</p>
+        <p class="text-sm text-slate-500 mt-1" data-i18n="contact.location_val">Online — Worldwide</p>
+      </div>
+      <div class="card p-6 text-center reveal reveal-d3">
+        <div class="w-12 h-12 mx-auto rounded-xl bg-gold-50 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-gold-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <p class="font-semibold text-navy-900 text-sm" data-i18n="contact.social">Social</p>
+        <div class="flex justify-center gap-3 mt-2">
+          <a href="#" class="text-brand-600 hover:text-brand-800 font-semibold text-sm">Facebook</a>
+          <span class="text-slate-300">·</span>
+          <a href="#" class="text-brand-600 hover:text-brand-800 font-semibold text-sm">Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="bg-navy-900 text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500 to-gold-500 flex items-center justify-center">
+            <span class="font-display text-white font-bold text-xl">IF</span>
+          </div>
+          <div class="leading-tight">
+            <p class="font-display font-bold text-white">Inspire Future</p>
+            <p class="text-[11px] text-gold-400 font-semibold tracking-wide uppercase" data-i18n="nav.brand_sub">Educational Corps</p>
+          </div>
+        </div>
+        <p class="text-sm text-slate-400 leading-relaxed" data-i18n="footer.intro">
+          A premium online English education platform dedicated to building confident communicators and lifelong learners worldwide.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4" data-i18n="footer.nav_title">Navigation</h4>
+        <a href="#home" class="footer-link" data-i18n="nav.home">Home</a>
+        <a href="#about" class="footer-link" data-i18n="nav.about">About Us</a>
+        <a href="#courses" class="footer-link" data-i18n="nav.courses">Courses</a>
+        <!-- <a href="#teachers" class="footer-link" data-i18n="nav.teachers">Teachers</a> -->
+        <a href="#reviews" class="footer-link" data-i18n="nav.reviews">Student Reviews</a>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4" data-i18n="footer.programs_title">Programs</h4>
+        <div id="footer-courses"></div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4" data-i18n="footer.contact_title">Contact</h4>
+        <p class="text-sm text-slate-400">+1 (000) 000-0000</p>
+        <p class="text-sm text-slate-400 mt-1">info@inspirefuture.edu</p>
+        <p class="text-sm text-slate-400 mt-1" data-i18n="contact.location_val">Online — Worldwide</p>
+        <div class="flex gap-3 mt-4">
+          <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Facebook">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center transition" aria-label="Telegram">
+            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT (preserved) + SPONSOR CREDIT (placement #3) -->
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-center text-sm text-slate-400">
+        © <span id="footer-year"></span> Inspire Future Educational Corps. <span data-i18n="footer.copyright">All rights reserved.</span>
+      </p>
+
+      <div class="mt-5 pt-5 border-t border-white/5 flex flex-col items-center gap-2">
+        <p class="text-[11px] text-slate-500 uppercase tracking-wider" data-i18n="sponsor.footer_prefix">Website Proudly Sponsored by</p>
+        <a href="https://profilecraft.example" target="_blank" rel="noopener" class="inline-block">
+          <img src="assets/images/profile-craft-logo.png" alt="Profile Craft" class="h-8 w-auto object-contain opacity-90 hover:opacity-100 transition-opacity" onerror="this.style.display='none'">
+        </a>
+      </div>
+
+      <!-- PROFILE CRAFT CONTACT INFORMATION -->
+      <div id="sponsor-contact" class="mt-6 pt-6 border-t border-white/5 grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-center max-w-4xl mx-auto">
+        <a href="tel:+10000000000" class="flex items-center justify-center gap-2 text-xs text-slate-400 hover:text-gold-400 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span>+1 (000) 000-0000</span>
+        </a>
+        <a href="mailto:profilecraft@example.com" class="flex items-center justify-center gap-2 text-xs text-slate-400 hover:text-gold-400 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>profilecraft@example.com</span>
+        </a>
+        <a href="https://t.me/profilecraft" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 text-xs text-slate-400 hover:text-gold-400 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          <span>@profilecraft</span>
+        </a>
+        <a href="https://profilecraft.example" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 text-xs text-slate-400 hover:text-gold-400 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+          <span>profilecraft.example</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODALS (unchanged structure) -->
+<div id="course-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-panel">
+    <div id="course-modal-content"></div>
+  </div>
+</div>
+
+<div id="registrations-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div class="modal-panel" style="max-width:640px;">
+    <div class="p-6">
+      <div class="flex items-center justify-between mb-5">
+        <h3 class="font-display text-xl font-bold text-navy-900" data-i18n="modal.my_registrations">My Registrations</h3>
+        <button class="w-9 h-9 rounded-lg hover:bg-slate-100 flex items-center justify-center" onclick="$('#registrations-modal').removeClass('open')" aria-label="Close">
+          <svg class="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="registrations-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="admin-panel" class="fixed bottom-4 right-4 z-[80] hidden">
+  <div class="bg-white rounded-xl shadow-premium-lg border border-slate-200 p-5 w-80">
+    <div class="flex items-center justify-between mb-4">
+      <h4 class="font-bold text-navy-900 text-sm">Admin Prototype</h4>
+      <button onclick="$('#admin-panel').addClass('hidden')" class="text-slate-400 hover:text-slate-700" aria-label="Close admin panel">✕</button>
+    </div>
+    <p class="text-[11px] text-slate-500 mb-3 leading-relaxed">Prototype admin. Changes stored in LocalStorage only.</p>
+    <div id="admin-course-list" class="space-y-2 max-h-80 overflow-y-auto"></div>
+    <button id="admin-reset" class="btn btn-secondary w-full mt-4 !py-2 !text-xs">Reset All Local Data</button>
+  </div>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+(function ($) {
+  'use strict';
+
+  /* ============================================================
+     0. I18N DICTIONARY (English + Myanmar)
+     ============================================================ */
+  const I18N = {
+    en: {
+      'nav.brand_sub': 'Educational Corps',
+      'nav.home': 'Home', 'nav.about': 'About Us', 'nav.courses': 'Courses',
+      // 'nav.teachers': 'Teachers', 'nav.reviews': 'Reviews', 'nav.contact': 'Contact',
+      'nav.registration': 'Student Registration', 'nav.enroll': 'Enroll Now',
+
+      'hero.badge': 'Premium Online English Education',
+      'hero.title_1': 'Inspire Your Future.', 'hero.title_2': 'Empower Your English.',
+      'hero.description': 'Build your confidence, strengthen your communication skills, and unlock new opportunities through quality English education — wherever you are in the world.',
+      'hero.cta_primary': 'Explore Courses', 'hero.cta_secondary': 'Join Our Classes',
+      'hero.feat_1': 'Qualified Instructors', 'hero.feat_2': 'Structured Curriculum', 'hero.feat_3': 'Flexible Schedules',
+      'hero.video_label': 'Inspire Future · Introduction',
+      'hero.reg_label': 'Registration', 'hero.reg_status': 'Now Open',
+
+      'sponsor.strip_text': 'This website is proudly sponsored by Profile Craft.',
+      'sponsor.strip_cta': 'Discover Profile Craft',
+      'sponsor.badge': 'Official Technology Sponsor',
+      'sponsor.headline_1': 'Website Platform Proudly Sponsored by',
+      'sponsor.description': 'Profile Craft proudly supports educational organizations through modern digital solutions and professional website technology.',
+      'sponsor.tagline': '"Empowering Education Through Technology."',
+      'sponsor.cta': 'Visit Profile Craft',
+      'sponsor.footer_prefix': 'Website Proudly Sponsored by',
+      'sponsor.mobile_credit': 'This website is proudly sponsored by Profile Craft.',
+
+      'about.eyebrow': 'About Inspire Future',
+      'about.title': 'A modern English academy built for real-world confidence.',
+      'about.paragraph': 'Inspire Future Educational Corps is a premium online English education platform dedicated to helping learners communicate with confidence. We blend structured curriculum, expert instruction, and supportive community to make English learning meaningful and effective.',
+      'about.mission_title': 'Our Mission',
+      'about.mission_text': 'To deliver accessible, high-quality English education that empowers learners to communicate with confidence and unlock global opportunities.',
+      'about.vision_title': 'Our Vision',
+      'about.vision_text': 'To become a trusted international online English academy recognized for excellence in teaching, innovation, and student success.',
+      'about.philosophy_title': 'Our Learning Philosophy',
+      'about.philosophy_text': 'We believe language learning is a journey of confidence, not memorization. Our approach blends structured curriculum with real-world communication practice.',
+      'about.stat_students': 'Students', 'about.stat_courses': 'Courses', 'about.stat_years': 'Years',
+      'about.stat_note': 'Statistics are placeholders — replace with verified institutional data before launch.',
+      'about.why_eyebrow': 'Why Inspire Future',
+      'about.why_title': 'Built for learners who want real results.',
+      'about.why_1_title': 'Expert Instructors', 'about.why_1_text': 'Learn from experienced, qualified English educators dedicated to your progress.',
+      'about.why_2_title': 'Structured Curriculum', 'about.why_2_text': 'Progressive learning pathways designed for measurable improvement.',
+      'about.why_3_title': 'Flexible Schedules', 'about.why_3_text': 'Class options designed to fit your lifestyle and learning pace.',
+      'about.why_4_title': 'Supportive Community', 'about.why_4_text': 'A welcoming learning environment that encourages growth and confidence.',
+
+      'courses.eyebrow': 'Our Programs',
+      'courses.title': 'Find the right English course for you.',
+      'courses.subtitle': 'Each program is structured for measurable progress. Choose a course to view full details and register.',
+      'courses.count_suffix': 'courses available',
+      'courses.filter.search': 'Search', 'courses.filter.search_ph': 'Search courses, keywords…',
+      'courses.filter.category': 'Category', 'courses.filter.all_categories': 'All Categories',
+      'courses.filter.level': 'Level', 'courses.filter.all_levels': 'All Levels',
+      'courses.filter.availability': 'Availability', 'courses.filter.all_avail': 'All',
+      'courses.filter.open': 'Open', 'courses.filter.full': 'Full', 'courses.filter.closed': 'Closed',
+      'courses.filter.reset': 'Reset filters',
+      'courses.empty_title': 'No courses match your filters',
+      'courses.empty_text': 'Try adjusting your search or resetting the filters.',
+
+      'courses.loading': 'Loading courses…',
+      'courses.load_error': 'Failed to load course data. Please refresh.',
+      'courses.level_label': 'Level', 'courses.duration_label': 'Duration',
+      'courses.seats_label': 'Seats', 'courses.teacher_label': 'Teacher',
+      'courses.details': 'Details', 'courses.register': 'Register',
+      'courses.fully_booked': 'Fully Booked', 'courses.closed': 'Closed',
+      'courses.no_seats': 'No seats available', 'courses.unavailable': 'Currently unavailable',
+      'courses.seats_left': 'seats left',
+
+      'status.open': 'Registration Open', 'status.full': 'Fully Booked', 'status.closed': 'Registration Closed',
+
+      'teachers.eyebrow': 'Our Faculty', 'teachers.title': 'Meet your instructors.',
+      'teachers.subtitle': 'Qualified educators dedicated to helping you succeed in English.',
+      'teachers.note': 'Instructor profiles are placeholders — replace with verified faculty information before launch.',
+      'teachers.qualifications': 'Qualifications', 'teachers.experience': 'Experience', 'teachers.specialization': 'Specialization',
+
+      'reviews.eyebrow': 'Student Reviews', 'reviews.title': 'What our students say.',
+      'reviews.subtitle': 'Real feedback from learners who chose Inspire Future.',
+      'reviews.note': 'Testimonials shown are placeholders until verified student feedback is supplied.',
+
+      'register.eyebrow': 'Student Registration',
+      'register.title': 'Start your English journey today.',
+      'register.subtitle': 'Complete the form and our team will contact you with next steps. Seats are limited per course — availability is updated automatically.',
+      'register.feat_1_title': 'Instant seat verification', 'register.feat_1_text': 'Registration is validated against live capacity.',
+      'register.feat_2_title': 'Duplicate protection', 'register.feat_2_text': 'One registration per email per course.',
+      'register.feat_3_title': 'Clear status tracking', 'register.feat_3_text': 'View your registrations anytime.',
+      'register.view_mine': 'View My Registrations',
+      'register.prototype_note': '<strong>Prototype note:</strong> This demonstration stores registrations in your browser (LocalStorage) to simulate capacity management. In production, registrations must be validated on the server and stored in a shared database.',
+
+      'form.fullname': 'Student Full Name *', 'form.fullname_ph': 'Your full name',
+      'form.fullname_err': 'Please enter your full name.',
+      'form.email': 'Email Address *', 'form.email_ph': 'you@example.com',
+      'form.email_err': 'Please enter a valid email address.',
+      'form.phone': 'Phone Number *', 'form.phone_ph': '+1 555 000 0000',
+      'form.phone_err': 'Please enter your phone number.',
+      'form.course': 'Select Course *', 'form.course_ph': 'Choose a course…',
+      'form.course_err': 'Please select a course.',
+      'form.notes': 'Additional Information', 'form.notes_ph': 'Anything we should know?',
+      'form.submit': 'Submit Registration',
+      'form.submitting': 'Submitting…',
+      'form.success': 'Registration confirmed! A confirmation would normally be sent to',
+      'form.success_proto': 'Prototype: stored in your browser.',
+      'form.closed_error': 'Registration for this course is currently closed.',
+      'form.full_error': 'This course is fully booked. No seats available.',
+      'form.duplicate_error': 'You have already registered for this course with this email.',
+      'form.course_notfound': 'Selected course not found.',
+
+      'reg_status.available': 'Seats available:', 'reg_status.remaining': 'remaining.',
+      'reg_status.fully_booked': 'Fully booked.', 'reg_status.fully_booked_text': 'This course has reached maximum capacity. Registration is disabled.',
+      'reg_status.closed': 'Registration closed.', 'reg_status.closed_text': 'Enrollment for this course is currently unavailable.',
+      'reg_status.full_booked_btn': 'Course Fully Booked',
+      'reg_status.closed_btn': 'Registration Closed',
+
+      'contact.eyebrow': 'Get In Touch', 'contact.title': "We're here to help.",
+      'contact.subtitle': 'Reach out with questions about courses, schedules, or enrollment.',
+      'contact.phone': 'Phone', 'contact.email': 'Email', 'contact.location': 'Location',
+      'contact.location_val': 'Online — Worldwide', 'contact.social': 'Social',
+
+      'footer.intro': 'A premium online English education platform dedicated to building confident communicators and lifelong learners worldwide.',
+      'footer.nav_title': 'Navigation', 'footer.programs_title': 'Programs', 'footer.contact_title': 'Contact',
+      'footer.copyright': 'All rights reserved.',
+
+      'modal.my_registrations': 'My Registrations',
+      'modal.no_regs': 'You have no registrations yet.',
+      'modal.enrollment_progress': 'Enrollment Progress',
+      'modal.learning_objectives': 'Learning Objectives',
+      'modal.curriculum': 'Curriculum',
+      'modal.your_instructor': 'Your Instructor',
+      'modal.register_this': 'Register for this Course',
+      'modal.go_to_form': 'Go to Registration Form',
+      'modal.confirmed': 'Confirmed',
+      'modal.back_to_courses': '← Back to Courses',
+      'modal.fully_booked': 'Course Fully Booked',
+      'modal.seats_available': 'seats available',
+      'modal.enrollment_closed': 'Enrollment closed',
+      'modal.schedule': 'Schedule', 'modal.course_fee': 'Course Fee',
+      'modal.duration': 'Duration',
+      'admin.title': 'Admin Prototype',
+      'admin.description': 'Prototype admin. Changes stored in LocalStorage only.',
+      'admin.enable': 'Enable', 'admin.disable': 'Disable',
+      'admin.enable_registration': 'Registration', 'admin.reset': 'Reset All Local Data',
+      'admin.reset_confirm': 'Reset all local course and registration data? This clears prototype state.',
+      'admin.enrolled': 'enrolled', 'admin.seats_left': 'seats left',
+      'errors.something': 'Something went wrong.'
+    },
+    my: {
+      'nav.brand_sub': 'ပညာရေးတပ်ဖွဲ့',
+      'nav.home': 'ပင်မ', 'nav.about': 'ကျွန်ုပ်တို့အကြောင်း', 'nav.courses': 'သင်တန်းများ',
+      'nav.teachers': 'ဆရာများ', 'nav.reviews': 'သုံးသပ်ချက်များ', 'nav.contact': 'ဆက်သွယ်ရန်',
+      'nav.registration': 'ကျောင်းသားမှတ်ပုံတင်', 'nav.enroll': 'ယခုစာရင်းသွင်းပါ',
+
+      'hero.badge': 'ပရီမီယံ အွန်လိုင်း အင်္ဂလိပ်စာ ပညာရေး',
+      'hero.title_1': 'သင်၏အနာဂတ်ကို မြှင့်တင်ပါ။', 'hero.title_2': 'သင်၏အင်္ဂလိပ်စာကို အားကောင်းစေပါ။',
+      'hero.description': 'ယုံကြည်မှုကို တည်ဆောက်ပြီး ဆက်သွယ်ရေးစွမ်းရည်ကို မြှင့်တင်ပါ။ အရည်အသွေးမြင့် အင်္ဂလိပ်စာပညာရေးဖြင့် အခွင့်အလမ်းအသစ်များကို ဖွင့်လှစ်ပါ — ကမ္ဘာပေါ်မည်သည့်နေရာတွင်မဆို။',
+      'hero.cta_primary': 'သင်တန်းများကြည့်ရှုပါ', 'hero.cta_secondary': 'အတန်းများတက်ရောက်ပါ',
+      'hero.feat_1': 'ကျွမ်းကျင်ဆရာများ', 'hero.feat_2': 'ဖွဲ့စည်းထားသော သင်ရိုး', 'hero.feat_3': 'ပြောင်းလွယ်သော အချိန်ဇယား',
+      'hero.video_label': 'Inspire Future · မိတ်ဆက်',
+      'hero.reg_label': 'မှတ်ပုံတင်ခြင်း', 'hero.reg_status': 'ယခုဖွင့်လှစ်ထားသည်',
+
+      'sponsor.strip_text': 'ဤ Website ကို Profile Craft မှ ဂုဏ်ယူစွာ Sponsor ပေးထားပါသည်။',
+      'sponsor.strip_cta': 'Profile Craft ကို ရှာဖွေပါ',
+      'sponsor.badge': 'တရားဝင် နည်းပညာ Sponsor',
+      'sponsor.headline_1': 'Website Platform ကို ဂုဏ်ယူစွာ Sponsor ပေးသူ',
+      'sponsor.description': 'Profile Craft သည် ခေတ်မီဒစ်ဂျစ်တယ်ဖြေရှင်းနည်းများနှင့် ပရော်ဖက်ရှင်နယ် website နည်းပညာများဖြင့် ပညာရေးအဖွဲ့အစည်းများကို ပံ့ပိုးပေးပါသည်။',
+      'sponsor.tagline': '"နည်းပညာဖြင့် ပညာရေးကို အားကောင်းစေခြင်း။"',
+      'sponsor.cta': 'Profile Craft သို့ သွားရောက်ပါ',
+      'sponsor.footer_prefix': 'Website ကို ဂုဏ်ယူစွာ Sponsor ပေးသူ',
+      'sponsor.mobile_credit': 'ဤ Website ကို Profile Craft မှ ဂုဏ်ယူစွာ Sponsor ပေးထားပါသည်။',
+
+      'about.eyebrow': 'Inspire Future အကြောင်း',
+      'about.title': 'လက်တွေ့ကမ္ဘာယုံကြည်မှုအတွက် တည်ဆောက်ထားသော ခေတ်မီ အင်္ဂလိပ်စာအကယ်ဒမီ။',
+      'about.paragraph': 'Inspire Future Educational Corps သည် သင်ယူသူများအား ယုံကြည်မှုရှိရှိ ဆက်သွယ်နိုင်ရန် ကူညီပေးသော ပရီမီယံ အွန်လိုင်း အင်္ဂလိပ်စာပညာရေးပလက်ဖောင်းဖြစ်သည်။ ဖွဲ့စည်းထားသော သင်ရိုး၊ ကျွမ်းကျင်ဆရာများနှင့် ပံ့ပိုးကူညီသော အသိုင်းအဝိုင်းတို့ကို ပေါင်းစပ်ကာ အင်္ဂလိပ်စာသင်ယူမှုကို အဓိပ္ပာယ်ရှိပြီး ထိရောက်အောင် ပြုလုပ်ပေးပါသည်။',
+      'about.mission_title': 'ကျွန်ုပ်တို့၏ မစ်ရှင်',
+      'about.mission_text': 'သင်ယူသူများအား ယုံကြည်မှုရှိရှိ ဆက်သွယ်နိုင်ပြီး ကမ္ဘာ့အခွင့်အလမ်းများကို ရရှိနိုင်စေရန် လက်လှမ်းမီပြီး အရည်အသွေးမြင့်သော အင်္ဂလိပ်စာပညာရေးကို ပေးအပ်ရန်။',
+      'about.vision_title': 'ကျွန်ုပ်တို့၏ အမြင်အာရုံ',
+      'about.vision_text': 'သင်ကြားရေး၊ ဆန်းသစ်တီထွင်မှုနှင့် ကျောင်းသားအောင်မြင်မှုတို့ကြောင့် အသိအမှတ်ပြုခံရသော ယုံကြည်စိတ်ချရသည့် နိုင်ငံတကာ အွန်လိုင်း အင်္ဂလိပ်စာအကယ်ဒမီ ဖြစ်လာရန်။',
+      'about.philosophy_title': 'ကျွန်ုပ်တို့၏ သင်ယူမှုအတွေးအခေါ်',
+      'about.philosophy_text': 'ဘာသာစကားသင်ယူခြင်းသည် ကျက်မှတ်ခြင်းမဟုတ်ဘဲ ယုံကြည်မှုတည်ဆောက်ခြင်းခရီးလမ်းဖြစ်သည်ဟု ကျွန်ုပ်တို့ယုံကြည်ပါသည်။ ကျွန်ုပ်တို့၏နည်းလမ်းသည် ဖွဲ့စည်းထားသော သင်ရိုးနှင့် လက်တွေ့ဆက်သွယ်ရေးလေ့ကျင့်မှုကို ပေါင်းစပ်ထားပါသည်။',
+      'about.stat_students': 'ကျောင်းသား', 'about.stat_courses': 'သင်တန်း', 'about.stat_years': 'နှစ်',
+      'about.stat_note': 'ကိန်းဂဏန်းများသည် နေရာယာယီသာဖြစ်သည် — အတည်ပြုထားသော အချက်အလက်များဖြင့် အစားထိုးပါ။',
+      'about.why_eyebrow': 'Inspire Future ကို ဘာကြောင့်ရွေးချယ်သင့်သလဲ',
+      'about.why_title': 'စစ်မှန်သောရလဒ်များကို လိုချင်သော သင်ယူသူများအတွက် တည်ဆောက်ထားသည်။',
+      'about.why_1_title': 'ကျွမ်းကျင်ဆရာများ', 'about.why_1_text': 'သင်၏တိုးတက်မှုအတွက် အားထုတ်ပေးသော အတွေ့အကြုံရှိ အရည်အချင်းပြည့်ဝသော အင်္ဂလိပ်စာဆရာများထံမှ သင်ယူပါ။',
+      'about.why_2_title': 'ဖွဲ့စည်းထားသော သင်ရိုး', 'about.why_2_text': 'တိုင်းတာနိုင်သော တိုးတက်မှုအတွက် ဒီဇိုင်းထုတ်ထားသော အဆင့်ဆင့်သင်ယူမှုလမ်းကြောင်းများ။',
+      'about.why_3_title': 'ပြောင်းလွယ်သော အချိန်ဇယား', 'about.why_3_text': 'သင်၏နေထိုင်မှုပုံစံနှင့် သင်ယူမှုနှုန်းနှင့် ကိုက်ညီသော အတန်းရွေးချယ်စရာများ။',
+      'about.why_4_title': 'ပံ့ပိုးကူညီသော အသိုင်းအဝိုင်း', 'about.why_4_text': 'တိုးတက်မှုနှင့် ယုံကြည်မှုကို အားပေးသော ကြိုဆိုဖွယ် သင်ယူမှုပတ်ဝန်းကျင်။',
+
+      'courses.eyebrow': 'ကျွန်ုပ်တို့၏ ပရိုဂရမ်များ',
+      'courses.title': 'သင့်အတွက် သင့်တော်သော အင်္ဂလိပ်စာသင်တန်းကို ရှာပါ။',
+      'courses.subtitle': 'ပရိုဂရမ်တစ်ခုချင်းစီသည် တိုင်းတာနိုင်သော တိုးတက်မှုအတွက် ဖွဲ့စည်းထားပါသည်။ အသေးစိတ်ကြည့်ရှုပြီး မှတ်ပုံတင်ရန် သင်တန်းကို ရွေးပါ။',
+      'courses.count_suffix': 'သင်တန်းများ ရရှိနိုင်သည်',
+      'courses.filter.search': 'ရှာဖွေရန်', 'courses.filter.search_ph': 'သင်တန်းများ၊ သော့ချက်စကားလုံးများ ရှာပါ…',
+      'courses.filter.category': 'အမျိုးအစား', 'courses.filter.all_categories': 'အမျိုးအစားအားလုံး',
+      'courses.filter.level': 'အဆင့်', 'courses.filter.all_levels': 'အဆင့်အားလုံး',
+      'courses.filter.availability': 'ရရှိနိုင်မှု', 'courses.filter.all_avail': 'အားလုံး',
+      'courses.filter.open': 'ဖွင့်ထားသည်', 'courses.filter.full': 'ပြည့်နေသည်', 'courses.filter.closed': 'ပိတ်ထားသည်',
+      'courses.filter.reset': 'စစ်ထုတ်မှုများ ပြန်လည်သတ်မှတ်ပါ',
+      'courses.empty_title': 'သင့်စစ်ထုတ်မှုနှင့် ကိုက်ညီသော သင်တန်းမရှိပါ',
+      'courses.empty_text': 'ရှာဖွေမှုကို ချိန်ညှိပါ သို့မဟုတ် စစ်ထုတ်မှုများကို ပြန်လည်သတ်မှတ်ပါ။',
+
+      'courses.loading': 'သင်တန်းများ ဖွင့်နေသည်…',
+      'courses.load_error': 'သင်တန်းအချက်အလက် ဖွင့်၍မရပါ။ ပြန်လည်စတင်ပါ။',
+      'courses.level_label': 'အဆင့်', 'courses.duration_label': 'ကြာချိန်',
+      'courses.seats_label': 'နေရာ', 'courses.teacher_label': 'ဆရာ',
+      'courses.details': 'အသေးစိတ်', 'courses.register': 'မှတ်ပုံတင်',
+      'courses.fully_booked': 'ပြည့်နေသည်', 'courses.closed': 'ပိတ်ထားသည်',
+      'courses.no_seats': 'နေရာမရှိတော့ပါ', 'courses.unavailable': 'လက်ရှိမရရှိနိုင်ပါ',
+      'courses.seats_left': 'နေရာကျန်ရှိသည်',
+
+      'status.open': 'မှတ်ပုံတင်ဖွင့်ထားသည်', 'status.full': 'ပြည့်နေသည်', 'status.closed': 'မှတ်ပုံတင်ပိတ်ထားသည်',
+
+      'teachers.eyebrow': 'ကျွန်ုပ်တို့၏ ဆရာ/ဆရာမများ', 'teachers.title': 'သင်၏ ဆရာ/ဆရာမများနှင့် တွေ့ဆုံပါ။',
+      'teachers.subtitle': 'အင်္ဂလိပ်စာတွင် သင် အောင်မြင်စေရန် အားထုတ်ပေးသော အရည်အချင်းပြည့်ဝသော ပညာရေးပညာရှင်များ။',
+      'teachers.note': 'ဆရာ/ဆရာမ ပရိုဖိုင်များသည် နေရာယာယီသာဖြစ်သည် — အတည်ပြုထားသော အချက်အလက်များဖြင့် အစားထိုးပါ။',
+      'teachers.qualifications': 'အရည်အချင်းများ', 'teachers.experience': 'အတွေ့အကြုံ', 'teachers.specialization': 'အထူးပြုမှု',
+
+      'reviews.eyebrow': 'ကျောင်းသား သုံးသပ်ချက်များ', 'reviews.title': 'ကျွန်ုပ်တို့၏ ကျောင်းသားများ ပြောသည်များ။',
+      'reviews.subtitle': 'Inspire Future ကို ရွေးချယ်ခဲ့သော သင်ယူသူများ၏ စစ်မှန်သော တုံ့ပြန်ချက်များ။',
+      'reviews.note': 'သုံးသပ်ချက်များသည် အတည်ပြုထားသော ကျောင်းသားတုံ့ပြန်ချက်များ မရမချင်း နေရာယာယီသာဖြစ်သည်။',
+
+      'register.eyebrow': 'ကျောင်းသား မှတ်ပုံတင်ခြင်း',
+      'register.title': 'သင်၏ အင်္ဂလိပ်စာခရီးကို ယနေ့စတင်ပါ။',
+      'register.subtitle': 'ဖောင်ကိုဖြည့်ပြီး နောက်ထပ်အဆင့်များအတွက် ကျွန်ုပ်တို့အဖွဲ့မှ ဆက်သွယ်ပါမည်။ သင်တန်းတစ်ခုချင်းစီတွင် နေရာအကန့်အသတ်ရှိသည် — ရရှိနိုင်မှုကို အလိုအလျောက် အပ်ဒိတ်လုပ်ပါသည်။',
+      'register.feat_1_title': 'ချက်ချင်း နေရာစစ်ဆေးမှု', 'register.feat_1_text': 'မှတ်ပုံတင်ခြင်းကို လက်ရှိနေရာနှင့် စစ်ဆေးပါသည်။',
+      'register.feat_2_title': 'ထပ်နေမှု ကာကွယ်ခြင်း', 'register.feat_2_text': 'တစ်ဦးလျှင် သင်တန်းတစ်ခုအတွက် email တစ်ခုသာ။',
+      'register.feat_3_title': 'ရှင်းလင်းသော အခြေအနေခြေရာခံခြင်း', 'register.feat_3_text': 'သင်၏ မှတ်ပုံတင်မှုများကို အချိန်မရွေး ကြည့်ရှုပါ။',
+      'register.view_mine': 'ကျွန်ုပ်၏ မှတ်ပုံတင်မှုများ ကြည့်ရှုပါ',
+      'register.prototype_note': '<strong>Prototype မှတ်ချက်:</strong> ဤသရုပ်ပြသည် နေရာစီမံခန့်ခွဲမှုကို ပုံဖော်ရန် မှတ်ပုံတင်မှုများကို သင်၏ browser (LocalStorage) တွင် သိမ်းဆည်းထားသည်။ ထုတ်လုပ်မှုတွင် မှတ်ပုံတင်မှုများကို server ပေါ်တွင် စစ်ဆေးပြီး မျှဝေဒေတာဘေ့စ်တွင် သိမ်းဆည်းရမည်။',
+
+      'form.fullname': 'ကျောင်းသား အမည်အပြည့်အစုံ *', 'form.fullname_ph': 'သင်၏ အမည်အပြည့်အစုံ',
+      'form.fullname_err': 'သင်၏ အမည်အပြည့်အစုံကို ထည့်ပါ။',
+      'form.email': 'Email လိပ်စာ *', 'form.email_ph': 'you@example.com',
+      'form.email_err': 'မှန်ကန်သော email လိပ်စာကို ထည့်ပါ။',
+      'form.phone': 'ဖုန်းနံပါတ် *', 'form.phone_ph': '+1 555 000 0000',
+      'form.phone_err': 'သင်၏ ဖုန်းနံပါတ်ကို ထည့်ပါ။',
+      'form.course': 'သင်တန်းရွေးပါ *', 'form.course_ph': 'သင်တန်းတစ်ခုကို ရွေးပါ…',
+      'form.course_err': 'သင်တန်းတစ်ခုကို ရွေးပါ။',
+      'form.notes': 'အပိုဆောင်း အချက်အလက်', 'form.notes_ph': 'ကျွန်ုပ်တို့ သိသင့်သည့်အရာ ရှိပါသလား?',
+      'form.submit': 'မှတ်ပုံတင်မှု တင်သွင်းပါ',
+      'form.submitting': 'တင်သွင်းနေသည်…',
+      'form.success': 'မှတ်ပုံတင်မှု အတည်ပြုပြီးပါပြီ! အတည်ပြုချက်ကို ပုံမှန်အားဖြင့် ပို့ပေးပါမည် -',
+      'form.success_proto': 'Prototype: သင်၏ browser တွင် သိမ်းဆည်းထားသည်။',
+      'form.closed_error': 'ဤသင်တန်းအတွက် မှတ်ပုံတင်ခြင်းကို လက်ရှိပိတ်ထားပါသည်။',
+      'form.full_error': 'ဤသင်တန်းသည် ပြည့်နေပါပြီ။ နေရာမရှိတော့ပါ။',
+      'form.duplicate_error': 'ဤ email ဖြင့် ဤသင်တန်းအတွက် မှတ်ပုံတင်ပြီးသားဖြစ်ပါသည်။',
+      'form.course_notfound': 'ရွေးထားသော သင်တန်းကို ရှာမတွေ့ပါ။',
+
+      'reg_status.available': 'နေရာရရှိနိုင်သည် -', 'reg_status.remaining': 'ကျန်ရှိသည်။',
+      'reg_status.fully_booked': 'ပြည့်နေသည်။', 'reg_status.fully_booked_text': 'ဤသင်တန်းသည် အများဆုံးနေရာပမာဏသို့ ရောက်ရှိပါပြီ။ မှတ်ပုံတင်ခြင်းကို ပိတ်ထားပါသည်။',
+      'reg_status.closed': 'မှတ်ပုံတင်ခြင်း ပိတ်ထားသည်။', 'reg_status.closed_text': 'ဤသင်တန်းအတွက် စာရင်းသွင်းခြင်းကို လက်ရှိမရရှိနိုင်ပါ။',
+      'reg_status.full_booked_btn': 'သင်တန်းပြည့်နေသည်',
+      'reg_status.closed_btn': 'မှတ်ပုံတင်ပိတ်ထားသည်',
+
+      'contact.eyebrow': 'ဆက်သွယ်ရန်', 'contact.title': 'ကျွန်ုပ်တို့ ကူညီရန် အသင့်ရှိပါသည်။',
+      'contact.subtitle': 'သင်တန်းများ၊ အချိန်ဇယားများ သို့မဟုတ် စာရင်းသွင်းခြင်းဆိုင်ရာ မေးခွန်းများဖြင့် ဆက်သွယ်ပါ။',
+      'contact.phone': 'ဖုန်း', 'contact.email': 'Email', 'contact.location': 'တည်နေရာ',
+      'contact.location_val': 'အွန်လိုင်း — ကမ္ဘာတစ်ဝှမ်း', 'contact.social': 'လူမှုကွန်ရက်',
+
+      'footer.intro': 'ကမ္ဘာတစ်ဝှမ်းရှိ ယုံကြည်မှုရှိသော ဆက်သွယ်သူများနှင့် တစ်သက်တာသင်ယူသူများကို တည်ဆောက်ရန် ရည်ရွယ်သော ပရီမီယံ အွန်လိုင်း အင်္ဂလိပ်စာပညာရေးပလက်ဖောင်း။',
+      'footer.nav_title': 'လမ်းညွှန်', 'footer.programs_title': 'ပရိုဂရမ်များ', 'footer.contact_title': 'ဆက်သွယ်ရန်',
+      'footer.copyright': 'မူပိုင်ခွင့်အားလုံး လက်ဝယ်ရှိသည်။',
+
+      'modal.my_registrations': 'ကျွန်ုပ်၏ မှတ်ပုံတင်မှုများ',
+      'modal.no_regs': 'သင် မှတ်ပုံတင်ထားခြင်း မရှိသေးပါ။',
+      'modal.enrollment_progress': 'စာရင်းသွင်းမှု တိုးတက်မှု',
+      'modal.learning_objectives': 'သင်ယူရမည့် ရည်မှန်းချက်များ',
+      'modal.curriculum': 'သင်ရိုးညွှန်းတမ်း',
+      'modal.your_instructor': 'သင်၏ ဆရာ/ဆရာမ',
+      'modal.register_this': 'ဤသင်တန်းအတွက် မှတ်ပုံတင်ပါ',
+      'modal.go_to_form': 'မှတ်ပုံတင်ဖောင်သို့ သွားပါ',
+      'modal.confirmed': 'အတည်ပြုပြီး',
+      'modal.back_to_courses': '← သင်တန်းများသို့ ပြန်သွားပါ',
+      'modal.fully_booked': 'သင်တန်းပြည့်နေသည်',
+      'modal.seats_available': 'နေရာရရှိနိုင်သည်',
+      'modal.enrollment_closed': 'စာရင်းသွင်းခြင်း ပိတ်ထားသည်',
+      'modal.schedule': 'အချိန်ဇယား', 'modal.course_fee': 'သင်တန်းကြေး',
+      'modal.duration': 'ကြာချိန်',
+      'admin.title': 'Admin Prototype',
+      'admin.description': 'Prototype admin။ ပြောင်းလဲမှုများကို LocalStorage တွင်သာ သိမ်းထားသည်။',
+      'admin.enable': 'ဖွင့်ရန်', 'admin.disable': 'ပိတ်ရန်',
+      'admin.enable_registration': 'မှတ်ပုံတင်ခြင်း', 'admin.reset': 'Local Data အားလုံး ပြန်လည်သတ်မှတ်ပါ',
+      'admin.reset_confirm': 'Local course နှင့် registration data အားလုံးကို ပြန်လည်သတ်မှတ်မည်လား? Prototype state ကို ရှင်းလင်းပါမည်။',
+      'admin.enrolled': 'စာရင်းသွင်းပြီး', 'admin.seats_left': 'နေရာကျန်ရှိသည်',
+      'errors.something': 'တစ်ခုခု မှားယွင်းသွားပါသည်။'
+    }
+  };
+
+  let currentLang = 'my';
+  function t(key) {
+    return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+  }
+
+  /* ============================================================
+     1. LANGUAGE STATE (persisted in LocalStorage)
+     ============================================================ */
+  const LANG_KEY = 'if_lang_v1';
+
+  function loadLanguage() {
+    const stored = localStorage.getItem(LANG_KEY);
+    return (stored === 'en' || stored === 'my') ? stored : 'my';
+  }
+
+  function saveLanguage(lang) {
+    localStorage.setItem(LANG_KEY, lang);
+  }
+
+  function applyLanguage(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.body.setAttribute('lang', lang);
+    $('.lang-btn').removeClass('active').filter('[data-lang="' + lang + '"]').addClass('active');
+
+    // Text nodes
+    $('[data-i18n]').each(function () {
+      const key = $(this).data('i18n');
+      const val = t(key);
+      // Support HTML content for keys with <strong>
+      if (val.indexOf('<') !== -1) $(this).html(val);
+      else $(this).text(val);
+    });
+
+    // Placeholders
+    $('[data-i18n-placeholder]').each(function () {
+      const key = $(this).data('i18n-placeholder');
+      $(this).attr('placeholder', t(key));
+    });
+
+    // Re-render dynamic content (courses, teachers, testimonials, filters)
+    if (window.IF_RENDER) window.IF_RENDER.all();
+    if (window.IF_UPDATE_REG_STATUS) window.IF_UPDATE_REG_STATUS();
+    if (window.IF_RENDER_ADMIN) window.IF_RENDER_ADMIN();
+  }
+
+  /* ============================================================
+     2. DATA REPOS (same logic as before; JSON now loaded from data.json)
+     ============================================================ */
+  const STORAGE = { COURSES: 'if_courses_v1', REGISTRATIONS: 'if_registrations_v1' };
+
+  let seedData = null; // { courses: [], teachers: [], testimonials: [] }
+
+  function readJSON(key, fallback) {
+    try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+    catch (e) { return fallback; }
+  }
+  function writeJSON(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+  }
+
+  async function loadSeedData() {
+    const res = await fetch('data.json');
+    if (!res.ok) throw new Error('Failed to load data.json (' + res.status + ')');
+    return res.json();
+  }
+
+  const CourseRepo = {
+    all() {
+      const stored = readJSON(STORAGE.COURSES, null);
+      return stored || (seedData ? JSON.parse(JSON.stringify(seedData.courses)) : []);
+    },
+    save(c) { writeJSON(STORAGE.COURSES, c); },
+    find(id) { return this.all().find(x => x.id === id) || null; },
+    update(id, patch) {
+      const all = this.all(); const i = all.findIndex(x => x.id === id);
+      if (i === -1) return false;
+      all[i] = Object.assign({}, all[i], patch);
+      this.save(all); return true;
+    },
+    reset() { localStorage.removeItem(STORAGE.COURSES); }
+  };
+
+  const RegistrationRepo = {
+    all() { return readJSON(STORAGE.REGISTRATIONS, []); },
+    save(list) { writeJSON(STORAGE.REGISTRATIONS, list); },
+    forCourse(id) { return this.all().filter(r => r.courseId === id && r.status === 'confirmed'); },
+    isDuplicate(id, email) {
+      const n = String(email || '').trim().toLowerCase();
+      return this.all().some(r => r.courseId === id && String(r.email).toLowerCase() === n && r.status === 'confirmed');
+    },
+    availability(course) {
+      const max = Number(course.capacity) || 0;
+      const baseline = Number(course.enrolled) || 0;
+      const localCount = this.forCourse(course.id).length;
+      const confirmed = baseline + localCount;
+      const available = Math.max(0, max - confirmed);
+      let state;
+      if (course.registrationEnabled === false || course.status === 'closed') state = 'CLOSED';
+      else if (available <= 0) state = 'FULL';
+      else state = 'OPEN';
+      return { state, max, confirmed, available, baseline, localCount };
+    },
+    create(course, payload) {
+      const avail = this.availability(course);
+      if (avail.state === 'CLOSED') return { ok: false, error: t('form.closed_error') };
+      if (avail.state === 'FULL') return { ok: false, error: t('form.full_error') };
+      if (this.isDuplicate(course.id, payload.email)) return { ok: false, error: t('form.duplicate_error') };
+      const reg = {
+        id: 'REG-' + Date.now() + '-' + Math.random().toString(36).slice(2, 7),
+        courseId: course.id, courseTitle: course.title,
+        fullName: payload.fullName, email: payload.email, phone: payload.phone,
+        notes: payload.notes || '', status: 'confirmed', createdAt: new Date().toISOString()
+      };
+      const list = this.all(); list.push(reg); this.save(list);
+      return { ok: true, registration: reg };
+    },
+    reset() { localStorage.removeItem(STORAGE.REGISTRATIONS); }
+  };
+
+  /* ============================================================
+     3. UTILITIES
+     ============================================================ */
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function localize(value) {
+    if (value == null) return '';
+    if (typeof value === 'string') return value;
+    if (typeof value === 'object') return value[currentLang] || value.en || value.my || '';
+    return String(value);
+  }
+  function formatPrice(course) {
+    const p = Number(course.price) || 0;
+    const sym = (course.currency || 'USD') === 'USD' ? '$' : '';
+    return sym + p.toLocaleString() + (sym ? '' : ' ' + (course.currency || 'USD'));
+  }
+  function statusBadge(state) {
+    if (state === 'OPEN')   return '<span class="badge badge-open"><span class="badge-dot"></span>' + t('status.open') + '</span>';
+    if (state === 'FULL')   return '<span class="badge badge-full"><span class="badge-dot"></span>' + t('status.full') + '</span>';
+    return '<span class="badge badge-closed"><span class="badge-dot"></span>' + t('status.closed') + '</span>';
+  }
+
+  /* ============================================================
+     4. SCROLL REVEAL
+     ============================================================ */
+  const revealObserver = ('IntersectionObserver' in window)
+    ? new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); revealObserver.unobserve(e.target); } });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' })
+    : null;
+
+  function observeReveals() {
+    $('.reveal:not(.is-visible)').each(function () {
+      if (revealObserver) revealObserver.observe(this); else $(this).addClass('is-visible');
+    });
+  }
+
+  /* ============================================================
+     5. NAVIGATION
+     ============================================================ */
+  function initNavigation() {
+    const $header = $('#site-header');
+    const $menu = $('#mobile-menu');
+    $(window).on('scroll', function () { $header.toggleClass('shadow-md', $(window).scrollTop() > 10); });
+    $('#menu-open').on('click', () => { $menu.addClass('open').attr('aria-hidden','false'); $('body').css('overflow','hidden'); });
+    $('#menu-close, .mobile-link').on('click', () => { $menu.removeClass('open').attr('aria-hidden','true'); $('body').css('overflow',''); });
+    $menu.on('click', function (e) { if (e.target === this) { $(this).removeClass('open'); $('body').css('overflow',''); } });
+
+    const sections = $('section[id]');
+    $(window).on('scroll', function () {
+      const pos = $(window).scrollTop() + 120;
+      let current = 'home';
+      sections.each(function () { if ($(this).offset().top <= pos) current = $(this).attr('id'); });
+      $('.nav-link').removeClass('active');
+      $('.nav-link[href="#' + current + '"]').addClass('active');
+    });
+  }
+
+  /* ============================================================
+     6. COURSE RENDERING
+     ============================================================ */
+  const filterState = { category: 'all', level: 'all', availability: 'all', search: '' };
+
+  function courseCardHTML(course) {
+    const avail = RegistrationRepo.availability(course);
+    const disabled = avail.state !== 'OPEN';
+    const img = course.image || 'https://via.placeholder.com/600x400/142a4d/ffffff?text=Course';
+    const title = localize(course.title);
+    const desc = localize(course.description);
+    const level = localize(course.level);
+    const teacher = localize(course.teacher);
+    const duration = localize(course.duration);
+
+    const seatsText = avail.state === 'OPEN'
+      ? avail.available + ' / ' + avail.max + ' ' + t('courses.seats_left')
+      : avail.state === 'FULL' ? t('courses.no_seats') : t('courses.unavailable');
+
+    const actionLabel = avail.state === 'OPEN' ? t('courses.register')
+      : avail.state === 'FULL' ? t('courses.fully_booked') : t('courses.closed');
+
+    return `
+      <article class="card course-card reveal" data-course-id="${escapeHtml(course.id)}">
+        <div class="course-media">
+          <img src="${escapeHtml(img)}" alt="${escapeHtml(title)}" loading="lazy" onerror="this.src='https://via.placeholder.com/600x400/142a4d/ffffff?text=' + encodeURIComponent('${escapeHtml(title).replace(/'/g,"")}')">
+          <span class="course-level">${escapeHtml(level)}</span>
+        </div>
+        <div class="p-5 flex flex-col h-full">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <h3 class="font-display text-lg font-bold text-navy-900 leading-snug">${escapeHtml(title)}</h3>
+            ${statusBadge(avail.state)}
+          </div>
+          <p class="text-sm text-slate-500 leading-relaxed flex-1">${escapeHtml(desc)}</p>
+          <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs text-slate-600">
+            <span>⏱ ${escapeHtml(duration)}</span>
+            <span>👥 ${escapeHtml(seatsText)}</span>
+            <span>👤 ${escapeHtml(teacher)}</span>
+            <span>📚 ${escapeHtml(level)}</span>
+          </div>
+          <div class="mt-4 flex items-center justify-between gap-3">
+            <span class="text-lg font-extrabold text-brand-600">${formatPrice(course)}</span>
+            <div class="flex gap-2">
+              <button type="button" class="btn btn-secondary !px-3 !py-2 !text-xs js-details" data-id="${escapeHtml(course.id)}">${t('courses.details')}</button>
+              <button type="button" class="btn btn-primary !px-3 !py-2 !text-xs js-register" data-id="${escapeHtml(course.id)}" ${disabled ? 'disabled' : ''}>${escapeHtml(actionLabel)}</button>
+            </div>
+          </div>
+        </div>
+      </article>`;
+  }
+
+  function renderCourses() {
+    const all = CourseRepo.all();
+    const q = filterState.search.trim().toLowerCase();
+
+    const filtered = all.filter(c => {
+      if (filterState.category !== 'all' && localize(c.category) !== filterState.category) return false;
+      if (filterState.level !== 'all' && localize(c.level) !== filterState.level) return false;
+      const avail = RegistrationRepo.availability(c);
+      if (filterState.availability !== 'all' && avail.state !== filterState.availability.toUpperCase()) return false;
+      if (q) {
+        const hay = (localize(c.title) + ' ' + localize(c.description) + ' ' + localize(c.category) + ' ' + localize(c.level) + ' ' + localize(c.title)).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    const $grid = $('#course-grid');
+    const $empty = $('#course-empty');
+    if (filtered.length === 0) { $grid.html(''); $empty.removeClass('hidden'); }
+    else { $empty.addClass('hidden'); $grid.html(filtered.map(courseCardHTML).join('')); }
+
+    $('#course-count').text(filtered.length);
+    observeReveals();
+  }
+
+  function populateFilters() {
+    const all = CourseRepo.all();
+    const categories = [...new Set(all.map(c => localize(c.category)))].filter(Boolean);
+    const levels = [...new Set(all.map(c => localize(c.level)))].filter(Boolean);
+
+    const $cat = $('#filter-category').empty().append(`<option value="all">${t('courses.filter.all_categories')}</option>`);
+    const $lvl = $('#filter-level').empty().append(`<option value="all">${t('courses.filter.all_levels')}</option>`);
+    categories.forEach(c => $cat.append(`<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`));
+    levels.forEach(l => $lvl.append(`<option value="${escapeHtml(l)}">${escapeHtml(l)}</option>`));
+
+    const $regCourse = $('#reg-course');
+    $regCourse.empty().append(`<option value="">${t('form.course_ph')}</option>`);
+    all.forEach(c => {
+      const avail = RegistrationRepo.availability(c);
+      const title = localize(c.title);
+      const label = `${title} — ${avail.state === 'OPEN' ? avail.available + ' ' + t('courses.seats_left') : t('status.' + avail.state.toLowerCase())}`;
+      $regCourse.append(`<option value="${escapeHtml(c.id)}" ${avail.state !== 'OPEN' ? 'disabled' : ''}>${escapeHtml(label)}</option>`);
+    });
+
+    $('#footer-courses').html(all.map(c =>
+      `<a href="#courses" class="footer-link js-footer-course" data-id="${escapeHtml(c.id)}">${escapeHtml(localize(c.title))}</a>`
+    ).join(''));
+  }
+
+  function initCourseFilters() {
+    $('#filter-category').on('change', function () { filterState.category = this.value; renderCourses(); });
+    $('#filter-level').on('change', function () { filterState.level = this.value; renderCourses(); });
+    $('#filter-availability').on('change', function () { filterState.availability = this.value; renderCourses(); });
+    let timer;
+    $('#filter-search').on('input', function () {
+      const v = this.value; clearTimeout(timer);
+      timer = setTimeout(() => { filterState.search = v; renderCourses(); }, 200);
+    });
+    $('#filter-reset').on('click', function () {
+      filterState.category = 'all'; filterState.level = 'all'; filterState.availability = 'all'; filterState.search = '';
+      $('#filter-category').val('all'); $('#filter-level').val('all'); $('#filter-availability').val('all'); $('#filter-search').val('');
+      renderCourses();
+    });
+  }
+
+  /* ============================================================
+     7. COURSE MODAL
+     ============================================================ */
+  function openCourseModal(courseId) {
+    const course = CourseRepo.find(courseId);
+    if (!course) return;
+    const avail = RegistrationRepo.availability(course);
+    const teacher = seedData.teachers.find(x => x.id === course.teacherId) || null;
+    const img = course.image || 'https://via.placeholder.com/900x500/142a4d/ffffff?text=Course';
+
+    const title = localize(course.title);
+    const desc = localize(course.description);
+    const level = localize(course.level);
+    const category = localize(course.category);
+    const duration = localize(course.duration);
+    const schedule = localize(course.schedule);
+
+    const objectives = (course.objectives || []).map(o =>
+      `<li class="flex gap-2 text-sm text-slate-700"><span class="text-brand-500 font-bold">✓</span><span>${escapeHtml(localize(o))}</span></li>`
+    ).join('');
+
+    const curriculum = (course.curriculum || []).map(c =>
+      `<div class="flex gap-4 py-3 border-b border-slate-100 last:border-0">
+         <span class="text-xs font-bold text-brand-600 whitespace-nowrap pt-0.5">${escapeHtml(localize(c.week))}</span>
+         <span class="text-sm text-slate-700">${escapeHtml(localize(c.topic))}</span>
+       </div>`
+    ).join('');
+
+    const statusBlock = avail.state === 'OPEN'
+      ? `<div class="rounded-lg bg-green-50 border border-green-200 p-3 flex items-center justify-between">
+           ${statusBadge('OPEN')}
+           <span class="text-sm font-semibold text-green-800">${avail.available} / ${avail.max} ${t('modal.seats_available')}</span>
+         </div>`
+      : avail.state === 'FULL'
+        ? `<div class="rounded-lg bg-red-50 border border-red-200 p-3 flex items-center justify-between">
+             ${statusBadge('FULL')}
+             <span class="text-sm font-semibold text-red-800">${t('courses.no_seats')}</span>
+           </div>`
+        : `<div class="rounded-lg bg-slate-100 border border-slate-200 p-3 flex items-center justify-between">
+             ${statusBadge('CLOSED')}
+             <span class="text-sm font-semibold text-slate-700">${t('modal.enrollment_closed')}</span>
+           </div>`;
+
+    const disabled = avail.state !== 'OPEN';
+    const pct = avail.max ? Math.min(100, Math.round((avail.confirmed / avail.max) * 100)) : 0;
+
+    $('#course-modal-content').html(`
+      <div class="relative">
+        <button class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white shadow-md flex items-center justify-center" onclick="$('#course-modal').removeClass('open'); $('body').css('overflow','')" aria-label="Close">
+          <svg class="w-5 h-5 text-navy-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+        <div class="aspect-video bg-gradient-to-br from-navy-800 to-brand-600 overflow-hidden rounded-t-[1.25rem]">
+          <img src="${escapeHtml(img)}" alt="${escapeHtml(title)}" class="w-full h-full object-cover" onerror="this.style.display='none'">
+        </div>
+        <div class="p-6 lg:p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-xs font-bold text-brand-600 uppercase tracking-wider">${escapeHtml(category)}</span>
+            <span class="text-slate-300">•</span>
+            <span class="text-xs font-semibold text-slate-500">${escapeHtml(level)}</span>
+          </div>
+          <h2 class="font-display text-2xl lg:text-3xl font-bold text-navy-900">${escapeHtml(title)}</h2>
+          <p class="mt-3 text-slate-600 leading-relaxed">${escapeHtml(desc)}</p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-3">
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-100">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400 font-bold">${t('modal.duration')}</p>
+              <p class="font-semibold text-navy-900 text-sm mt-0.5">${escapeHtml(duration)}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-100">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400 font-bold">${t('modal.course_fee')}</p>
+              <p class="font-bold text-brand-600 text-sm mt-0.5">${formatPrice(course)}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-100 sm:col-span-2">
+              <p class="text-[11px] uppercase tracking-wider text-slate-400 font-bold">${t('modal.schedule')}</p>
+              <p class="font-semibold text-navy-900 text-sm mt-0.5">${escapeHtml(schedule || '—')}</p>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <div class="flex justify-between text-xs text-slate-500 mb-1.5">
+              <span>${t('modal.enrollment_progress')}</span>
+              <span class="font-semibold text-navy-800">${avail.confirmed} / ${avail.max}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+              <div class="progress-bar ${avail.state === 'FULL' ? 'bg-red-400' : 'bg-brand-500'}" style="width:${pct}%"></div>
+            </div>
+          </div>
+
+          <div class="mt-5">${statusBlock}</div>
+
+          ${objectives ? `<div class="mt-7"><h3 class="font-bold text-navy-900 text-base mb-3">${t('modal.learning_objectives')}</h3><ul class="space-y-2">${objectives}</ul></div>` : ''}
+          ${curriculum ? `<div class="mt-7"><h3 class="font-bold text-navy-900 text-base mb-2">${t('modal.curriculum')}</h3><div>${curriculum}</div></div>` : ''}
+
+          ${teacher ? `<div class="mt-7">
+            <h3 class="font-bold text-navy-900 text-base mb-3">${t('modal.your_instructor')}</h3>
+            <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-50">
+              <img src="${escapeHtml(teacher.photo)}" alt="${escapeHtml(localize(teacher.name))}" class="w-14 h-14 rounded-full object-cover" onerror="this.style.display='none'">
+              <div>
+                <p class="font-semibold text-navy-900 text-sm">${escapeHtml(localize(teacher.name))}</p>
+                <p class="text-xs text-slate-500">${escapeHtml(localize(teacher.specialization) || '')}</p>
+                <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(localize(teacher.experience) || '')}</p>
+              </div>
+            </div>
+          </div>` : ''}
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <button type="button" class="btn btn-secondary flex-1 js-register" data-id="${escapeHtml(course.id)}" ${disabled ? 'disabled' : ''}>
+              ${avail.state === 'OPEN' ? t('modal.register_this') : (avail.state === 'FULL' ? t('modal.fully_booked') : t('status.closed'))}
+            </button>
+            <a href="#register" class="btn btn-primary flex-1 js-prefill-register" data-id="${escapeHtml(course.id)}" onclick="$('#course-modal').removeClass('open'); $('body').css('overflow','')">
+              ${t('modal.go_to_form')}
+            </a>
+          </div>
+        </div>
+      </div>
+    `);
+
+    $('#course-modal').addClass('open');
+    $('body').css('overflow', 'hidden');
+  }
+
+  /* ============================================================
+     8. TEACHERS & TESTIMONIALS
+     ============================================================ */
+  function renderTeachers() {
+    const html = seedData.teachers.map((tc, i) => `
+      <div class="card p-6 text-center reveal ${i > 0 ? 'reveal-d' + Math.min(i, 3) : ''}">
+        <div class="w-24 h-24 mx-auto rounded-full overflow-hidden bg-navy-100 mb-4 ring-4 ring-brand-50">
+          <img src="${escapeHtml(tc.photo)}" alt="${escapeHtml(localize(tc.name))}" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <h3 class="font-display font-bold text-navy-900 text-base">${escapeHtml(localize(tc.name))}</h3>
+        <p class="text-xs font-semibold text-brand-600 uppercase tracking-wider mt-1">${escapeHtml(localize(tc.position))}</p>
+        <p class="text-sm text-slate-500 mt-3 leading-relaxed">${escapeHtml(localize(tc.introduction))}</p>
+        <div class="mt-4 pt-4 border-t border-slate-100 text-left space-y-1.5">
+          <p class="text-xs text-slate-500"><span class="font-semibold text-navy-800">${t('teachers.qualifications')}:</span> ${escapeHtml(localize(tc.qualifications))}</p>
+          <p class="text-xs text-slate-500"><span class="font-semibold text-navy-800">${t('teachers.experience')}:</span> ${escapeHtml(localize(tc.experience))}</p>
+          <p class="text-xs text-slate-500"><span class="font-semibold text-navy-800">${t('teachers.specialization')}:</span> ${escapeHtml(localize(tc.specialization))}</p>
+        </div>
+      </div>
+    `).join('');
+    $('#teacher-grid').html(html);
+    observeReveals();
+  }
+
+  function renderTestimonials() {
+    const html = seedData.testimonials.map((r, i) => `
+      <div class="reveal ${i > 0 ? 'reveal-d' + Math.min(i, 3) : ''}">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6 h-full">
+          <div class="flex items-center gap-1 mb-3">
+            ${[1,2,3,4,5].map(() => '<svg class="w-4 h-4 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>').join('')}
+          </div>
+          <p class="text-white/85 text-sm leading-relaxed italic">"${escapeHtml(localize(r.review))}"</p>
+          <div class="flex items-center gap-3 mt-5 pt-4 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-gold-500/30 flex items-center justify-center text-gold-300 font-bold text-sm">
+              ${escapeHtml((localize(r.studentName) || 'S').charAt(0))}
+            </div>
+            <div>
+              <p class="font-semibold text-white text-sm">${escapeHtml(localize(r.studentName))}</p>
+              <p class="text-xs text-white/60">${escapeHtml(localize(r.courseName))}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+    $('#testimonial-grid').html(html);
+    observeReveals();
+  }
+
+  /* ============================================================
+     9. REGISTRATION FORM
+     ============================================================ */
+  function showFieldError($form, field, msg) {
+    $form.find('[name="' + field + '"]').addClass('error');
+    $form.find('.if-error-msg[data-for="' + field + '"]').text(msg).addClass('show');
+  }
+  function clearFormErrors($form) {
+    $form.find('.if-input,.if-select,.if-textarea').removeClass('error');
+    $form.find('.if-error-msg').removeClass('show');
+  }
+  function setFeedback($el, type, msg) {
+    $el.removeClass('hidden text-green-700 text-red-700 bg-green-50 bg-red-50 border-green-200 border-red-200')
+       .addClass(type === 'success'
+         ? 'text-green-700 bg-green-50 border border-green-200'
+         : 'text-red-700 bg-red-50 border border-red-200')
+       .addClass('p-3 rounded-lg text-sm').text(msg).removeClass('hidden');
+  }
+
+  function validateMainForm($form) {
+    let ok = true;
+    const fullName = $form.find('[name="fullName"]').val().trim();
+    const email = $form.find('[name="email"]').val().trim();
+    const phone = $form.find('[name="phone"]').val().trim();
+    const courseId = $form.find('[name="courseId"]').val();
+    if (!fullName) { showFieldError($form, 'fullName', t('form.fullname_err')); ok = false; }
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showFieldError($form, 'email', t('form.email_err')); ok = false; }
+    if (!phone) { showFieldError($form, 'phone', t('form.phone_err')); ok = false; }
+    if (!courseId) { showFieldError($form, 'courseId', t('form.course_err')); ok = false; }
+    return ok;
+  }
+
+  function updateRegCourseStatus() {
+    const id = $('#reg-course').val();
+    const $box = $('#reg-course-status');
+    if (!id) { $box.addClass('hidden'); $('#reg-submit').prop('disabled', false).text(t('form.submit')); return; }
+    const course = CourseRepo.find(id);
+    if (!course) { $box.addClass('hidden'); return; }
+    const avail = RegistrationRepo.availability(course);
+    $box.removeClass('hidden bg-green-50 bg-red-50 bg-slate-100 border-green-200 border-red-200 border-slate-200 text-green-800 text-red-800 text-slate-700');
+    if (avail.state === 'OPEN') {
+      $box.addClass('bg-green-50 border border-green-200 text-green-800')
+          .html('<strong>' + t('reg_status.available') + '</strong> ' + avail.available + ' / ' + avail.max + ' ' + t('reg_status.remaining'));
+    } else if (avail.state === 'FULL') {
+      $box.addClass('bg-red-50 border border-red-200 text-red-800')
+          .html('<strong>' + t('reg_status.fully_booked') + '</strong> ' + t('reg_status.fully_booked_text'));
+    } else {
+      $box.addClass('bg-slate-100 border border-slate-200 text-slate-700')
+          .html('<strong>' + t('reg_status.closed') + '</strong> ' + t('reg_status.closed_text'));
+    }
+    const $submit = $('#reg-submit');
+    $submit.prop('disabled', avail.state !== 'OPEN');
+    $submit.text(avail.state === 'OPEN' ? t('form.submit') : (avail.state === 'FULL' ? t('reg_status.full_booked_btn') : t('reg_status.closed_btn')));
+  }
+
+  function initMainRegistration() {
+    const $form = $('#main-registration-form');
+    $('#reg-course').on('change', function () { clearFormErrors($form); updateRegCourseStatus(); });
+
+    $form.on('submit', function (e) {
+      e.preventDefault();
+      clearFormErrors($form);
+      const $feedback = $('#reg-feedback'); $feedback.addClass('hidden');
+      if (!validateMainForm($form)) return;
+
+      const courseId = $form.find('[name="courseId"]').val();
+      const course = CourseRepo.find(courseId);
+      if (!course) { setFeedback($feedback, 'error', t('form.course_notfound')); return; }
+
+      const payload = {
+        fullName: $form.find('[name="fullName"]').val().trim(),
+        email: $form.find('[name="email"]').val().trim(),
+        phone: $form.find('[name="phone"]').val().trim(),
+        notes: $form.find('[name="notes"]').val().trim()
+      };
+
+      const $btn = $('#reg-submit');
+      const originalText = $btn.text();
+      $btn.prop('disabled', true).html('<span class="spinner"></span> ' + t('form.submitting'));
+
+      setTimeout(() => {
+        const result = RegistrationRepo.create(course, payload);
+        if (!result.ok) {
+          $btn.prop('disabled', false).text(originalText);
+          setFeedback($feedback, 'error', result.error);
+          return;
+        }
+        $form[0].reset();
+        $('#reg-course-status').addClass('hidden');
+        $btn.prop('disabled', false).text(t('form.submit'));
+        setFeedback($feedback, 'success', t('form.success') + ' ' + payload.email + '. (' + t('form.success_proto') + ')');
+        populateFilters();
+        renderCourses();
+        updateRegCourseStatus();
+      }, 700);
+    });
+
+    $('#view-my-registrations').on('click', openRegistrationsModal);
+  }
+
+  function openRegistrationsModal() {
+    const regs = RegistrationRepo.all().slice().reverse();
+    const $list = $('#registrations-list');
+    if (regs.length === 0) {
+      $list.html('<p class="text-sm text-slate-500 text-center py-6">' + t('modal.no_regs') + '</p>');
+    } else {
+      $list.html(regs.map(r => `
+        <div class="p-4 rounded-lg border border-slate-200 mb-2">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <p class="font-semibold text-navy-900 text-sm">${escapeHtml(localize(r.courseTitle))}</p>
+              <p class="text-xs text-slate-500 mt-0.5">${escapeHtml(r.fullName)} · ${escapeHtml(r.email)}</p>
+              <p class="text-xs text-slate-400 mt-1">${new Date(r.createdAt).toLocaleString()}</p>
+            </div>
+            <span class="badge badge-open"><span class="badge-dot"></span>${t('modal.confirmed')}</span>
+          </div>
+        </div>
+      `).join(''));
+    }
+    $('#registrations-modal').addClass('open');
+  }
+
+  /* ============================================================
+     10. EVENT DELEGATION
+     ============================================================ */
+  function initDelegatedEvents() {
+    $(document).on('click', '.js-details', function () { openCourseModal($(this).data('id')); });
+
+    $(document).on('click', '.js-register', function () {
+      const id = $(this).data('id');
+      const course = CourseRepo.find(id);
+      if (!course) return;
+      const avail = RegistrationRepo.availability(course);
+      if (avail.state !== 'OPEN') return;
+      $('#course-modal').removeClass('open'); $('body').css('overflow', '');
+      $('#reg-course').val(id).trigger('change');
+      $('html, body').animate({ scrollTop: $('#register').offset().top - 80 }, 500);
+      setTimeout(() => $('#reg-fullname').trigger('focus'), 600);
+    });
+
+    $(document).on('click', '.js-prefill-register', function () {
+      $('#reg-course').val($(this).data('id')).trigger('change');
+    });
+
+    $(document).on('click', '.js-footer-course', function () {
+      const id = $(this).data('id');
+      setTimeout(() => openCourseModal(id), 400);
+    });
+
+    $('#course-modal, #registrations-modal').on('click', function (e) {
+      if (e.target === this) { $(this).removeClass('open'); $('body').css('overflow', ''); }
+    });
+
+    $(document).on('keydown', function (e) {
+      if (e.key === 'Escape') {
+        $('#course-modal, #registrations-modal').removeClass('open');
+        $('body').css('overflow', '');
+      }
+    });
+
+    // Language switcher
+    $(document).on('click', '.lang-btn', function () {
+      const lang = $(this).data('lang');
+      saveLanguage(lang);
+      applyLanguage(lang);
+    });
+  }
+
+  /* ============================================================
+     11. ADMIN PANEL
+     ============================================================ */
+  function renderAdminPanel() {
+    const courses = CourseRepo.all();
+    const html = courses.map(c => {
+      const avail = RegistrationRepo.availability(c);
+      return `
+        <div class="border border-slate-200 rounded-lg p-3 text-xs">
+          <div class="flex items-center justify-between mb-1">
+            <span class="font-semibold text-navy-900">${escapeHtml(localize(c.title))}</span>
+            ${statusBadge(avail.state)}
+          </div>
+          <p class="text-slate-500 mb-2">${avail.confirmed}/${avail.max} ${t('admin.enrolled')} · ${avail.available} ${t('admin.seats_left')}</p>
+          <div class="flex gap-1.5">
+            <button class="admin-toggle-enroll ${c.registrationEnabled ? 'btn btn-secondary' : 'btn btn-primary'} !py-1 !px-2 !text-[10px]" data-id="${escapeHtml(c.id)}">
+              ${c.registrationEnabled ? t('admin.disable') : t('admin.enable')} ${t('admin.enable_registration')}
+            </button>
+          </div>
+        </div>`;
+    }).join('');
+    $('#admin-course-list').html(html);
+  }
+
+  function initAdminPanel() {
+    $(document).on('keydown', function (e) {
+      if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+        e.preventDefault();
+        $('#admin-panel').toggleClass('hidden');
+        renderAdminPanel();
+      }
+    });
+    $(document).on('click', '.admin-toggle-enroll', function () {
+      const id = $(this).data('id');
+      const course = CourseRepo.find(id);
+      if (!course) return;
+      CourseRepo.update(id, { registrationEnabled: !course.registrationEnabled });
+      renderAdminPanel(); populateFilters(); renderCourses(); updateRegCourseStatus();
+    });
+    $('#admin-reset').on('click', function () {
+      if (!confirm(t('admin.reset_confirm'))) return;
+      CourseRepo.reset(); RegistrationRepo.reset();
+      populateFilters(); renderCourses(); renderAdminPanel(); updateRegCourseStatus();
+    });
+  }
+
+  /* ============================================================
+     12. BOOTSTRAP
+     ============================================================ */
+  async function init() {
+    $('#footer-year').text(new Date().getFullYear());
+
+    // Language first
+    applyLanguage(loadLanguage());
+
+    initNavigation();
+    initDelegatedEvents();
+
+    // Loading state
+    $('#course-grid').html('<div class="col-span-full text-center py-12 text-gray-400">' + t('courses.loading') + '</div>');
+
+    try {
+      seedData = await loadSeedData();
+    } catch (err) {
+      console.error(err);
+      $('#course-grid').html('<div class="col-span-full text-center py-12 text-red-500">' + t('courses.load_error') + '</div>');
+      $('#reg-submit').prop('disabled', true);
+      return;
+    }
+
+    populateFilters();
+    renderCourses();
+    renderTeachers();
+    renderTestimonials();
+    initCourseFilters();
+    initMainRegistration();
+    initAdminPanel();
+    observeReveals();
+    updateRegCourseStatus();
+
+    // Expose for language switch re-render
+    window.IF_RENDER = {
+      all: function () {
+        populateFilters();
+        renderCourses();
+        renderTeachers();
+        renderTestimonials();
+        observeReveals();
+      }
+    };
+    window.IF_UPDATE_REG_STATUS = updateRegCourseStatus;
+    window.IF_RENDER_ADMIN = renderAdminPanel;
+
+    // Sponsor banner background image (optional — apply if file exists)
+    $('<img>').on('load', function () {
+      const $banner = $('#sponsor-banner');
+      $banner.css('--banner-img', 'url("assets/images/profile-craft-sponsor-banner.jpg")');
+      $banner.addClass('with-bg');
+    }).on('error', function () { /* silently fall back to gradient */ })
+      .attr('src', 'assets/images/profile-craft-sponsor-banner.jpg');
+  }
+
+  $(init);
+
+})(jQuery);
+</script>
+</body>
+</html>
